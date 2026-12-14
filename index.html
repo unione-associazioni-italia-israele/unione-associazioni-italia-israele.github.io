@@ -568,6 +568,7 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 }
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<link rel="preload" href="mappa.json" as="fetch" crossorigin>
 </head>
 <body>
 <div id="intro" role="dialog" aria-modal="true" aria-label="Introduzione">
@@ -1019,7 +1020,7 @@ const qb=(p,t)=>{const u=1-t;return[u*u*p.a[0]+2*u*t*p.c[0]+t*t*p.b[0],u*u*p.a[1
 const collega=(a,b,k,tipo)=>{const A=M.C[a],B=M.C[b],dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);
   link.push({a:A,b:B,c:[(A[0]+B[0])/2-dy*k,(A[1]+B[1])/2+dx*k],L,tipo})};
 const avvia=m=>{M=m;
-  const add=(a,isr)=>{for(let i=0;i<a.length;i+=2)dots.push({x:a[i],y:a[i+1],d:250+a[i+1]/845*1500+rnd(0,450),b:rnd(.55,.9),f:0,isr})};
+  const add=(a,isr)=>{for(let i=0;i<a.length;i+=2)dots.push({x:a[i],y:a[i+1],d:a[i+1]/845*450+rnd(0,180),b:rnd(.55,.9),f:0,isr})};
   add(M.DI,0);add(M.DS,1);
   const ita=ASS.map(a=>a[0]),dist=(x,y)=>Math.hypot(M.C[x][0]-M.C[y][0],M.C[x][1]-M.C[y][1]);
   /* ogni città italiana collegata a Israele con una curva bassa e morbida */
@@ -1028,36 +1029,36 @@ const avvia=m=>{M=m;
   const visto=new Set();
   for(const c of ita)ita.filter(d=>d!=c).sort((x,y)=>dist(x,c)-dist(y,c)).slice(0,2).forEach(d=>{const k=[c,d].sort().join();if(!visto.has(k)){visto.add(k);collega(c,d,.12,"ita")}});
   collega("Haifa","Tel Aviv",.1,"il");collega("Tel Aviv","Gerusalemme",.1,"il");
-  link.forEach((l,i)=>l.on=1900+i*90+(l.tipo=="isr"?400:0));
+  link.forEach((l,i)=>l.on=350+i*35+(l.tipo=="isr"?150:0));
   for(const c of Object.keys(M.C))fase[c]=rnd(0,6.28);
-  T0=performance.now();prossimo=T0+3200;misura();
+  T0=performance.now();prossimo=T0+1400;misura();
   if(RIDOTTO)disegna(T0+99999);else requestAnimationFrame(giro)};
 const lancia=now=>{const l=link[Math.floor(Math.random()*link.length)];imp.push({l,t:now,dur:Math.max(2600,l.L/rnd(55,90)*1000),rev:Math.random()<.5})};
 const ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
-window.riavviaRete=()=>{T0=performance.now();prossimo=T0+3200};
+window.riavviaRete=()=>{T0=performance.now();prossimo=T0+1400};
 const disegna=now=>{if(!M||!W)return;const e=now-T0;
   px+=(tx-px)*.04;py+=(ty-py)*.04;
   cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);
-  cx.globalAlpha=Math.min(1,e/1600);cx.drawImage(fondo,px*dpr*.4,py*dpr*.4);cx.globalAlpha=1;
+  cx.globalAlpha=Math.min(1,.35+e/500);cx.drawImage(fondo,px*dpr*.4,py*dpr*.4);cx.globalAlpha=1;
   cx.setTransform(dpr*sc,0,0,dpr*sc,dpr*(ox+px),dpr*(oy+py));
   /* punti */
   if(!RIDOTTO){let n=dots.length*.0012;while(n>0){if(Math.random()<n)dots[Math.floor(Math.random()*dots.length)].f=1;n--}}
   const r=Math.max(1.35,1.9/sc*.62);
-  for(const d of dots){const k=Math.max(0,Math.min(1,(e-d.d)/600));if(!k)continue;d.f*=.975;
+  for(const d of dots){const k=Math.max(0,Math.min(1,(e-d.d)/350));if(!k)continue;d.f*=.975;
     cx.globalAlpha=k*Math.min(1,d.b+d.f*.5);cx.fillStyle=d.f>.3?"#cfe0ff":"#6f9dff";cx.fillRect(d.x-r,d.y-r,r*2,r*2)}
   cx.globalAlpha=1;cx.lineCap="round";
   /* collegamenti: si tracciano una volta all'avvio e restano */
-  for(const l of link){const k=RIDOTTO?1:ease(Math.max(0,Math.min(1,(e-l.on)/1600)));if(!k)continue;
+  for(const l of link){const k=RIDOTTO?1:ease(Math.max(0,Math.min(1,(e-l.on)/900)));if(!k)continue;
     const al=l.tipo=="isr"?.2:.14,g=cx.createLinearGradient(l.a[0],l.a[1],l.b[0],l.b[1]);g.addColorStop(0,`rgba(61,123,255,${al})`);g.addColorStop(1,`rgba(220,230,255,${al+.08})`);
     cx.strokeStyle=g;cx.lineWidth=1.1/sc*.8;cx.beginPath();cx.moveTo(...l.a);for(let s=1;s<=48;s++)cx.lineTo(...qb(l,s/48*k));cx.stroke()}
   /* impulsi tenui lungo i collegamenti, nei due sensi */
-  if(!RIDOTTO&&e>3200&&now>prossimo){lancia(now);prossimo=now+rnd(260,620)}
+  if(!RIDOTTO&&e>1400&&now>prossimo){lancia(now);prossimo=now+rnd(260,620)}
   for(let j=imp.length-1;j>=0;j--){const p=imp[j],q=(now-p.t)/p.dur;if(q>=1){imp.splice(j,1);continue}
     const t=p.rev?1-q:q,[x,y]=qb(p.l,t),a=Math.sin(Math.PI*q)*.85,R=7/sc*.8;
     const g=cx.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,`rgba(235,242,255,${a})`);g.addColorStop(.4,`rgba(156,188,255,${a*.45})`);g.addColorStop(1,"rgba(156,188,255,0)");
     cx.fillStyle=g;cx.beginPath();cx.arc(x,y,R,0,7);cx.fill()}
   /* nodi che respirano piano */
-  const fs=Math.max(11,13*Math.min(1,sc*1.4))/sc,kc=Math.min(1,Math.max(0,(e-900)/800));
+  const fs=Math.max(11,13*Math.min(1,sc*1.4))/sc,kc=Math.min(1,Math.max(0,(e-250)/450));
   const occ=[];if(kc)for(const c of Object.keys(M.C).sort((a,b)=>PRI.indexOf(a)-PRI.indexOf(b))){const v=M.C[c];const isr=ISR.includes(c),res=RIDOTTO?.5:.5+.5*Math.sin(now*.0011+fase[c]);
     cx.globalAlpha=kc;const R=(9+res*5)/sc*.8,g=cx.createRadialGradient(v[0],v[1],0,v[0],v[1],R);g.addColorStop(0,`rgba(156,188,255,${.28+res*.2})`);g.addColorStop(1,"rgba(156,188,255,0)");cx.fillStyle=g;cx.beginPath();cx.arc(v[0],v[1],R,0,7);cx.fill();
     cx.fillStyle="#fff";cx.beginPath();cx.arc(v[0],v[1],2.6/sc*.8,0,7);cx.fill();

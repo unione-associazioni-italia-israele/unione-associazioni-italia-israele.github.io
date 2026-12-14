@@ -325,7 +325,10 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .modulo{display:grid;gap:16px}
 .esito{border:1px solid #3d7bff66;background:#3d7bff1a;border-radius:14px;padding:14px 16px;font-weight:500}
 .importi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.importi button{font:700 22px var(--f);letter-spacing:-.03em;min-height:72px;border-radius:16px;border:1px solid var(--line2);background:#ffffff06;color:var(--ink);cursor:pointer}
+@media(max-width:560px){.importi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.importi button{white-space:nowrap}
+.importi button small{display:block;font:500 12px var(--f);letter-spacing:0;color:#c6cde3;margin-top:4px}.importi button[aria-pressed=true] small{color:#fff}
+.importi button{font:700 22px var(--f);letter-spacing:-.03em;min-height:84px;padding:10px 6px;border-radius:16px;border:1px solid var(--line2);background:#ffffff06;color:var(--ink);cursor:pointer}
 .importi button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);box-shadow:0 10px 30px #ff4d6340}
 .prog{height:10px;border-radius:10px;background:#ffffff12;overflow:hidden;margin:16px 0 8px}
 .prog i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#ff9a5a);border-radius:10px}
@@ -520,8 +523,8 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
       </a>
       <a class="box b2 dono" href="#sostienici">
         <span>Sostienici</span>
-        <div class="big" style="margin:auto 0 12px">18 €</div>
-        <p style="margin:0">Dona in multipli di 18, chai, vita. Carta, Apple Pay, PayPal, Satispay.</p>
+        <div class="big" style="margin:auto 0 12px">Da 5 €</div>
+        <p style="margin:0">Una volta o ogni mese, per la rete delle associazioni. Carta, Apple Pay, PayPal, Satispay.</p>
       </a>
       <a class="box b2" href="#ricorrenze">
         <h3>Le date che ricordiamo</h3>
@@ -1076,9 +1079,11 @@ $("#filtroEv").addEventListener("click",e=>{const t=e.target.closest("button");i
 /* social, stampa */
 
 /* donazioni */
-$("#importi").innerHTML=[18,36,54,180].map((n,i)=>`<button type="button" aria-pressed="${i==1}">${n} €</button>`).join("");
+/* importi dell'Unione: una volta / ogni mese */
+const IMPORTI=[[[25,"Amico"],[50,"Sostenitore"],[100,"Ponte"],[250,"Promotore"]],[[5,"Amico"],[10,"Sostenitore"],[20,"Ponte"],[50,"Promotore"]]];let mese=0;
+const dImp=()=>{$("#importi").innerHTML=IMPORTI[mese].map(([n,t],i)=>`<button type="button" aria-pressed="${i==1}">${n} €<small>${mese?"al mese · ":""}${t}</small></button>`).join("")};dImp();
 $("#importi").addEventListener("click",e=>{const t=e.target.closest("button");if(t)$$("#importi button").forEach(x=>x.setAttribute("aria-pressed",x==t))});
-$("#freq").addEventListener("click",e=>{const t=e.target.closest("button");if(t)$$("#freq button").forEach(x=>x.setAttribute("aria-pressed",x==t))});
+$("#freq").addEventListener("click",e=>{const t=e.target.closest("button");if(t){$$("#freq button").forEach(x=>x.setAttribute("aria-pressed",x==t));mese=$$("#freq button").indexOf(t);dImp()}});
 $("#formDona").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoDona");o.hidden=false;o.textContent="Nella versione definitiva qui si apre il pagamento sicuro e arriva la ricevuta per email."});
 
 /* area riservata */

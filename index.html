@@ -432,6 +432,26 @@ nav.menu a[aria-current] .l:not(.s){background:linear-gradient(#3d7bff 49%,#2a62
 #intro{position:fixed;inset:0;z-index:100;background:radial-gradient(60% 50% at 50% 45%,#0f1a3d,#05070e 70%);transition:opacity .7s}
 #intro.via{opacity:0;pointer-events:none}
 #intro canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#intro .sigla{position:absolute;left:0;right:0;text-align:center;font-weight:800;line-height:1;white-space:nowrap;pointer-events:none;opacity:0;
+  background:linear-gradient(180deg,#dce8ff 0%,#dce8ff 46%,#ffffff2e 64%,transparent 100%);background-size:100% 200%;background-position:0 0;-webkit-background-clip:text;background-clip:text;color:transparent;
+  transition:opacity .9s ease,background-position 1.4s cubic-bezier(.6,0,.2,1),letter-spacing 1.4s cubic-bezier(.6,0,.2,1),transform 1.6s cubic-bezier(.6,0,.2,1)}
+#intro .sigla.su{opacity:1}
+#intro .sigla.spegni{background-position:0 100%;letter-spacing:-.07em}
+#intro .sigla.vola{transform:scale(1.18);opacity:0;transition:opacity 1.1s ease,transform 1.4s cubic-bezier(.5,0,.2,1)}
+#intro canvas{transition:opacity .9s ease}
+#intro.sciolto canvas{opacity:0}
+#intro.dissolvi{opacity:0;pointer-events:none;transition:opacity 1.2s ease}
+@keyframes sale{from{opacity:0;transform:translateY(22px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes cala{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:none}}
+body.costruisci header{animation:cala .9s cubic-bezier(.2,.7,.2,1) both .1s}
+body.costruisci .eroe .testa .chip{animation:sale .9s cubic-bezier(.2,.7,.2,1) both .35s}
+body.costruisci .eroe h1 .sp:nth-child(1){animation:sale 1s cubic-bezier(.2,.7,.2,1) both .5s}
+body.costruisci .eroe h1 .sp:nth-child(2){animation:sale 1s cubic-bezier(.2,.7,.2,1) both .68s}
+body.costruisci .eroe h1 .sp:nth-child(3){animation:sale 1s cubic-bezier(.2,.7,.2,1) both .86s}
+body.costruisci .eroe .eroe-basso{animation:sale 1s cubic-bezier(.2,.7,.2,1) both 1.1s}
+body.costruisci #rete{animation:sale 1.4s ease both 0s}
+@media(prefers-reduced-motion:reduce){body.costruisci *{animation:none!important}}
+
 #intro .ingresso{position:absolute;left:0;right:0;bottom:max(28px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:0 16px;text-align:left}
 #intro .ingresso b{display:block;font-size:17px;letter-spacing:-.01em}
 #intro .ingresso span{display:block;font-size:14px;color:var(--mute);min-height:1.4em}
@@ -463,6 +483,7 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 <body>
 <div id="intro" role="dialog" aria-modal="true" aria-label="Introduzione">
   <canvas id="particelle" role="img" aria-label="Particelle di luce che compongono a turno l'Italia, Israele e la sigla UAII"></canvas>
+  <div class="sigla" id="sigla" aria-hidden="true">UAII</div>
   <div class="ingresso"><span id="introNome" hidden></span><button type="button" class="bt" id="entra" hidden>Entra</button></div>
 </div>
 <div class="bozza">Bozza riservata al Consiglio dell'Unione · contenuti ed elenchi di esempio</div>
@@ -901,11 +922,25 @@ $("#apri").addEventListener("click",()=>{if($("#menu").classList.contains("su"))
 {
 /* pagina d'ingresso: la si guarda almeno una volta, poi si entra */
 const intro=$("#intro"),entraB=$("#entra");let visto=false;try{visto=localStorage.getItem("uaii-intro")=="1"}catch(_){}
-const apriIntro=()=>{intro.hidden=false;intro.classList.remove("via");document.body.classList.add("chiuso");entraB.hidden=!RIDOTTO;if(RIDOTTO)entraB.focus()};
+const apriIntro=()=>{window.pulisciIntro?.();intro.hidden=false;intro.classList.remove("via");document.body.classList.add("chiuso");entraB.hidden=!RIDOTTO;if(RIDOTTO)entraB.focus();else setTimeout(()=>{entraB.hidden=false},1200)};
 if(visto)intro.hidden=true;else apriIntro();
 intro.addEventListener("keydown",e=>{if(e.key=="Tab"||e.key=="Enter"||e.key==" ")intro.classList.add("tastiera")});
 const fineGiro=()=>{if(entraB.hidden){entraB.hidden=false;entraB.focus({preventScroll:true})}};
-entraB.addEventListener("click",()=>{window.riavviaRete?.();intro.classList.add("via");document.body.classList.remove("chiuso");try{localStorage.setItem("uaii-intro","1")}catch(_){}setTimeout(()=>{intro.hidden=true},720)});
+const sig=$("#sigla");let finale=false,tm=[];
+window.pulisciIntro=()=>pulisci();const pulisci=()=>{tm.forEach(clearTimeout);tm=[];finale=false;sig.className="sigla";intro.classList.remove("sciolto","dissolvi")};
+const costruisci=()=>{window.riavviaRete?.();document.body.classList.remove("costruisci");void document.body.offsetWidth;document.body.classList.add("costruisci");setTimeout(()=>document.body.classList.remove("costruisci"),2600)};
+const entra=lento=>{if(intro.hidden||intro.classList.contains("via"))return;try{localStorage.setItem("uaii-intro","1")}catch(_){}
+  const fine=()=>{intro.hidden=true;intro.classList.remove("via");pulisci()};
+  document.body.classList.remove("chiuso");costruisci();
+  if(lento){intro.classList.add("dissolvi");tm.push(setTimeout(fine,1250))}else{intro.classList.add("via");tm.push(setTimeout(fine,720))}};
+/* finale: la sigla di particelle diventa la sigla sfumata del piè di pagina, poi da lì si costruisce la home */
+window.finaleIntro=(cx,cy,fs)=>{if(finale||RIDOTTO)return;finale=true;
+  sig.style.fontSize=fs+"px";sig.style.top=(cy-fs*.5)+"px";sig.style.letterSpacing="0";
+  requestAnimationFrame(()=>{sig.classList.add("su");intro.classList.add("sciolto")});
+  tm.push(setTimeout(()=>{sig.style.letterSpacing="";sig.classList.add("spegni")},900));
+  tm.push(setTimeout(()=>sig.classList.add("vola"),2500));
+  tm.push(setTimeout(()=>entra(true),2700))};
+entraB.addEventListener("click",()=>entra(false));
 
 const rnd=(a,b)=>a+Math.random()*(b-a);
 const palchi=[];
@@ -932,7 +967,7 @@ const campiona=(o,fn)=>{const c=document.createElement("canvas"),w=Math.round(o.
 const inBox=(g,arr,rr)=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(let i=0;i<arr.length;i+=2){a=Math.min(a,arr[i]);c=Math.max(c,arr[i]);b=Math.min(b,arr[i+1]);d=Math.max(d,arr[i+1])}
   const [x0,y0,x1,y1]=box,s=Math.min((x1-x0)*.9/(c-a),(y1-y0)*.9/(d-b)),ox=(x0+x1)/2-(a+c)/2*s,oy=(y0+y1)/2-(b+d)/2*s;for(let i=0;i<arr.length;i+=2){g.beginPath();g.arc(arr[i]*s+ox,arr[i+1]*s+oy,rr*s,0,7);g.fill()}};
 const pt=palco($("#particelle"),(o,t)=>{const c=o.cx,el=(t-tf)/1000;
-  if(fase<0||el>3.9){fase=(fase+1)%3;tf=t;$("#introNome").textContent=NOMI[fase];P.forEach((p,i)=>{[p.tx,p.ty]=forme[fase][i];p.del=rnd(0,.35);p.kick=1})}
+  if(fase<2&&(fase<0||el>3.9)){fase=fase+1;tf=t;$("#introNome").textContent=NOMI[fase];P.forEach((p,i)=>{[p.tx,p.ty]=forme[fase][i];p.del=rnd(0,.35);p.kick=1})}
   c.clearRect(0,0,o.W,o.H);c.globalCompositeOperation="lighter";
   const [r,g,b]=COL[fase],e2=(t-tf)/1000;
   for(const p of P){const go=Math.max(0,Math.min(1,(e2-p.del)/1.1));
@@ -942,7 +977,8 @@ const pt=palco($("#particelle"),(o,t)=>{const c=o.cx,el=(t-tf)/1000;
     if(go>.98&&Math.random()<.002){p.vx+=rnd(-1,1);p.vy+=rnd(-1,1)}
     c.fillStyle=`rgba(${r},${g},${b},${Math.hypot(dx,dy)<3?.85:.5})`;c.fillRect(p.x-p.s/2,p.y-p.s/2,p.s*1.5,p.s*1.5)}
   c.globalCompositeOperation="source-over";
-  if(fase==2&&e2>2)fineGiro()},
+  if(fase==2&&e2>2.4&&!RIDOTTO){const [x0,y0,x1,y1]=box;window.finaleIntro?.((x0+x1)/2,(y0+y1)/2,Math.min((x1-x0)*.3,(y1-y0)*.55))}
+  if(fase==2&&e2>2&&RIDOTTO)fineGiro()},
  o=>{box=MOB()?[20,70,o.W-20,o.H-190]:[o.W*.12,60,o.W*.88,o.H-150];
   forme=[campiona(o,g=>inBox(g,M.DI,4.6)),campiona(o,g=>inBox(g,M.DS,3.1)),campiona(o,g=>{const [x0,y0,x1,y1]=box;g.font=`800 ${Math.min((x1-x0)*.3,(y1-y0)*.55)}px Geist, system-ui`;g.textAlign="center";g.textBaseline="middle";g.fillText("UAII",(x0+x1)/2,(y0+y1)/2)})];
   if(fase<0)P.forEach(p=>{p.x=rnd(box[0],box[2]);p.y=rnd(box[1],box[3])});

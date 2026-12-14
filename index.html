@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unione Associazioni Italia-Israele · bozza</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05070e;--p1:#0b1020;--p2:#111833;--line:#ffffff17;--line2:#ffffff2e;--ink:#eef2ff;--mute:#8d97b5;--blu:#3d7bff;--blu2:#9cbcff;--acc:#ff4d63;--f:"Geist",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{margin:0 0 .45em;font-weight:700;letter-spacing:-.035em;line-height:1.02}
+h1{font-size:clamp(42px,7.2vw,96px);font-weight:800}
+h2{font-size:clamp(32px,4.4vw,58px)}
+h3{font-size:22px;letter-spacing:-.02em;line-height:1.15}
+p{margin:0 0 1em;max-width:62ch}
+.w{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+.band{padding-block:clamp(56px,8vw,120px)}
+.mute{color:var(--mute)}
+.small{font-size:14px;color:var(--mute)}
+.grad{background:linear-gradient(100deg,#fff 10%,var(--blu2) 60%,var(--blu) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bt{white-space:nowrap;font:600 15.5px var(--f);min-height:46px;padding:0 22px;border-radius:999px;border:1px solid transparent;background:#fff;color:#05070e;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:transform .2s,box-shadow .2s,background .2s}
+.bt:hover{transform:translateY(-1px);box-shadow:0 8px 30px #3d7bff55}
+.bt.blu{background:var(--blu);color:#fff}
+.bt.acc{background:var(--acc);color:#fff}
+.bt.acc:hover{box-shadow:0 8px 30px #ff4d6355}
+.bt.gh{background:#ffffff0d;color:var(--ink);border-color:var(--line2);backdrop-filter:blur(8px)}
+.bt .fr{transition:transform .2s}.bt:hover .fr{transform:translateX(3px)}
+:focus-visible{outline:2px solid var(--blu2);outline-offset:3px}
+input,select,textarea{font:16px var(--f);min-height:48px;padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:#ffffff08;color:var(--ink);width:100%}
+select option{background:var(--p1)}
+input:focus,select:focus,textarea:focus{border-color:var(--blu);outline:none;box-shadow:0 0 0 4px #3d7bff33}
+label{font-weight:500;font-size:14px;display:block;margin-bottom:6px;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px;background:#ffffff0d;border:1px solid var(--line);color:var(--blu2)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc)}
+.chip.ok{color:#7ff0b4}.chip.ok i{background:#3ee08f;box-shadow:0 0 10px #3ee08f}
+
+.bozza{position:relative;z-index:31;background:linear-gradient(90deg,var(--acc),#ff7a59);color:#fff;font-size:13.5px;font-weight:500;text-align:center;padding:6px 16px}
+
+/* barra */
+header{position:sticky;top:0;z-index:30;padding:12px 0}
+.barra{display:flex;align-items:center;gap:14px;height:62px;padding:0 10px 0 16px;border:1px solid var(--line);border-radius:18px;background:#070b18c7;backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4)}
+.marchio{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
+.marchio img{width:46px;height:46px;flex:none;display:block}
+.marchio b{font-size:19px;letter-spacing:-.02em;display:block;line-height:1}
+.marchio span{font-size:11.5px;color:var(--mute);display:block;line-height:1.3;margin-top:2px}
+nav.menu{display:flex;gap:2px}
+nav.menu a{text-decoration:none;font-weight:500;font-size:14.5px;padding:9px 12px;border-radius:10px;color:#c6cde3}
+nav.menu a:hover{background:#ffffff0d;color:#fff}
+nav.menu a[aria-current]{color:#fff;background:#ffffff12}
+.barra .bt{min-height:42px;padding:0 18px;font-size:14.5px}
+#apri{display:none}
+nav.menu a.mob{display:none}
+@media(max-width:1120px){nav.menu{display:none;position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}nav.menu a{padding:13px 14px;font-size:16px}#apri{display:inline-flex}}
+@media(max-width:600px){.barra .bt.gh:not(#apri),.marchio span{display:none}nav.menu a.mob{display:flex}}
+
+section[data-v]{display:none}section[data-v].vista{display:block}
+
+/* eroe */
+.eroe{position:relative;margin-top:-86px;padding-top:120px;overflow:hidden;isolation:isolate}
+.eroe::before{content:"";position:absolute;inset:-20% -10% auto;height:120%;z-index:-2;background:radial-gradient(50% 45% at 70% 40%,#1f4fd166,transparent 70%)}
+.eroe::after{display:none;content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 60% at 50% 30%,#000 30%,transparent 80%);opacity:.5}
+.eroe .g{position:relative;min-height:min(800px,calc(100vh - 20px));display:flex;flex-direction:column;justify-content:center;max-width:600px;padding-block:40px}
+.eroe h1 .sp{display:block}
+.eroe .lead{font-size:clamp(17px,1.6vw,20px);color:#b8c2de;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+#rete{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.eroe .vel{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,var(--bg) 0%,#05070ecc 30%,transparent 55%),linear-gradient(0deg,var(--bg) 0%,transparent 22%)}
+.dati{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:20px;background:#ffffff05;backdrop-filter:blur(8px);margin-top:10px}
+.dati div{padding:22px 24px;border-left:1px solid var(--line)}
+.dati div:first-child{border-left:0}
+.dati b{display:block;font-size:clamp(30px,3.4vw,46px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.dati span{font-size:14px;color:var(--mute)}
+.dati .cd b{color:var(--blu2)}
+@media(max-width:900px){.eroe .g{min-height:0;padding-bottom:0}.eroe{padding-top:110px}#rete{position:relative;inset:auto;height:auto;aspect-ratio:1140/820;z-index:0;margin-top:84px;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}.eroe .vel{display:none}.dati{grid-template-columns:repeat(2,minmax(0,1fr))}.dati div:nth-child(3){border-left:0}.dati div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+@media(min-width:901px){body{background:transparent}.eroe{isolation:auto}#rete{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;transition:opacity .25s linear}.eroe::before{z-index:-1}.eroe .vel{position:fixed;z-index:-1}section[data-v="home"]>.band{position:relative}.eroe .g{max-width:none;display:grid;grid-template-columns:1fr;grid-template-rows:auto 1fr auto;box-sizing:border-box;height:calc(100svh - var(--gtop,160px));min-height:520px;padding-top:clamp(0px,1.5vh,16px);padding-bottom:clamp(40px,9vh,110px)}.eroe .testa,.eroe .eroe-basso{transform:translateY(var(--sp,0px))}.eroe .testa{justify-self:end;text-align:left;margin-right:-8px}.eroe .testa h1{font-size:clamp(42px,min(6.4vw,10.2vh),150px);margin-top:clamp(10px,2vh,22px)!important}.eroe .eroe-basso .cta{margin-top:clamp(14px,2.4vh,28px)}.eroe .eroe-basso{grid-row:3;justify-self:start;max-width:500px}.eroe .eroe-basso .lead{font-size:clamp(16px,1.3vw,18px)}.eroe .vel{background:radial-gradient(34% 40% at 80% 24%,#05070ebf,transparent 72%),radial-gradient(30% 26% at 16% 88%,#05070ecc,transparent 75%),linear-gradient(0deg,var(--bg) 0%,transparent 10%)}}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(200px,auto);gap:14px}
+.box{position:relative;border:1px solid var(--line);border-radius:24px;background:linear-gradient(160deg,var(--p2),var(--p1) 60%);padding:clamp(22px,2.6vw,34px);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:border-color .25s,transform .25s}
+a.box:hover{border-color:#3d7bff88;transform:translateY(-2px)}
+.box h3{font-size:clamp(22px,2.2vw,30px)}
+.box .giu{margin-top:auto}
+.b4{grid-column:span 4}.b2{grid-column:span 2}.b3{grid-column:span 3}
+@media(max-width:900px){.b4,.b2,.b3{grid-column:span 6}}
+.tour{background:radial-gradient(80% 90% at 100% 0%,#ff4d6355,transparent 60%),radial-gradient(70% 80% at 0% 100%,#3d7bff44,transparent 60%),#0c0f1d;min-height:400px}
+.tour h3{font-size:clamp(34px,4.6vw,64px);letter-spacing:-.045em;max-width:9ch}
+.linea{display:flex;gap:0;margin-top:18px;overflow-x:auto;padding-bottom:6px}
+.linea div{flex:1 0 96px;border-top:2px solid #ffffff30;padding:12px 12px 0 0;position:relative}
+.linea div::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.linea div:first-child::before{background:var(--acc);box-shadow:0 0 14px var(--acc)}
+.linea b{display:block;font-size:15px}.linea span{font-size:13px;color:var(--mute)}
+.mini-ui{margin-top:auto;border:1px solid var(--line);border-radius:14px;background:#05070e99;padding:14px}
+.mini-ui .r{display:flex;justify-content:space-between;align-items:center;padding:7px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.mini-ui .r:last-child{border:0}
+.barre{display:grid;gap:8px;margin-top:6px}
+.barre div{height:8px;border-radius:8px;background:#ffffff10;overflow:hidden}
+.barre i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--blu),var(--blu2))}
+.dono{background:linear-gradient(150deg,#ff4d63,#c21d3d 70%);border-color:transparent}
+.dono .big{font-size:clamp(54px,6vw,84px);font-weight:800;letter-spacing:-.05em;line-height:.9}
+.dono p{color:#ffe0e5}
+.icone{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.icone span{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#ffffff0d;border:1px solid var(--line)}
+.icone svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.7}
+
+.tit{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,44px)}
+.tit h2{margin:0;max-width:16ch}
+.tit p{margin:0;color:var(--mute);max-width:44ch}
+.tit a{color:var(--blu2);font-weight:600;text-decoration:none}
+
+/* scorrevole eventi */
+.scorri{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:#ffffff30 transparent}
+.ev{flex:0 0 min(320px,84%);scroll-snap-align:start;border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--p1);display:flex;flex-direction:column;min-height:270px}
+.ev .data{display:flex;align-items:baseline;gap:8px}
+.ev .data b{font-size:54px;font-weight:700;letter-spacing:-.05em;line-height:1}
+.ev .data span{color:var(--mute);font-size:15px}
+.ev h3{margin:14px 0 8px;font-size:20px}
+.ev .giu{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.frecce{display:flex;gap:8px}
+.frecce button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.frecce button:hover{background:#ffffff10}
+
+/* notizie */
+.not{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+.not article{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--p1);display:flex;flex-direction:column}
+.not article:first-child{grid-row:span 2;background:radial-gradient(90% 70% at 100% 0%,#3d7bff40,transparent 60%),var(--p1);justify-content:flex-end;min-height:420px}
+.not article:first-child h3{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.04em}
+.not .m{font-size:13.5px;color:var(--mute);margin-bottom:10px}
+@media(max-width:820px){.not{grid-template-columns:minmax(0,1fr)}.not article:first-child{min-height:300px}}
+
+/* pagine interne */
+.capo{padding-block:clamp(40px,6vw,90px) clamp(24px,3vw,40px);position:relative}
+.capo::before{content:"";position:absolute;inset:-120px 0 0;z-index:-1;background:radial-gradient(40% 60% at 15% 0%,#1f4fd155,transparent 70%)}
+.capo h1{font-size:clamp(44px,7vw,92px)}
+.capo p{font-size:clamp(17px,1.6vw,20px);color:#b8c2de}
+.due{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:860px){.due{grid-template-columns:minmax(0,1fr)}}
+.pan{border:1px solid var(--line);border-radius:22px;padding:clamp(20px,2.6vw,32px);background:var(--p1)}
+.organi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.organi div{border:1px solid var(--line);border-radius:18px;padding:20px;background:linear-gradient(160deg,var(--p2),var(--p1))}
+.organi b{display:block;font-size:19px;letter-spacing:-.02em;margin-bottom:4px}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.lista li:last-child{border:0}
+.filtri{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.filtri button{font:500 15px var(--f);min-height:42px;padding:0 18px;border-radius:999px;background:transparent;color:#c6cde3;border:1px solid var(--line2);cursor:pointer}
+.filtri button[aria-pressed=true]{background:#fff;color:#05070e;border-color:#fff}
+.soc-h{display:flex;gap:2px;margin-right:4px}
+.soc-h a{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;color:#c6cde3;transition:background .2s,color .2s}
+.soc-h a:hover{background:#ffffff14;color:#fff}
+.soc-h svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8}
+@media(max-width:1340px){.soc-h{display:none}}
+.carta{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+.carta-map{position:relative;aspect-ratio:520/492;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:radial-gradient(60% 60% at 40% 35%,#10204a,#070a14 75%)}
+.carta-map>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.carta-map .conf{fill:#ffffff05;stroke:#9cbcff40;stroke-width:.5}
+.carta-map .gr{stroke:#9cbcff12;stroke-width:.4;fill:none}
+.carta-map .maglia path{stroke:#9cbcff8c;stroke-width:.7;fill:none;stroke-dasharray:3 5;animation:flusso 2.4s linear infinite}
+@keyframes flusso{to{stroke-dashoffset:-16}}
+.carta-map .pti circle{animation:accendi 4.8s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes accendi{0%,100%{opacity:.5}12%{opacity:1}}
+.carta-map .sede .onda{fill:none;stroke:#9cbcff;stroke-width:.6;transform-box:fill-box;transform-origin:center;animation:onda 2.8s ease-out infinite}
+@keyframes onda{from{transform:scale(1);opacity:.8}to{transform:scale(4.2);opacity:0}}
+.carta-map .scan{position:absolute;left:0;right:0;height:18%;top:-18%;background:linear-gradient(transparent,#3d7bff14 70%,#9cbcff55 100%);border-bottom:1px solid #9cbcff66;pointer-events:none;animation:scan 6s linear infinite}
+@keyframes scan{to{top:100%}}
+.carta-map::before,.carta-map::after{content:"";position:absolute;width:26px;height:26px;border:2px solid #9cbcff88;z-index:1;pointer-events:none}
+.carta-map::before{top:12px;left:12px;border-right:0;border-bottom:0;border-radius:6px 0 0 0}
+.carta-map::after{bottom:12px;right:12px;border-left:0;border-top:0;border-radius:0 0 6px 0}
+.carta-map .hud{position:absolute;right:20px;top:18px;display:grid;gap:3px;text-align:right;font:600 11px "Geist Mono",ui-monospace,monospace;letter-spacing:.12em;color:#9cbcff;pointer-events:none}
+.carta-map .hud b{color:#fff;letter-spacing:.2em}
+@media(prefers-reduced-motion:reduce){.carta-map .maglia path,.carta-map .pti circle,.carta-map .sede .onda,.carta-map .scan{animation:none}.carta-map .scan{display:none}}
+.carta-map .pti circle{fill:#6f9dff;opacity:.55}
+.carta-map{max-height:86vh;margin-inline:auto;width:100%}
+.carta-map .sede{cursor:pointer;outline:none}
+.carta-map .sede .al{fill:#9cbcff22;stroke:#9cbcff55;stroke-width:.4;transition:r .25s,fill .25s}
+.carta-map .sede .pt{fill:#fff}
+.carta-map .sede text{font:600 7.5px "Geist Mono",ui-monospace,monospace;fill:#eef2ff;paint-order:stroke;stroke:#070a14;stroke-width:1.8px;pointer-events:none}
+.carta-map .sede:hover .al,.carta-map .sede:focus-visible .al,.carta-map .sede.su .al{fill:#3d7bff66;stroke:#cfe0ff;r:11px}
+.carta-map .sede.su .pt{fill:#ff5a6a}
+.scheda{position:absolute;z-index:2;top:0;right:0;width:300px;background:#0b1226f2;backdrop-filter:blur(14px);border:1px solid #9cbcff40;border-radius:20px;padding:20px 20px 18px;box-shadow:0 30px 60px -20px #000c;animation:compari .25s ease both}
+.scheda .x{position:absolute;top:10px;right:12px;width:32px;height:32px;border-radius:10px;border:0;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}
+.scheda .reg{font-size:12.5px;color:var(--mute)}
+.scheda h3{margin:6px 0 12px;font-size:21px;line-height:1.15}
+.scheda dl{margin:0 0 12px;display:grid;gap:6px}
+.scheda dl div{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.scheda dt{color:var(--mute)}.scheda dd{margin:0;text-align:right}
+.scheda dd a{color:#9cbcff}
+.scheda .tappa{display:block;text-decoration:none;color:#ffd5db;background:#ff5a6a1f;border:1px solid #ff5a6a55;border-radius:12px;padding:9px 12px;font-size:13.5px;margin-bottom:12px}
+.scheda .tappa b{display:block;color:#fff}
+.scheda .soc a{width:36px;height:36px}
+.scheda .az{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.scheda .az .bt{min-height:38px;padding:0 14px;font-size:14px}
+.carta-elenco{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:100%}
+.carta-elenco button{width:100%;display:flex;justify-content:space-between;align-items:baseline;gap:10px;text-align:left;background:var(--p1);border:1px solid var(--line);border-radius:12px;padding:9px 14px;color:var(--ink);font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
+.carta-elenco button span{font-size:12.5px;color:var(--mute)}
+.carta-elenco button:hover,.carta-elenco button.su{border-color:#3d7bff;background:#3d7bff1f}
+@media(max-width:980px){.carta{grid-template-columns:1fr}.scheda{position:relative;width:auto;grid-row:2}.carta-elenco{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
+@media(max-width:700px){.carta-map .hud{font-size:9px;right:12px;top:12px}.scheda{position:relative;left:auto!important;top:auto!important;width:auto;margin:0}.carta-map{overflow:visible;display:flex;flex-direction:column;aspect-ratio:auto}.carta-map>svg{position:relative;aspect-ratio:520/492;height:auto}}
+a.ev{color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
+.ev-tour{background:linear-gradient(160deg,#ff5a6a1c,var(--p1) 55%)}
+.sch-ev{display:flex;gap:6px;margin-top:26px;padding:5px;border:1px solid var(--line2);border-radius:999px;width:max-content;max-width:100%;background:#0b1226aa}
+.sch-ev a{font:500 15px var(--f);color:#c6cde3;text-decoration:none;padding:9px 18px;border-radius:999px;white-space:nowrap}
+.sch-ev a[aria-current]{background:#fff;color:#05070e}
+.ric-w{padding-bottom:110px;scroll-margin-top:90px}
+.ric{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:grid;gap:12px}
+.ric::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(#3d7bff,#9cbcff33 60%,transparent)}
+.ric li{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 24px;align-items:start;border:1px solid var(--line);border-radius:18px;padding:18px 22px;background:var(--p1);transition:border-color .2s}
+.ric li:hover{border-color:#3d7bff88}
+.ric li::before{content:"";position:absolute;left:-25px;top:26px;width:12px;height:12px;border-radius:50%;background:#070a14;border:2px solid #6f9dff;box-shadow:0 0 10px #3d7bff88}
+.ric .dt{font:600 15px "Geist Mono",ui-monospace,monospace;letter-spacing:.06em;color:#9cbcff;text-transform:uppercase;padding-top:3px}
+.ric h3{margin:0 0 6px;font-size:19px;line-height:1.25}
+.ric p{margin:0;color:#b8c2de;font-size:15px;line-height:1.55}
+.ric .tg{display:inline-flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.ric .tg span{font:600 11px "Geist Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#9cbcff;border:1px solid #9cbcff40;border-radius:999px;padding:3px 9px}
+.ric li.ora{border-color:#3d7bff;background:linear-gradient(100deg,#3d7bff22,var(--p1) 60%)}
+.ric li.ora::before{background:#9cbcff;box-shadow:0 0 0 6px #3d7bff33,0 0 18px #6f9dff}
+.ric li.ora .dt::after{content:"Prossima";display:block;margin-top:8px;font-size:10.5px;letter-spacing:.16em;color:#fff;background:#3d7bff;border-radius:999px;padding:3px 9px;width:max-content}
+@media(max-width:700px){.ric li{grid-template-columns:1fr;padding:16px 18px}.sch-ev a{padding:8px 13px;font-size:14px}}
+.servizio{display:inline-block;margin-top:18px!important;font:600 12px "Geist Mono",ui-monospace,monospace!important;letter-spacing:.12em;text-transform:uppercase;color:#ffb2bd!important;border:1px dashed #ff5a6a66;border-radius:999px;padding:6px 14px}
+.sala-tab{display:flex;gap:6px;padding:5px;border:1px solid var(--line2);border-radius:999px;width:max-content;max-width:100%;overflow-x:auto;background:#0b1226aa;margin-bottom:22px}
+.sala-tab button{font:500 15px var(--f);color:#c6cde3;background:none;border:0;padding:9px 18px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.sala-tab button span{font:700 11px "Geist Mono",ui-monospace,monospace;margin-left:6px;opacity:.7}
+.sala-tab button[aria-selected=true]{background:#fff;color:#05070e}
+.nota{color:var(--mute);font-size:14.5px;margin:0 0 16px}
+.cs-riga{border:1px solid var(--line);border-radius:18px;background:var(--p1);margin-bottom:10px;transition:border-color .2s}
+.cs-riga:hover,.cs-riga.su{border-color:#3d7bff88}
+.cs-riga>button{width:100%;display:grid;grid-template-columns:22px 150px minmax(0,1fr);gap:16px;align-items:start;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:18px 22px;cursor:pointer}
+.cs-riga .fr2{width:22px;height:22px;stroke:#9cbcff;fill:none;stroke-width:2;transition:transform .25s;margin-top:2px}
+.cs-riga.su .fr2{transform:rotate(180deg)}
+.cs-riga time{font:600 13px "Geist Mono",ui-monospace,monospace;letter-spacing:.06em;color:#9cbcff;text-transform:uppercase;padding-top:4px}
+.cs-riga b{display:block;font-size:18.5px;line-height:1.3}
+.cs-riga .st{display:block;color:#b8c2de;font-size:15px;margin-top:4px;line-height:1.5}
+.cs-corpo{padding:0 22px 22px calc(22px + 22px + 16px + 150px + 16px)}
+.cs-az{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.cs-az a,.cs-az button{font:600 13.5px var(--f);padding:8px 14px;border:1px solid var(--line2);border-radius:999px;background:none;color:inherit;text-decoration:none;cursor:pointer}
+.cs-az a:hover,.cs-az button:hover{background:#ffffff10}
+.cs-az .so{border-color:#3d7bff;color:#cfe0ff}
+.cs-corpo p{color:#c6cde3;font-size:15.5px;line-height:1.65;max-width:72ch}
+.kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.kit figure{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--p1)}
+.kit .lg{height:190px;display:flex;align-items:center;justify-content:center;gap:14px;background:#070a14}
+.kit .lg.chiaro{background:#f4f6fb}
+.kit .lg img{height:120px;width:auto}
+.kit .oriz img{height:84px}.kit .oriz b{color:#174193;font-size:17px;line-height:1.2}
+.kit figcaption{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:14.5px}
+.kit figcaption span{display:flex;gap:6px}
+.kit figcaption a{font:600 12.5px var(--f);padding:5px 10px;border:1px solid var(--line2);border-radius:8px;text-decoration:none}
+.so-img{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;max-width:900px}
+.so-img figure{margin:0}
+.so-img canvas{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+.so-img figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;font:600 12px "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;color:#9cbcff}
+.so-img .bt{min-height:34px;padding:0 14px;font:600 13px var(--f);letter-spacing:0}
+.so-canali{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px;margin-top:30px}
+.so-canali .pan h3{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px}
+.so-canali .pan h3 small{font:600 12px "Geist Mono",ui-monospace,monospace;color:var(--mute)}
+.so-canali .pan h3 small.troppo{color:#ff8a96}
+.so-canali textarea{width:100%;min-height:220px;margin:10px 0 12px;font:14.5px/1.55 var(--f)}
+@media(max-width:700px){.cs-riga>button{grid-template-columns:22px minmax(0,1fr)}.cs-riga time{grid-column:2}.cs-riga .tt{grid-column:2}.cs-corpo{padding:0 18px 18px}.so-img{grid-template-columns:1fr}}
+.ass{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.ass article{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--p1);transition:border-color .2s}
+.ass article:hover{border-color:#3d7bff88}
+.ass .reg{font-size:13px;color:var(--mute)}
+.ass h3{margin:6px 0 14px;font-size:20px}
+.soc{display:flex;gap:8px;flex-wrap:wrap}
+.soc a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:#ffffff08;transition:background .2s}
+.soc a:hover{background:var(--blu);border-color:var(--blu)}
+.soc svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7}
+.soc.grandi a{width:auto;padding:0 18px;height:52px;gap:10px;display:flex;align-items:center;text-decoration:none;font-weight:600;border-radius:16px}
+
+/* mini-sito */
+.mini{position:relative;overflow:hidden;isolation:isolate;background:#0b0710}
+.mini::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 85% 10%,#ff4d6380,transparent 60%),radial-gradient(50% 60% at 0% 100%,#ff9a5a33,transparent 60%)}
+.mini .nav2{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:18px 0;border-bottom:1px solid #ffffff1f;margin-bottom:clamp(40px,6vw,80px)}
+.mini .nav2 a{text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:500;font-size:14.5px;color:#f3dfe3}
+.mini .nav2 a:hover{background:#ffffff14}
+.mini .nav2 a:first-child{font-weight:700;font-size:18px;margin-right:auto;padding-left:0;color:#fff}
+.mini h1{font-size:clamp(56px,11vw,150px);letter-spacing:-.06em;line-height:.9}
+.mar{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.mar .pre{font-size:clamp(18px,2vw,26px);color:#f3dfe3;margin:22px 0 6px}
+.mar h1{margin:0}
+.mar .chi{font-size:clamp(22px,2.4vw,32px);font-weight:700;margin:18px 0 0;letter-spacing:-.02em}
+.mar .chi span{display:block;font:600 12.5px "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;color:#ffb2bd;margin-top:6px}
+.mar .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.locandina{position:relative;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 40px 90px -30px #000c,0 0 0 1px #ffffff1a;transform:rotate(1.2deg)}
+.locandina img{display:block;width:100%;height:auto}
+.locandina{container-type:inline-size}
+.locandina .evid{position:absolute;left:76.9%;width:21.3%;height:2.05%;top:calc(25.8% + var(--riga,4)*2.09% - 1.02%);border:max(1.5px,.28cqw) solid #d8432f;border-radius:.9cqw;transition:top .45s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
+.locandina .fascia{position:absolute;left:0;right:0;bottom:0;height:12.4%;background:linear-gradient(#efe3c8,#f3e9d2);color:#14286a;font-family:Montserrat,Geist,system-ui,sans-serif}
+.locandina .tondo{position:absolute;top:50%;width:14.4cqw;height:14.4cqw;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffaf0,#f2e3c3 55%,#d9bf8a);box-shadow:0 .6cqw 1.4cqw #0004,inset 0 0 0 .3cqw #fff8;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:.9;font-weight:800}
+.locandina .tondo.sx{left:9.5%}.locandina .tondo.dx{left:90.5%}
+.locandina .tondo b{font-size:6.6cqw;letter-spacing:-.04em}
+.locandina .tondo span{font-size:1.75cqw;letter-spacing:.06em;margin-top:.5cqw;text-transform:uppercase}
+.locandina .tondo.dx span{margin:0 0 .4cqw}
+.locandina .tondo.dx b{font-size:5.6cqw}.locandina .tondo.dx b sup{font-size:.5em;vertical-align:.75em;margin-left:.04em}
+.locandina .tondo.dx.nd b{font-size:2.3cqw;letter-spacing:0;text-align:center;line-height:1.05}
+.locandina .citta{position:absolute;left:19%;right:19%;top:8%;text-align:center;font-weight:900;font-size:10.4cqw;line-height:1;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
+.locandina .citta.lunga{font-size:7.6cqw;top:16%}
+.locandina .luogo{position:absolute;left:17%;right:17%;bottom:7%;text-align:center;font-weight:700;font-size:2.05cqw;letter-spacing:.01em;text-transform:uppercase;line-height:1.15}
+.tappe article.su{border-color:#ff5a6a;background:#ff5a6a1f}
+@media(max-width:900px){.mar{grid-template-columns:1fr}.locandina{max-width:460px;transform:none}}
+.mini .sotto{font-size:clamp(18px,1.8vw,22px);color:#f3dfe3;max-width:48ch}
+.tappe{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-top:clamp(36px,5vw,64px)}
+.tappe article{cursor:pointer;transition:border-color .2s,background .2s;border:1px solid #ffffff22;border-radius:20px;padding:20px;background:#ffffff08;backdrop-filter:blur(10px)}
+.tappe .gg{font-size:46px;font-weight:700;letter-spacing:-.05em;line-height:1}
+.tappe .mm{color:#ffb2bd;font-size:14px}
+.tappe h3{margin:14px 0 4px;font-size:19px}
+.posti{height:6px;background:#ffffff1c;border-radius:6px;margin:12px 0 6px;overflow:hidden}
+.posti i{display:block;height:100%;background:linear-gradient(90deg,#ff9a5a,var(--acc))}
+.tappe .bt{margin-top:12px;min-height:40px;padding:0 16px;font-size:14px}
+
+/* stampa */
+.com{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.com .d{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.com .f{display:flex;gap:8px}
+.com .f a{font-size:13.5px;font-weight:600;padding:7px 13px;border:1px solid var(--line2);border-radius:10px;text-decoration:none}
+.com .f a:hover{background:#ffffff10}
+@media(max-width:620px){.com{grid-template-columns:minmax(0,1fr)}}
+
+/* modulo */
+.modulo{display:grid;gap:16px}
+.esito{border:1px solid #3d7bff66;background:#3d7bff1a;border-radius:14px;padding:14px 16px;font-weight:500}
+.importi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.importi button{font:700 22px var(--f);letter-spacing:-.03em;min-height:72px;border-radius:16px;border:1px solid var(--line2);background:#ffffff06;color:var(--ink);cursor:pointer}
+.importi button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);box-shadow:0 10px 30px #ff4d6340}
+.prog{height:10px;border-radius:10px;background:#ffffff12;overflow:hidden;margin:16px 0 8px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#ff9a5a);border-radius:10px}
+
+/* app area riservata */
+.accesso{max-width:480px;margin:0 auto;text-align:center}
+.accesso .pan{text-align:left;margin-top:26px}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--p1);margin-block:24px 80px;min-height:720px}
+.lato{border-right:1px solid var(--line);padding:16px 12px;background:#080c19}
+.lato .chi{display:flex;gap:10px;align-items:center;padding:8px 8px 18px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.av{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blu),#6ea0ff);display:grid;place-items:center;font-weight:700;flex:none}
+.lato .chi b{display:block;font-size:14px;line-height:1.25}
+.lato .chi span{font-size:12.5px;color:var(--mute)}
+.lato button{display:flex;align-items:center;gap:10px;width:100%;font:500 14.5px var(--f);min-height:42px;padding:0 12px;border:0;border-radius:10px;background:transparent;color:#c6cde3;cursor:pointer;text-align:left}
+.lato button:hover{background:#ffffff0a}
+.lato button[aria-current]{background:#3d7bff22;color:#fff;box-shadow:inset 2px 0 var(--blu)}
+.lato button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;flex:none}
+.lato .n{margin-left:auto;background:var(--acc);color:#fff;border-radius:999px;font-size:11.5px;padding:1px 8px;font-weight:600}
+.cima{display:flex;align-items:center;gap:12px;padding:14px clamp(16px,2.4vw,28px);border-bottom:1px solid var(--line)}
+.cerca{flex:1;display:flex;align-items:center;gap:10px;height:42px;border:1px solid var(--line);border-radius:12px;padding:0 14px;color:var(--mute);font-size:14.5px;max-width:420px}
+.cerca kbd{margin-left:auto;font:500 12px var(--f);border:1px solid var(--line2);border-radius:6px;padding:1px 6px}
+.corpo{padding:clamp(18px,2.6vw,32px)}
+.corpo h2{font-size:clamp(28px,3vw,40px)}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.kpi div{border:1px solid var(--line);border-radius:18px;padding:18px;background:linear-gradient(160deg,var(--p2),var(--p1))}
+.kpi b{display:block;font-size:32px;letter-spacing:-.04em;line-height:1.1;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .ok{color:#7ff0b4}
+.kpi svg{width:100%;height:28px;display:block;margin-top:8px}
+@media(max-width:1000px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.live{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-radius:20px;padding:22px 24px;margin-bottom:16px;background:radial-gradient(70% 120% at 100% 0%,#3d7bff66,transparent 60%),#0f1a3d;border:1px solid #3d7bff55}
+.live h3{margin:6px 0 4px;font-size:24px}
+.live .cdm{display:flex;gap:10px}
+.live .cdm div{text-align:center;min-width:58px;padding:8px;border-radius:12px;background:#05070e80}
+.live .cdm b{display:block;font-size:26px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.live .cdm span{font-size:12px;color:var(--mute)}
+.todo li{align-items:center}
+.todo .bt{min-height:36px;padding:0 14px;font-size:13.5px}
+.sala{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+.video{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:center;gap:8px;border-radius:18px;background:#03050b;padding:8px;border:1px solid var(--line)}
+.video i{aspect-ratio:4/3;border-radius:12px;background:linear-gradient(160deg,#18224a,#0c1229);display:grid;place-items:center;position:relative;font-style:normal;transition:box-shadow .3s}
+.video i .av{width:46px;height:46px;border-radius:50%;font-size:15px}
+.video i small{position:absolute;left:8px;bottom:6px;font-size:12px;color:#c6cde3}
+.video i.parla{box-shadow:0 0 0 2px #3ee08f,0 0 24px #3ee08f55}
+.voto{border:1px solid var(--line);border-radius:18px;padding:20px;background:#080c19}
+.opz{display:grid;gap:8px;margin-top:14px}
+.opz button{font:600 15px var(--f);min-height:50px;border-radius:14px;border:1px solid var(--line2);background:#ffffff06;color:var(--ink);cursor:pointer;transition:all .2s}
+.opz button:hover{border-color:var(--blu);background:#3d7bff1f}
+.ris{display:grid;gap:12px;margin-top:14px}
+.ris .r{display:grid;gap:4px}
+.ris .r div{display:flex;justify-content:space-between;font-size:14px}
+.ris .t{height:10px;border-radius:10px;background:#ffffff10;overflow:hidden}
+.ris .t i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,var(--blu),var(--blu2));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:1000px){.app{grid-template-columns:minmax(0,1fr)}.lato{display:flex;overflow-x:auto;gap:4px;border-right:0;border-bottom:1px solid var(--line)}.lato .chi{display:none}.lato button{width:auto;flex:none}.sala{grid-template-columns:minmax(0,1fr)}.cerca{display:none}}
+.compo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.quadro{position:relative;aspect-ratio:1;border-radius:18px;padding:8%;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:radial-gradient(80% 80% at 100% 0%,#3d7bffaa,transparent 60%),radial-gradient(60% 60% at 0% 100%,#ff4d6380,transparent 60%),#070b18;border:1px solid var(--line);max-width:440px;transition:aspect-ratio .3s}
+.quadro b{font-size:clamp(24px,3vw,38px);letter-spacing:-.04em;line-height:1.02}
+.quadro small{font-size:13px;color:#c6cde3}
+@media(max-width:760px){.compo{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);font-size:15px}
+th{font-size:13px;color:var(--mute);font-weight:500}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+
+
+/* palchi delle animazioni */
+.palco{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#03050b;aspect-ratio:21/9;margin-bottom:24px}
+.palco canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(max-width:700px){.palco{aspect-ratio:4/5}}
+.tabwrap{display:grid;place-items:center;padding:clamp(18px,3vw,36px) 10px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(70% 80% at 50% 30%,#101833,#03050b);margin-bottom:18px}
+.griglia{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(2px,.4vw,5px);width:min(100%,980px)}
+.c{position:relative;aspect-ratio:3/4;border-radius:clamp(3px,.5vw,7px);background:linear-gradient(#1a2242 49.5%,#0a0f22 50.5%);display:grid;place-items:center;font:700 clamp(11px,2.5vw,34px)/1 "Geist Mono",ui-monospace,monospace;color:#f2f5ff;box-shadow:inset 0 0 0 1px #ffffff12,0 2px 6px #0008;overflow:hidden}
+.c::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#000a}
+.c.f{animation:flip .09s linear}.c.b{color:var(--blu2)}
+@keyframes flip{50%{transform:scaleY(.15)}}
+.chiaro{position:relative;background:radial-gradient(60% 80% at 50% 50%,#0d1633,#05070e 75%);overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line)}
+.chiaro canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.chiaro .capo{min-height:min(520px,70vh);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.chiaro .capo::before{display:none}
+.chiaro .capo p{margin-inline:auto}
+
+/* menu a palette */
+nav.menu a .l.he,a.pal .l.he{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",Arial,sans-serif;font-size:15px;font-weight:700}@media(max-width:1240px){nav.menu a .l.he{font-size:19px}}
+.barra a.pal.acc{padding:4px 4px}
+.barra a.pal.acc .l{width:19px;height:30px;font-size:17px;line-height:30px;border-radius:3.5px}
+.barra a.pal.acc .l.he{font-size:20px;line-height:30px}
+.barra a.pal{background:transparent!important;border:1px solid transparent;min-height:0;padding:7px 6px;gap:1px;box-shadow:none!important;transform:none!important}
+.barra a.pal.gh .l:not(.s){background:linear-gradient(#24305c 49%,#121a3a 51%);color:#fff;box-shadow:inset 0 0 0 1px #9cbcff3a}
+.barra a.pal.acc .l:not(.s){background:linear-gradient(#ff5a6a 49%,#e23a4c 51%);color:#fff;box-shadow:inset 0 0 0 1px #ffffff26}
+.barra a.pal.gh:hover .l:not(.s){background:linear-gradient(#3d7bff 49%,#2a62e0 51%)}
+.barra a.pal.acc:hover .l:not(.s){background:linear-gradient(#ff7280 49%,#f0485a 51%)}
+nav.menu a{display:flex;align-items:center;gap:1px;padding:9px 6px}
+nav.menu a .l,a.pal .l{width:12px;height:21px;border-radius:2.5px;background:linear-gradient(#1b2446 49%,#0b1024 51%);box-shadow:inset 0 0 0 1px #ffffff10;font:700 11.5px/21px "Geist Mono",ui-monospace,monospace;color:#dfe6ff;text-align:center;position:relative;overflow:hidden}
+nav.menu a .l::after,a.pal .l::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0009}
+nav.menu a .l.s,a.pal .l.s{background:transparent;box-shadow:none}
+nav.menu a .l.f,a.pal .l.f{animation:flip .08s linear}
+nav.menu a:hover,nav.menu a[aria-current]{background:transparent;box-shadow:none}
+nav.menu a:hover .l:not(.s){background:linear-gradient(#24305c 49%,#121a3a 51%);color:#fff}
+nav.menu a[aria-current] .l:not(.s){background:linear-gradient(#3d7bff 49%,#2a62e0 51%);color:#fff}
+@media(max-width:1440px){.marchio span{display:none}}
+@media(max-width:1240px){nav.menu{display:none;position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}#apri{display:inline-flex}nav.menu a{padding:10px 8px}nav.menu a .l{width:17px;height:28px;font-size:15px;line-height:28px}}
+
+/* pagina d'ingresso */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(60% 50% at 50% 45%,#0f1a3d,#05070e 70%);transition:opacity .7s}
+#intro.via{opacity:0;pointer-events:none}
+#intro canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#intro .ingresso{position:absolute;left:0;right:0;bottom:max(28px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:0 16px;text-align:left}
+#intro .ingresso b{display:block;font-size:17px;letter-spacing:-.01em}
+#intro .ingresso span{display:block;font-size:14px;color:var(--mute);min-height:1.4em}
+#intro .ingresso img{width:56px;height:56px}
+#intro #entra{animation:compari .6s ease both;padding:8px 18px;font-size:14px;min-height:0}
+#intro #entra{background:transparent;color:rgba(255,255,255,.32);border-color:rgba(255,255,255,.16);box-shadow:none;transition:color .5s,background .5s,border-color .5s}
+#intro #entra:hover,#intro.tastiera #entra:focus{background:#fff;color:#05070e;border-color:#fff}
+#intro:not(.tastiera) #entra:focus{outline:none}
+#introNome[hidden]{display:none!important}
+@keyframes compari{from{opacity:0;transform:translateY(8px)}}
+body.chiuso{overflow:hidden}
+footer{padding-block:clamp(60px,9vw,140px) 28px;position:relative;overflow:hidden;background:linear-gradient(180deg,transparent,var(--bg) clamp(120px,14vw,220px))}
+footer .coda{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;font-size:12.5px;color:#7d87a6;letter-spacing:.01em}
+footer .coda nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .coda a,footer .coda button{color:#7d87a6;text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;transition:color .2s}
+footer .coda a:hover,footer .coda button:hover{color:#fff}
+footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,monospace;letter-spacing:.08em}
+@media(max-width:700px){footer .coda{flex-direction:column;align-items:flex-start}}
+.piede{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:28px}
+.piede a{display:block;text-decoration:none;padding:4px 0;color:#c6cde3}
+.piede a:hover{color:#fff}
+.piede h3{font-size:15px;color:var(--mute);font-weight:500;letter-spacing:0}
+.gigante{font-size:clamp(96px,26vw,420px);text-align:center;font-weight:800;letter-spacing:-.07em;line-height:.8;margin:0 0 clamp(24px,4vw,56px);background:linear-gradient(180deg,#ffffff22,transparent 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+@media(max-width:760px){.piede{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div id="intro" role="dialog" aria-modal="true" aria-label="Introduzione">
+  <canvas id="particelle" role="img" aria-label="Particelle di luce che compongono a turno l'Italia, Israele e la sigla UAII"></canvas>
+  <div class="ingresso"><span id="introNome" hidden></span><button type="button" class="bt" id="entra" hidden>Entra</button></div>
+</div>
+<div class="bozza">Bozza riservata al Consiglio dell'Unione · contenuti ed elenchi di esempio</div>
+<header><div class="w">
+  <div class="barra">
+    <a class="marchio" href="#home" aria-label="UAII, pagina iniziale">
+      <img src="logo.svg" alt="" width="46" height="46">
+      <div><b>UAII</b><span>Unione Associazioni Italia-Israele</span></div>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu principale">
+      <a href="#unione" data-he="האיחוד">L'Unione</a><a href="#associazioni" data-he="אגודות">Associazioni</a><a href="#eventi" data-he="אירועים">Eventi</a><a href="#notizie" data-he="חדשות">Notizie</a><a class="mob" href="#area" data-he="אזור אישי">Area riservata</a>
+    </nav>
+    <span class="soc-h" id="socHead"></span>
+    <a class="bt gh pal" href="#area" data-he="אזור אישי">Area riservata</a>
+    <a class="bt acc pal" href="#sostienici" data-he="תרמו">Dona</a>
+    <button class="bt gh" id="apri" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</div></header>
+
+<main>
+<!-- HOME -->
+<section data-v="home">
+  <div class="eroe"><canvas id="rete" role="img" aria-label="Mappa del Mediterraneo: l'Italia a punti con le città delle associazioni, unite a Israele da una rete di collegamenti luminosi"></canvas><div class="vel"></div><div class="w">
+    <div class="g">
+      <div class="testa">
+        <span class="chip"><i></i>Una rete, da Torino a Latina, collegata a Israele</span>
+        <h1 style="margin-top:22px"><span class="sp">Italia</span><span class="sp grad">Israele.</span><span class="sp">Connesse.</span></h1>
+      </div>
+      <div class="eroe-basso">
+        <p class="lead">L'Unione mette in rete le associazioni Italia Israele di tutta Italia: iniziative nazionali, eventi, informazione e una piattaforma comune per ogni associazione.</p>
+        <div class="cta"><a class="bt" href="#associazioni">Esplora la rete <span class="fr">→</span></a><a class="bt gh" href="#unione">Chi siamo</a></div>
+      </div>
+    </div>
+    <div class="dati" id="dati"></div>
+    <p class="small" style="margin-top:10px">Numeri e città di esempio</p>
+  </div></div>
+
+  <div class="band"><div class="w">
+    <div class="tit"><h2>Tutto l'ecosistema, in un solo posto</h2><p>Iniziative nazionali, area riservata per le associazioni, donazioni e informazione: una piattaforma progettata per crescere.</p></div>
+    <div class="bento">
+      <a class="box b4 tour" href="#maryam">
+        <span class="chip"><i></i>Iniziativa nazionale · mini-sito</span>
+        <h3 style="margin-top:18px">Il tour di Maryam</h3>
+        <p class="mute">Tappe in tutta Italia, accrediti con QR, materiali e rassegna stampa.</p>
+        <div class="linea giu" id="lineaHome"></div>
+      </a>
+      <a class="box b2" href="#area">
+        <span class="chip ok"><i></i>Area riservata</span>
+        <h3 style="margin-top:18px">La piattaforma delle associazioni</h3>
+        <div class="mini-ui">
+          <div class="r"><span>Affiliazione 2027</span><span class="chip ok" style="padding:2px 10px"><i></i>In regola</span></div>
+          <div class="r"><span>Votazione aperta</span><span style="color:var(--blu2)">Punto 2</span></div>
+          <div class="r"><span>Accrediti tappa</span><span>84 / 120</span></div>
+        </div>
+      </a>
+      <a class="box b2 dono" href="#sostienici">
+        <span>Sostienici</span>
+        <div class="big" style="margin:auto 0 12px">18 €</div>
+        <p style="margin:0">Dona in multipli di 18, chai, vita. Carta, Apple Pay, PayPal, Satispay.</p>
+      </a>
+      <a class="box b2" href="#ricorrenze">
+        <h3>Le date che ricordiamo</h3>
+        <p class="mute">Dal Giorno della Memoria al 7 ottobre: le ricorrenze dell'anno.</p>
+        <div class="barre giu"><div><i style="width:86%"></i></div><div><i style="width:64%"></i></div><div><i style="width:42%"></i></div></div>
+      </a>
+      <div class="box b2">
+        <h3>Seguici</h3>
+        <p class="mute">I canali ufficiali dell'Unione. Quelli di ogni associazione sono nella sua scheda.</p>
+        <div class="icone" id="iconeHome"></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="w">
+    <div class="tit"><h2>In calendario</h2><div class="frecce"><button type="button" data-sc="-1" aria-label="Precedenti">←</button><button type="button" data-sc="1" aria-label="Successivi">→</button></div></div>
+    <div class="scorri" id="scorri"></div>
+    <p class="small" style="margin-top:8px">Eventi di esempio</p>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="w">
+    <div class="tit"><h2>Notizie</h2><a href="#notizie">Tutte le notizie →</a></div>
+    <div class="not" id="notHome"></div>
+    <p class="small" style="margin-top:10px">Titoli di esempio</p>
+  </div></div>
+</section>
+
+<!-- UNIONE -->
+<section data-v="unione">
+  <div class="w capo"><span class="chip"><i></i>L'Unione</span><h1 style="margin-top:20px">Tante associazioni, <span class="grad">una sola Unione.</span></h1><p>Chi siamo, come siamo organizzati, i documenti ufficiali.</p></div>
+  <div class="w due" style="padding-bottom:100px">
+    <div>
+      <div class="pan" style="margin-bottom:14px"><h3>Chi siamo</h3><p class="mute" style="margin:0">Testo di presentazione dell'Unione: origini, scopi statutari, rapporto con le associazioni affiliate e con le istituzioni italiane e israeliane. Il testo definitivo sarà fornito dal Consiglio.</p></div>
+      <div class="organi">
+        <div><b>Presidenza</b><span class="small">Presidente e vicepresidenti</span></div>
+        <div><b>Consiglio direttivo</b><span class="small">Eletto dall'assemblea</span></div>
+        <div><b>Assemblea</b><span class="small">Le associazioni, tramite i delegati</span></div>
+        <div><b>Revisori</b><span class="small">Controllo dei conti</span></div>
+      </div>
+      <p class="small" style="margin-top:10px">Nomi e cariche da inserire</p>
+    </div>
+    <aside class="pan">
+      <h3>Documenti ufficiali</h3>
+      <ul class="lista"><li>Statuto <span class="small">PDF</span></li><li>Regolamento di affiliazione <span class="small">PDF</span></li><li>Bilancio e rendiconto <span class="small">PDF</span></li><li>Verbali dell'assemblea <span class="small">Area riservata</span></li></ul>
+      <h3 style="margin-top:26px">Affiliarsi</h3>
+      <p class="mute">Un'associazione che condivide lo statuto dell'Unione chiede l'affiliazione online: dati, statuto, delibera del direttivo e quota annuale.</p>
+      <a class="bt blu" href="#area">Richiedi l'affiliazione <span class="fr">→</span></a>
+    </aside>
+  </div>
+</section>
+
+<!-- ASSOCIAZIONI -->
+<section data-v="associazioni">
+  <div class="w capo"><span class="chip"><i></i>La rete</span><h1 style="margin-top:20px">Le associazioni</h1><p>Tocca una città sulla mappa, o un nome nell'elenco, per aprire la scheda dell'associazione: contatti, sito, canali social e prossimi eventi.</p></div>
+  <div class="w" style="padding-bottom:100px">
+    <div class="carta">
+      <div class="carta-map" id="cartaMap"></div><div class="scheda" id="scheda" role="dialog" aria-live="polite" hidden></div>
+      <ul class="carta-elenco" id="cartaElenco" aria-label="Elenco delle associazioni"></ul>
+    </div>
+    <p class="small" style="margin-top:16px">Elenco provvisorio delle sedi; contatti, presidenti e canali sono da inserire. Il sito di Alessandria è reale.</p>
+  </div>
+</section>
+
+<!-- MINI-SITO -->
+<section data-v="maryam">
+  <div class="mini"><div class="w" style="padding-bottom:clamp(56px,8vw,110px)">
+    <div class="nav2"><a href="#maryam">Il tour di Maryam</a><a href="#tappe">Tappe</a><a href="#accredito">Accredito</a><a href="#eventi">← Tutti gli eventi</a></div>
+    <div class="mar">
+      <div>
+        <span class="chip" style="color:#ffb2bd"><i></i>Tour italiano · gennaio 2027</span>
+        <p class="pre">Dal Libano a Israele</p>
+        <h1>Oltre il<br>confine</h1>
+        <p class="chi">Maryam Younnes <span>Forbes Israel · 30 under 30 · 2025</span></p>
+        <p class="sotto">La testimonianza di una libanese cristiana su Medio Oriente, memoria, pace e disincanto. Sette tappe in sette città, con le associazioni Italia Israele del territorio.</p>
+        <div class="cta"><a class="bt acc" href="#accredito">Chiedi l'accredito <span class="fr">→</span></a><a class="bt gh" href="maryam.jpg" download="Oltre-il-confine-locandina.jpg">Scarica la locandina</a></div>
+      </div>
+      <figure class="locandina" aria-label="Locandina del tour">
+        <img src="maryam.jpg" width="1000" height="1411" alt="Locandina: Oltre il confine, Maryam Younnes, tour italiano gennaio 2027">
+        <div class="evid" aria-hidden="true"></div><figcaption class="fascia"><div class="tondo sx"><b id="lcG">25</b><span id="lcM">gennaio</span></div><div class="citta" id="lcCitta">Alessandria</div><div class="tondo dx" id="lcOra"></div><div class="luogo" id="lcLuogo"></div></figcaption>
+      </figure>
+    </div>
+    <div class="tappe" id="tappe"></div>
+    <p style="color:#ffb2bd;font-size:14px;margin-top:14px">Date dalla locandina; posti di esempio. Tocca una tappa: la locandina la evidenzia e mostra città, ora e sede.</p>
+  </div></div>
+  <div class="w due band" id="accredito">
+    <div class="pan">
+      <h2>Accredito</h2>
+      <form class="modulo" id="formAccr">
+        <div><label for="aTappa">Tappa</label><select id="aTappa"></select></div>
+        <div class="organi" style="gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))"><div style="padding:0;border:0;background:none"><label for="aNome">Nome e cognome</label><input id="aNome" required autocomplete="name"></div><div style="padding:0;border:0;background:none"><label for="aMail">Email</label><input id="aMail" type="email" required autocomplete="email"></div></div>
+        <div><label for="aTipo">Partecipo come</label><select id="aTipo"><option>Pubblico</option><option>Socio di un'associazione</option><option>Giornalista</option><option>Autorità</option></select></div>
+        <button class="bt acc" style="justify-self:start">Chiedi l'accredito <span class="fr">→</span></button>
+        <div class="esito" id="esitoAccr" hidden></div>
+      </form>
+    </div>
+    <aside class="pan"><h3>Materiali</h3><ul class="lista"><li>Presentazione del progetto <span class="small">PDF</span></li><li>Locandina delle tappe <span class="small">PNG</span></li><li>Kit social per le associazioni <span class="small">ZIP</span></li><li>Galleria fotografica <span class="small">Dopo le tappe</span></li></ul></aside>
+  </div>
+</section>
+
+<!-- EVENTI -->
+<section data-v="eventi">
+  <div class="w capo"><span class="chip"><i></i>Calendario nazionale</span><h1 style="margin-top:20px">Eventi</h1><p>Le iniziative dell'Unione, gli eventi proposti dalle associazioni e le date che ricordiamo.</p><nav class="sch-ev" aria-label="Sezioni degli eventi"><a href="#eventi" aria-current="true">Calendario</a><a href="#ricorrenze">Le date che ricordiamo</a></nav></div>
+  <div class="w" style="padding-bottom:100px">
+    <div class="filtri" id="filtroEv"></div>
+    <div class="ass" id="elencoEv"></div>
+    <p class="small" style="margin-top:16px">Eventi di esempio</p>
+  </div>
+  <div class="w ric-w" id="ricorrenze">
+    <div class="tit"><h2>Le date che ricordiamo</h2><p>Memoria della Shoah, storia d'Israele e storia degli ebrei italiani nel corso dell'anno.</p></div>
+    <ol class="ric" id="ric"></ol>
+    <p class="small" style="margin-top:16px">Le giornate nazionali d'Israele cambiano data ogni anno: qui indichiamo quella del 2027.</p>
+  </div>
+</section>
+
+<!-- NOTIZIE -->
+<section data-v="notizie">
+  <div class="w capo"><span class="chip"><i></i>Notizie</span><h1 style="margin-top:20px">Notizie</h1><p>Comunicati dell'Unione e notizie dalle associazioni, con versione audio e immagini pronte per i social.</p></div>
+  <div class="w" style="padding-bottom:100px"><div class="not" id="notTutte"></div><p class="small" style="margin-top:10px">Titoli di esempio</p></div>
+</section>
+
+<!-- STAMPA: pagina di servizio, non collegata al menu; il link si manda alle redazioni -->
+<section data-v="stampa">
+  <div class="w capo"><span class="chip"><i></i>Per i giornalisti</span><h1 style="margin-top:20px">Sala stampa</h1><p>Comunicati, materiali e contatti per giornalisti e redazioni. Tutto si scarica liberamente e si può pubblicare citando la fonte.</p><p class="servizio">Bozza · pagina di servizio: non compare nel menu, il link si manda alle redazioni.</p></div>
+  <div class="w" style="padding-bottom:110px">
+    <div class="sala-tab" role="tablist" aria-label="Sezioni della sala stampa">
+      <button role="tab" type="button" aria-selected="true" data-s="com">Comunicati <span id="nCom"></span></button><button role="tab" type="button" aria-selected="false" data-s="logo">Logo <span>3</span></button><button role="tab" type="button" aria-selected="false" data-s="uni">L'Unione</button>
+    </div>
+    <div class="sala-p" data-s="com"><p class="nota">«Copia» copia il testo pulito, con titolo, data, link e contatti. Cliccando sul titolo si legge il comunicato.</p><div id="cs"></div><p class="small" style="margin-top:14px">Comunicati di esempio</p></div>
+    <div class="sala-p" data-s="logo" hidden>
+      <div class="kit">
+        <figure><div class="lg chiaro"><img src="logo.svg" alt="Logo dell'Unione"></div><figcaption>Logo<span><a href="logo.svg" download>SVG</a><a href="#stampa">PNG</a></span></figcaption></figure>
+        <figure><div class="lg"><img src="logo.svg" alt="Logo dell'Unione su fondo scuro"></div><figcaption>Logo per fondi scuri<span><a href="logo.svg" download>SVG</a><a href="#stampa">PNG</a></span></figcaption></figure>
+        <figure><div class="lg chiaro oriz"><img src="logo.svg" alt=""><b>Unione Associazioni<br>Italia-Israele</b></div><figcaption>Logo orizzontale<span><a href="#stampa">PNG</a></span></figcaption></figure>
+      </div>
+      <p class="nota" style="margin-top:18px">Vi chiediamo di non alterarne proporzioni e colori. Per la stampa in grande formato il file vettoriale si chiede a stampa@uaii.it.</p>
+    </div>
+    <div class="sala-p" data-s="uni" hidden>
+      <div class="due" style="align-items:start">
+        <div class="pan"><p>L'Unione Associazioni Italia-Israele riunisce le associazioni Italia Israele attive sul territorio nazionale, oggi a Torino, Asti, Cuneo, Alba Roero Bra, Alessandria, Savona, Parma, Verona, Ferrara, Livorno, Firenze, Grosseto e Latina.</p><p style="margin-bottom:0">Promuove la conoscenza di Israele, l'amicizia tra i due Paesi e il contrasto all'antisemitismo, coordinando iniziative nazionali come il tour «Oltre il confine» con Maryam Younnes.</p><p class="small" style="margin:14px 0 0">Testo di esempio, da approvare dal Consiglio.</p></div>
+        <aside class="pan"><h3>Contatti per la stampa</h3><p class="mute" style="margin-bottom:0">Ufficio stampa dell'Unione<br>stampa@uaii.it<br>www.uaii.it</p><a class="bt blu" style="margin-top:18px" href="#accredito">Accrediti al tour di Maryam <span class="fr">→</span></a></aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL: pagina di servizio, non collegata al menu -->
+<section data-v="social">
+  <div class="w capo"><span class="chip"><i></i>Diffusione</span><h1 style="margin-top:20px">Post social</h1><p>Scegli un comunicato: immagini e testi pronti per ogni canale, con il marchio dell'Unione.</p><p class="servizio">Pagina di servizio, non collegata al menu.</p></div>
+  <div class="w" style="padding-bottom:110px">
+    <div class="modulo" style="max-width:640px;margin-bottom:26px"><div><label for="soSorg">Comunicato</label><select id="soSorg"></select></div></div>
+    <div class="so-img">
+      <figure><canvas id="soIG" width="1080" height="1080"></canvas><figcaption>Instagram · 1080 × 1080<button type="button" class="bt gh" data-scarica="soIG">Scarica</button></figcaption></figure>
+      <figure><canvas id="soFB" width="1080" height="1350"></canvas><figcaption>Facebook · 1080 × 1350<button type="button" class="bt gh" data-scarica="soFB">Scarica</button></figcaption></figure>
+    </div>
+    <div class="so-canali" id="soCanali"></div>
+    <p class="small" style="margin-top:22px"><a href="#stampa">Vai alla sala stampa</a> · <a href="https://business.facebook.com/latest/composer" target="_blank" rel="noopener">Apri Meta Business Suite</a></p>
+  </div>
+</section>
+
+<!-- SOSTIENICI -->
+<section data-v="sostienici">
+  <div class="chiaro"><canvas id="nastri" aria-hidden="true"></canvas><div class="w capo"><span class="chip"><i></i>Sostienici</span><h1 style="margin-top:20px">Ogni gesto <span class="grad">costruisce ponti.</span></h1><p>Donazioni libere o mensili, campagne con obiettivo, 5×1000 e bonifico.</p></div></div>
+  <div class="w due band" style="padding-bottom:100px">
+    <form class="pan modulo" id="formDona">
+      <div class="filtri" id="freq" style="margin:0"><button type="button" aria-pressed="true">Una volta</button><button type="button" aria-pressed="false">Ogni mese</button></div>
+      <div class="importi" id="importi"></div>
+      <div><label for="dAltro">Altro importo in euro</label><input id="dAltro" type="number" min="1" inputmode="decimal"></div>
+      <div><label for="dDest">Destinazione</label><select id="dDest"><option>Dove serve di più</option><option>Il tour di Maryam</option><option>Progetti con le scuole</option></select></div>
+      <button class="bt acc" style="justify-self:start">Continua al pagamento sicuro <span class="fr">→</span></button>
+      <p class="small" style="margin:0">Carta, Apple Pay, Google Pay, PayPal, Satispay. Ricevuta automatica per email.</p>
+      <div class="esito" id="esitoDona" hidden></div>
+    </form>
+    <aside class="pan">
+      <span class="chip"><i></i>Campagna in corso</span>
+      <h3 style="margin-top:14px">Progetti con le scuole</h3>
+      <div class="prog"><i style="width:62%"></i></div>
+      <p class="small">6.200 € su 10.000 € · dati di esempio</p>
+      <ul class="lista" style="margin-top:14px"><li><b>5×1000</b><span class="small">Codice fiscale dell'Unione</span></li><li><b>Bonifico</b><span class="small">IBAN dell'Unione</span></li></ul>
+    </aside>
+  </div>
+</section>
+
+<!-- AREA RISERVATA -->
+<section data-v="area">
+  <div id="login" class="band"><div class="w accesso">
+    <img src="logo.svg" alt="" width="96" height="96" style="display:block;margin:0 auto 18px"><span class="chip ok"><i></i>Accesso sicuro senza password</span>
+    <h1 style="margin-top:20px;font-size:clamp(40px,6vw,72px)">Area riservata</h1>
+    <p class="mute" style="margin-inline:auto">Per le associazioni affiliate e per la segreteria dell'Unione. Si entra con l'email registrata o con una passkey.</p>
+    <form class="pan modulo" id="formLogin">
+      <div><label for="lMail">Email</label><input id="lMail" type="email" autocomplete="email" placeholder="presidente@associazione.it"></div>
+      <button class="bt blu" style="justify-content:center">Ricevi il codice</button>
+      <button type="button" class="bt gh" id="demo" style="justify-content:center">Apri la dimostrazione con dati di prova</button>
+    </form>
+  </div></div>
+  <div id="cruscotto" hidden><div class="w">
+    <div class="app">
+      <nav class="lato" aria-label="Area riservata">
+        <div class="chi"><img src="logo.svg" alt="" width="38" height="38" style="flex:none"><div><b>Italia Israele • Alessandria</b><span>Delegato al voto</span></div></div>
+        <button data-t="pan" aria-current="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Panoramica</button>
+        <button data-t="ass"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg>Assemblea e voto<span class="n">Live</span></button>
+        <button data-t="ev"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Eventi e accrediti</button>
+        <button data-t="doc"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Documenti</button>
+        <button data-t="dati"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>La mia associazione</button>
+        <button data-t="esci"><svg viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>Esci</button>
+      </nav>
+      <div>
+        <div class="cima"><div class="cerca">Cerca documenti, eventi, votazioni <kbd>⌘K</kbd></div><span class="chip ok" style="margin-left:auto"><i></i>Dati di prova</span></div>
+        <div class="corpo">
+          <div data-p="pan">
+            <h2>Shalom, Alessandria</h2>
+            <div class="live">
+              <div><span class="chip"><i></i>Prossima assemblea</span><h3>Assemblea delle associazioni</h3><span class="mute">Domenica 14 febbraio 2027, ore 10 · online e a Roma</span></div>
+              <div class="cdm" id="cdm"></div>
+              <button class="bt" data-vai="ass">Entra nella sala <span class="fr">→</span></button>
+            </div>
+            <div class="kpi" id="kpi"></div>
+            <div class="pan"><h3>Da fare</h3><ul class="lista todo">
+              <li>Confermare il delegato al voto <button class="bt gh" data-vai="dati">Conferma</button></li>
+              <li>Caricare il verbale di approvazione del bilancio <span class="chip" style="color:#ffb2bd"><i></i>Entro il 30 aprile</span></li>
+              <li>Preparare i post per la tappa del tour <button class="bt gh" data-vai="soc">Componi</button></li>
+            </ul></div>
+          </div>
+          <div data-p="ass" hidden>
+            <span class="chip"><i></i>In diretta · 18 associazioni collegate su 24</span>
+            <h2 style="margin-top:14px">Assemblea delle associazioni</h2>
+            <div class="sala">
+              <div class="video" id="video"></div>
+              <div class="voto" id="voto"></div>
+            </div>
+            <div class="pan" style="margin-top:14px"><h3>Ordine del giorno</h3><ul class="lista"><li>1. Approvazione del verbale precedente <span class="chip ok"><i></i>Approvato</span></li><li>2. Programma delle iniziative 2027 <span class="chip"><i></i>In votazione</span></li><li>3. Bilancio preventivo</li><li>4. Varie ed eventuali</li></ul></div>
+          </div>
+          <div data-p="ev" hidden>
+            <h2>Eventi e accrediti</h2>
+            <div class="pan"><div class="scroll"><table class="stack"><thead><tr><th>Evento</th><th>Data</th><th>Accrediti</th><th>Stato</th></tr></thead><tbody id="tabEv"></tbody></table></div></div>
+            <div class="cta"><button class="bt blu">Proponi un evento</button><button class="bt gh">Apri il controllo ingressi con QR</button></div>
+          </div>
+          <div data-p="doc" hidden>
+            <h2>Documenti</h2>
+            <div class="pan"><ul class="lista"><li>Circolare 1/2027: calendario delle iniziative <span class="small">8 gennaio</span></li><li>Convocazione dell'assemblea <span class="small">20 gennaio</span></li><li>Bilancio preventivo 2027 <span class="small">25 gennaio</span></li><li>Ricevuta quota di affiliazione 2027 <span class="small">12 gennaio</span></li></ul></div>
+          </div>
+          <div data-p="dati" hidden>
+            <h2>La mia associazione</h2>
+            <form class="pan modulo" id="formDati">
+              <div><label for="xNome">Denominazione</label><input id="xNome" value="Associazione Italia Israele • Alessandria"></div>
+              <div><label for="xSito">Sito</label><input id="xSito" value="www.italiaisraeleal.it"></div>
+              <div><label for="xDel">Delegato al voto</label><select id="xDel"><option>Nome Cognome</option><option>Altro consigliere</option></select></div>
+              <button class="bt blu" style="justify-self:start">Salva</button><div class="esito" id="esitoDati" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="w">
+  <div class="gigante" aria-hidden="true">UAII</div>
+  <div class="coda">
+    <span>© 2026 Unione Associazioni Italia-Israele</span>
+    <nav aria-label="Collegamenti di servizio"><a href="#unione">Chi siamo</a><a href="#sostienici">Sostienici</a><a href="#">Privacy</a><a href="#">Cookie</a><button type="button" id="rivedi">Rivedi l'introduzione</button></nav>
+    <span class="soc"><a href="https://www.facebook.com/unioneassociazioniitaliaisraele" target="_blank" rel="noopener" aria-label="Facebook">FB</a><a href="https://www.instagram.com/uaii.unione.associaz.ita.il" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="https://x.com/UAItaliaIsraele" target="_blank" rel="noopener" aria-label="X">X</a></span>
+  </div>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const RIDOTTO=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ASS=[["Torino","Piemonte","Nord",1],["Asti","Piemonte","Nord",1],["Cuneo","Piemonte","Nord",1],["Alba Roero Bra","Piemonte","Nord",1],["Alessandria","Piemonte","Nord",0],["Savona","Liguria","Nord",1],["Parma","Emilia-Romagna","Nord",1],["Verona","Veneto","Nord",1],["Ferrara","Emilia-Romagna","Nord",1],["Livorno","Toscana","Centro",1],["Firenze","Toscana","Centro",1],["Grosseto","Toscana","Centro",1],["Latina","Lazio","Centro",1]];
+const TAPPE=[["Latina","20","gen",150,62],["Grosseto","21","gen",120,48],["Parma","22","gen",180,95],["Torino","23","gen",250,131],["Savona","24","gen",120,40,"18:30","Sala Caduti di Nassirya, Palazzo Nervi, via Sormano 12"],["Alessandria","25","gen",150,104],["Asti","26","gen",120,37]];
+const EV=[["15","gen","Alessandria","Giorno della Memoria: incontro con le scuole","In presenza",0],["20","gen","7 città","Oltre il confine: il tour di Maryam","20–26 gennaio",1,"#maryam"],["21","gen","Online","Israele oggi: ciclo di conversazioni","Online",0],["27","gen","Roma","Giorno della Memoria: cerimonia nazionale","In presenza",1],["14","feb","Roma","Assemblea delle associazioni","Riservato",1],["14","mag","Milano","Anniversario dell'indipendenza d'Israele","In presenza",0]];
+const NOT=[["10 dic 2026","Unione","Nasce la nuova piattaforma dell'Unione","Un unico punto d'accesso per tutte le associazioni affiliate, con area riservata, eventi e donazioni."],["5 dic 2026","Alessandria","Hanukkah in città: il programma","Serate con musica, letture e accensione delle candele."],["28 nov 2026","Unione","Il calendario delle iniziative nazionali 2027","Le date principali dell'anno e le tappe del tour di Maryam."]];
+const SOC=[["Facebook",'<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2.5H7.5v4H10V21h4v-6.5h3l.5-4H14V8.6c0-.3.3-.6.6-.6z"/>'],["Instagram",'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>'],["WhatsApp",'<path d="M20.5 11.7a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.4a8.5 8.5 0 1 1 15.7-4.4z"/>'],["YouTube",'<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>'],["X",'<path d="M4 4l16 16M20 4L4 20"/>']];
+const UNI=[[0,"https://www.facebook.com/unioneassociazioniitaliaisraele"],[1,"https://www.instagram.com/uaii.unione.associaz.ita.il"],[4,"https://x.com/UAItaliaIsraele"]];
+const ic=i=>`<svg viewBox="0 0 24 24" aria-hidden="true">${SOC[i][1]}</svg>`;
+document.getElementById("socHead").innerHTML=UNI.map(([i,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${SOC[i][0]} dell'Unione">${ic(i)}</a>`).join("");
+
+/* rete di luce: il Mediterraneo in filigrana, l'Italia e Israele a punti, collegamenti stabili percorsi da impulsi tenui */
+const cv=$("#rete"),cx=cv.getContext("2d"),eroe=$(".eroe");
+const ISR=["Tel Aviv","Gerusalemme","Haifa"];
+const PRI=["Haifa","Tel Aviv","Gerusalemme","Torino","Alessandria","Savona","Parma","Verona","Ferrara","Firenze","Livorno","Grosseto","Latina","Cuneo","Asti","Alba Roero Bra"];
+const LAB={"Torino":"TO","Asti":"AT","Cuneo":"CN","Alba Roero Bra":"CN","Alessandria":"AL","Savona":"SV","Parma":"PR","Verona":"VR","Ferrara":"FE","Livorno":"LI","Firenze":"FI","Grosseto":"GR","Latina":"LT"},SX=["Torino","Cuneo","Livorno","Grosseto","Tel Aviv","Gerusalemme","Haifa"];
+let M=null,W=0,H=0,dpr=1,sc=1,ox=0,oy=0,fondo=null,T0=0,prossimo=0,vivo=true,px=0,py=0,tx=0,ty=0;
+const dots=[],link=[],imp=[],fase={};
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const misura=()=>{if(!M)return;const r=cv.getBoundingClientRect();if(!r.width)return;dpr=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  const mob=innerWidth<=900,x0=mob?0:W*.42,x1=W-(mob?4:24),X0=mob?205:250;sc=(x1-x0)/(1345-X0);
+  if(mob){ox=x0-X0*sc;oy=H-830*sc}else{const top=96,bot=$("#dati").offsetTop-16;sc=Math.min((W-48)/(1345-250),(bot-top)/845);const ci=bbc(M.DI),cs=bbc(M.DS),mx=(ci[0]+cs[0])/2,my=(ci[1]+cs[1])/2,nb=navB(),cy=H*.5;sc=Math.min((cy-nb-14)/(my-22),(H-cy-18)/(818-my),(W/2-110)/(mx-308),(W/2-40)/(1323-mx));ox=W/2-mx*sc;oy=cy-my*sc}
+  fondo=document.createElement("canvas");fondo.width=cv.width;fondo.height=cv.height;
+  const f=fondo.getContext("2d");f.setTransform(dpr*sc,0,0,dpr*sc,dpr*ox,dpr*oy);f.lineJoin="round";
+  f.strokeStyle="#ffffff0c";f.lineWidth=1/sc;f.setLineDash([2/sc,6/sc]);f.stroke(new Path2D(M.G));f.setLineDash([]);
+  f.fillStyle="#ffffff05";f.strokeStyle="#9cbcff2e";f.lineWidth=1/sc;const b=new Path2D(M.B);f.fill(b);f.stroke(b)};
+const navB=()=>{const b=document.querySelector(".barra");return b?b.getBoundingClientRect().bottom:100};
+const bbc=a=>{let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(let i=0;i<a.length;i+=2){x0=Math.min(x0,a[i]);x1=Math.max(x1,a[i]);y0=Math.min(y0,a[i+1]);y1=Math.max(y1,a[i+1])}return[(x0+x1)/2,(y0+y1)/2]};
+const qb=(p,t)=>{const u=1-t;return[u*u*p.a[0]+2*u*t*p.c[0]+t*t*p.b[0],u*u*p.a[1]+2*u*t*p.c[1]+t*t*p.b[1]]};
+const collega=(a,b,k,tipo)=>{const A=M.C[a],B=M.C[b],dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);
+  link.push({a:A,b:B,c:[(A[0]+B[0])/2-dy*k,(A[1]+B[1])/2+dx*k],L,tipo})};
+const avvia=m=>{M=m;
+  const add=(a,isr)=>{for(let i=0;i<a.length;i+=2)dots.push({x:a[i],y:a[i+1],d:250+a[i+1]/845*1500+rnd(0,450),b:rnd(.55,.9),f:0,isr})};
+  add(M.DI,0);add(M.DS,1);
+  const ita=ASS.map(a=>a[0]),dist=(x,y)=>Math.hypot(M.C[x][0]-M.C[y][0],M.C[x][1]-M.C[y][1]);
+  /* ogni città italiana collegata a Israele con una curva bassa e morbida */
+  ita.forEach((c,i)=>collega(c,ISR[i%3],(i%2?-1:1)*rnd(.05,.1),"isr"));
+  /* maglia tra le città italiane: le due più vicine */
+  const visto=new Set();
+  for(const c of ita)ita.filter(d=>d!=c).sort((x,y)=>dist(x,c)-dist(y,c)).slice(0,2).forEach(d=>{const k=[c,d].sort().join();if(!visto.has(k)){visto.add(k);collega(c,d,.12,"ita")}});
+  collega("Haifa","Tel Aviv",.1,"il");collega("Tel Aviv","Gerusalemme",.1,"il");
+  link.forEach((l,i)=>l.on=1900+i*90+(l.tipo=="isr"?400:0));
+  for(const c of Object.keys(M.C))fase[c]=rnd(0,6.28);
+  T0=performance.now();prossimo=T0+3200;misura();
+  if(RIDOTTO)disegna(T0+99999);else requestAnimationFrame(giro)};
+const lancia=now=>{const l=link[Math.floor(Math.random()*link.length)];imp.push({l,t:now,dur:Math.max(2600,l.L/rnd(55,90)*1000),rev:Math.random()<.5})};
+const ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
+const disegna=now=>{if(!M||!W)return;const e=now-T0;
+  px+=(tx-px)*.04;py+=(ty-py)*.04;
+  cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);
+  cx.globalAlpha=Math.min(1,e/1600);cx.drawImage(fondo,px*dpr*.4,py*dpr*.4);cx.globalAlpha=1;
+  cx.setTransform(dpr*sc,0,0,dpr*sc,dpr*(ox+px),dpr*(oy+py));
+  /* punti */
+  if(!RIDOTTO){let n=dots.length*.0012;while(n>0){if(Math.random()<n)dots[Math.floor(Math.random()*dots.length)].f=1;n--}}
+  const r=Math.max(1.35,1.9/sc*.62);
+  for(const d of dots){const k=Math.max(0,Math.min(1,(e-d.d)/600));if(!k)continue;d.f*=.975;
+    cx.globalAlpha=k*Math.min(1,d.b+d.f*.5);cx.fillStyle=d.f>.3?"#cfe0ff":"#6f9dff";cx.fillRect(d.x-r,d.y-r,r*2,r*2)}
+  cx.globalAlpha=1;cx.lineCap="round";
+  /* collegamenti: si tracciano una volta all'avvio e restano */
+  for(const l of link){const k=RIDOTTO?1:ease(Math.max(0,Math.min(1,(e-l.on)/1600)));if(!k)continue;
+    const al=l.tipo=="isr"?.2:.14,g=cx.createLinearGradient(l.a[0],l.a[1],l.b[0],l.b[1]);g.addColorStop(0,`rgba(61,123,255,${al})`);g.addColorStop(1,`rgba(220,230,255,${al+.08})`);
+    cx.strokeStyle=g;cx.lineWidth=1.1/sc*.8;cx.beginPath();cx.moveTo(...l.a);for(let s=1;s<=48;s++)cx.lineTo(...qb(l,s/48*k));cx.stroke()}
+  /* impulsi tenui lungo i collegamenti, nei due sensi */
+  if(!RIDOTTO&&e>3200&&now>prossimo){lancia(now);prossimo=now+rnd(260,620)}
+  for(let j=imp.length-1;j>=0;j--){const p=imp[j],q=(now-p.t)/p.dur;if(q>=1){imp.splice(j,1);continue}
+    const t=p.rev?1-q:q,[x,y]=qb(p.l,t),a=Math.sin(Math.PI*q)*.85,R=7/sc*.8;
+    const g=cx.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,`rgba(235,242,255,${a})`);g.addColorStop(.4,`rgba(156,188,255,${a*.45})`);g.addColorStop(1,"rgba(156,188,255,0)");
+    cx.fillStyle=g;cx.beginPath();cx.arc(x,y,R,0,7);cx.fill()}
+  /* nodi che respirano piano */
+  const fs=Math.max(11,13*Math.min(1,sc*1.4))/sc,kc=Math.min(1,Math.max(0,(e-900)/800));
+  const occ=[];if(kc)for(const c of Object.keys(M.C).sort((a,b)=>PRI.indexOf(a)-PRI.indexOf(b))){const v=M.C[c];const isr=ISR.includes(c),res=RIDOTTO?.5:.5+.5*Math.sin(now*.0011+fase[c]);
+    cx.globalAlpha=kc;const R=(9+res*5)/sc*.8,g=cx.createRadialGradient(v[0],v[1],0,v[0],v[1],R);g.addColorStop(0,`rgba(156,188,255,${.28+res*.2})`);g.addColorStop(1,"rgba(156,188,255,0)");cx.fillStyle=g;cx.beginPath();cx.arc(v[0],v[1],R,0,7);cx.fill();
+    cx.fillStyle="#fff";cx.beginPath();cx.arc(v[0],v[1],2.6/sc*.8,0,7);cx.fill();
+    cx.font=isr?`500 ${fs}px Geist, system-ui`:`600 ${fs*.92}px "Geist Mono", ui-monospace, monospace`;cx.fillStyle="rgba(238,242,255,.72)";const su=c=="Asti",sx=SX.includes(c),dy=su?-fs*.55:c=="Gerusalemme"?fs*1.25:c=="Tel Aviv"?fs*.05:fs*.35,nome=LAB[c]||c,lw=cx.measureText(nome).width,lx=su?v[0]:v[0]+(sx?-8:8)/sc*.8,x0=su?lx-lw/2:sx?lx-lw:lx,y0=v[1]+dy-fs*.8,q=[x0-2/sc,y0-2/sc,x0+lw+2/sc,y0+fs+2/sc];if(occ.some(o=>q[0]<o[2]&&q[2]>o[0]&&q[1]<o[3]&&q[3]>o[1]))continue;occ.push(q);cx.textAlign=su?"center":sx?"right":"left";cx.fillText(nome,lx,v[1]+dy)}
+  cx.globalAlpha=1};
+const giro=t=>{if(vivo&&eroe.offsetParent)disegna(t);requestAnimationFrame(giro)};
+const ro=new ResizeObserver(()=>{misura();if(RIDOTTO)disegna(T0+99999)});ro.observe(cv);
+const io=new IntersectionObserver(e=>{vivo=e[0].isIntersecting});io.observe(cv);
+/* la mappa resta sullo sfondo della home e si scurisce quando si scorre, per leggere i contenuti */
+const gtop=()=>{const g=$(".eroe .g");if(!g||!g.offsetParent)return;const t=g.getBoundingClientRect().top+scrollY;document.documentElement.style.setProperty("--gtop",Math.round(t)+"px")};addEventListener("resize",gtop);addEventListener("hashchange",()=>setTimeout(gtop,30));gtop();
+let sp=0;const centra=()=>{const t=$(".eroe .testa"),b=$(".eroe-basso");if(!t||!t.offsetParent)return;if(innerWidth<=900){sp=0;document.documentElement.style.setProperty("--sp","0px");return}
+  const T=t.getBoundingClientRect().top+scrollY-sp,B=b.getBoundingClientRect().bottom+scrollY-sp,nav=$(".barra").getBoundingClientRect().bottom+scrollY+18;
+  let d=innerHeight*.48-(T+B)/2;d=Math.max(d,nav-T);d=Math.min(d,innerHeight-40-B);sp=Math.round(d);document.documentElement.style.setProperty("--sp",sp+"px")};
+addEventListener("resize",centra);addEventListener("hashchange",()=>setTimeout(centra,40));document.fonts?.ready.then(centra);setTimeout(centra,0);
+const scurisci=()=>{if(innerWidth<=900){cv.style.opacity="";return}const k=Math.min(1,scrollY/(innerHeight*.45));cv.style.opacity=(1-.78*k).toFixed(3);eroe.querySelector(".vel").style.opacity=(1-k).toFixed(3)};
+addEventListener("scroll",scurisci,{passive:true});addEventListener("resize",scurisci);scurisci();
+fetch("mappa.json").then(r=>r.json()).then(avvia).catch(()=>{cv.hidden=true});
+document.fonts?.ready.then(()=>{if(RIDOTTO)disegna(T0+99999)});
+
+/* menu a palette: lettere che girano all'apertura e al passaggio */
+{
+const CHM="ABCDEFGHIJKLMNOPQRSTUVWXYZאבגדהוזחטיכלמנסעפצקרשת0123456789";
+const voci=$$("nav.menu a, .barra a.pal");
+/* ogni voce: italiano a riposo, ebraico (da destra a sinistra) al passaggio; le caselle vuote restano trasparenti */
+const centro=(s,n)=>{const p=Math.floor((n-s.length)/2);return(" ".repeat(p)+s).padEnd(n," ")};
+voci.forEach(a=>{const it=a.textContent.trim().toUpperCase(),he=[...(a.dataset.he||"")].reverse().join(""),n=Math.max(it.length,he.length);
+  a.setAttribute("aria-label",a.textContent.trim());a.dataset.it=centro(it,n);a.dataset.ebr=he?centro(he,n):a.dataset.it;
+  a.innerHTML=[...a.dataset.it].map(ch=>`<span class="l${ch==" "?" s":""}" aria-hidden="true">${ch==" "?"":esc(ch)}</span>`).join("")});
+const gira=(a,rit,ritmo,lingua)=>{const fin=a.dataset[lingua||"it"];a._lingua=lingua||"it";[...a.children].forEach((el,i)=>{clearTimeout(el._t);const ch=fin[i];
+  if(RIDOTTO){el.textContent=ch==" "?"":ch;el.classList.toggle("s",ch==" ");el.classList.toggle("he",/[\u0590-\u05FF]/.test(ch));return}
+  if(ch==" "&&el.classList.contains("s")&&lingua!="ebr")return;let n=0;const giri=3+Math.floor(Math.random()*4)+Math.floor(i/2);
+  const passo=()=>{n++;const ok=n>=giri;el.classList.toggle("s",ok&&ch==" "&&lingua!="ebr");el.textContent=ok?(ch==" "?"":ch):CHM[Math.floor(Math.random()*CHM.length)];el.classList.toggle("he",/[\u0590-\u05FF]/.test(el.textContent));el.classList.remove("f");void el.offsetWidth;el.classList.add("f");if(!ok)el._t=setTimeout(passo,ritmo)};el._t=setTimeout(passo,rit+i*12)})};
+voci.forEach((a,k)=>{gira(a,300+k*140,50);const su=()=>a.dataset.he&&gira(a,0,30,"ebr"),giu=()=>a._lingua=="ebr"&&gira(a,0,30,"it");
+  a.addEventListener("mouseenter",su);a.addEventListener("focus",su);a.addEventListener("mouseleave",giu);a.addEventListener("blur",giu)});
+$("#apri").addEventListener("click",()=>{if($("#menu").classList.contains("su"))voci.forEach((a,k)=>gira(a,k*60,40))});
+}
+/* animazioni: particelle (pagina d'ingresso), tabellone (eventi in home), nastri (Sostienici) */
+{
+/* pagina d'ingresso: la si guarda almeno una volta, poi si entra */
+const intro=$("#intro"),entraB=$("#entra");let visto=false;try{visto=localStorage.getItem("uaii-intro")=="1"}catch(_){}
+const apriIntro=()=>{intro.hidden=false;intro.classList.remove("via");document.body.classList.add("chiuso");entraB.hidden=!RIDOTTO;if(RIDOTTO)entraB.focus()};
+if(visto)intro.hidden=true;else apriIntro();
+intro.addEventListener("keydown",e=>{if(e.key=="Tab"||e.key=="Enter"||e.key==" ")intro.classList.add("tastiera")});
+const fineGiro=()=>{if(entraB.hidden){entraB.hidden=false;entraB.focus({preventScroll:true})}};
+entraB.addEventListener("click",()=>{intro.classList.add("via");document.body.classList.remove("chiuso");try{localStorage.setItem("uaii-intro","1")}catch(_){}setTimeout(()=>{intro.hidden=true},720)});
+
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const palchi=[];
+const palco=(cv,draw,reset)=>{const o={cv,cx:cv.getContext("2d"),W:0,H:0,d:1,vis:false,draw,reset,t0:performance.now(),ok:false};
+  o.size=()=>{const r=cv.getBoundingClientRect();if(!r.width)return;o.d=Math.min(devicePixelRatio||1,2);o.W=r.width;o.H=r.height;cv.width=Math.round(r.width*o.d);cv.height=Math.round(r.height*o.d);o.cx.setTransform(o.d,0,0,o.d,0,0);if(o.ok&&o.reset)o.reset(o);if(RIDOTTO&&o.ok)o.draw(o,performance.now())};
+  const ro=new ResizeObserver(o.size);ro.observe(cv);
+  const io=new IntersectionObserver(e=>{o.vis=e[0].isIntersecting});io.observe(cv);
+  palchi.push(o);return o};
+const giro=t=>{for(const o of palchi)if(o.ok&&o.vis&&o.W&&o.cv.offsetParent)o.draw(o,t);requestAnimationFrame(giro)};
+
+fetch("mappa.json").then(r=>r.json()).then(M=>{
+
+/* ===== Particelle ===== */
+const MOB=()=>innerWidth<=900,N=innerWidth<=600?1100:2000;
+const P=[];for(let i=0;i<N;i++)P.push({x:0,y:0,vx:0,vy:0,tx:0,ty:0,del:0,s:rnd(.8,1.7),kick:0});
+let forme=[],fase=-1,tf=0,box=[0,0,1,1];
+const NOMI=["Italia","Israele","Insieme"],COL=[[61,123,255],[156,188,255],[220,232,255]];
+const campiona=(o,fn)=>{const c=document.createElement("canvas"),w=Math.round(o.W),h=Math.round(o.H);c.width=w;c.height=h;const g=c.getContext("2d");g.fillStyle="#fff";fn(g);
+  const im=g.getImageData(0,0,w,h).data,[x0,y0,x1,y1]=box,st=Math.max(2,Math.round(Math.sqrt((x1-x0)*(y1-y0)*.14/N))),pt=[];
+  for(let y=Math.max(0,Math.floor(y0));y<Math.min(h,y1);y+=st)for(let x=Math.max(0,Math.floor(x0));x<Math.min(w,x1);x+=st)if(im[(y*w+x)*4+3]>120)pt.push([x+rnd(-.6,.6),y+rnd(-.6,.6)]);
+  for(let i=pt.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pt[i],pt[j]]=[pt[j],pt[i]]}
+  if(!pt.length)pt.push([(x0+x1)/2,(y0+y1)/2]);
+  return Array.from({length:N},(_,i)=>{const p=pt[i%pt.length];return i<pt.length?p:[p[0]+rnd(-1.5,1.5),p[1]+rnd(-1.5,1.5)]})};
+const inBox=(g,arr,rr)=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(let i=0;i<arr.length;i+=2){a=Math.min(a,arr[i]);c=Math.max(c,arr[i]);b=Math.min(b,arr[i+1]);d=Math.max(d,arr[i+1])}
+  const [x0,y0,x1,y1]=box,s=Math.min((x1-x0)*.9/(c-a),(y1-y0)*.9/(d-b)),ox=(x0+x1)/2-(a+c)/2*s,oy=(y0+y1)/2-(b+d)/2*s;for(let i=0;i<arr.length;i+=2){g.beginPath();g.arc(arr[i]*s+ox,arr[i+1]*s+oy,rr*s,0,7);g.fill()}};
+const pt=palco($("#particelle"),(o,t)=>{const c=o.cx,el=(t-tf)/1000;
+  if(fase<0||el>3.9){fase=(fase+1)%3;tf=t;$("#introNome").textContent=NOMI[fase];P.forEach((p,i)=>{[p.tx,p.ty]=forme[fase][i];p.del=rnd(0,.35);p.kick=1})}
+  c.clearRect(0,0,o.W,o.H);c.globalCompositeOperation="lighter";
+  const [r,g,b]=COL[fase],e2=(t-tf)/1000;
+  for(const p of P){const go=Math.max(0,Math.min(1,(e2-p.del)/1.1));
+    if(p.kick&&e2>p.del){const a=rnd(0,6.28);p.vx+=Math.cos(a)*rnd(2,6);p.vy+=Math.sin(a)*rnd(2,6);p.kick=0}
+    const dx=p.tx-p.x,dy=p.ty-p.y,sw=(1-go)*.9;
+    p.vx+=dx*.018*go-dy*.004*sw;p.vy+=dy*.018*go+dx*.004*sw;p.vx*=.86;p.vy*=.86;p.x+=p.vx;p.y+=p.vy;
+    if(go>.98&&Math.random()<.002){p.vx+=rnd(-1,1);p.vy+=rnd(-1,1)}
+    c.fillStyle=`rgba(${r},${g},${b},${Math.hypot(dx,dy)<3?.85:.5})`;c.fillRect(p.x-p.s/2,p.y-p.s/2,p.s*1.5,p.s*1.5)}
+  c.globalCompositeOperation="source-over";
+  if(fase==2&&e2>2)fineGiro()},
+ o=>{box=MOB()?[20,70,o.W-20,o.H-190]:[o.W*.12,60,o.W*.88,o.H-150];
+  forme=[campiona(o,g=>inBox(g,M.DI,3)),campiona(o,g=>inBox(g,M.DS,2.2)),campiona(o,g=>{const [x0,y0,x1,y1]=box;g.font=`800 ${Math.min((x1-x0)*.3,(y1-y0)*.55)}px Geist, system-ui`;g.textAlign="center";g.textBaseline="middle";g.fillText("UAII",(x0+x1)/2,(y0+y1)/2)})];
+  if(fase<0)P.forEach(p=>{p.x=rnd(box[0],box[2]);p.y=rnd(box[1],box[3])});
+  if(RIDOTTO){fase=0;tf=performance.now()-3000;P.forEach((p,i)=>{[p.x,p.y]=[p.tx,p.ty]=forme[0][i];p.kick=0;p.del=0})}});
+
+$("#rivedi").addEventListener("click",()=>{fase=-1;apriIntro();pt.size()});
+/* ===== Nastri ===== */
+const NA=[["40,190,105",-1,0],["255,80,90",-1,1.7],["61,123,255",1,.6],["156,188,255",1,2.4]];
+const na=palco($("#nastri"),(o,t)=>{const c=o.cx,W=o.W,H=o.H,e=RIDOTTO?3:(t-o.t0)/1000,ent=Math.min(1,e/2.4);c.clearRect(0,0,W,H);
+  for(const [col,lato,ph] of NA)for(let l=0;l<16;l++){c.strokeStyle=`rgba(${col},${.06+.4*Math.sin(Math.PI*l/15)**2})`;c.lineWidth=1;c.beginPath();let su=false;
+    for(let x=0;x<=W;x+=6){const u=x/W;if(lato<0?u>ent*1.05:1-u>ent*1.05)continue;
+      const env=.25+.75*Math.abs(u-.5)*2,y=H/2+H*.32*env*Math.sin(u*5.2+e*.5+ph)+(l-7.5)*H*.008*Math.cos(u*3+e*.7+ph+l*.08);su?c.lineTo(x,y):(c.moveTo(x,y),su=true)}
+    c.stroke()}},null);
+
+for(const o of palchi){o.ok=true;o.size()}
+if(!RIDOTTO)requestAnimationFrame(giro);
+}).catch(()=>{});
+
+/* ===== Tabellone degli eventi (tolto dalla home) ===== */
+if(document.getElementById("tabellone")){
+const COLS=16,CH="ABCDEFGHIJKLMNOPQRSTUVWXYZאבגדהוזחטיכלמנסעפצקרשת0123456789-.·";
+const MESI={gen:"GEN",feb:"FEB",mar:"MAR",apr:"APR",mag:"MAG"};
+const spezza=s=>{const w=s.toUpperCase().replace(/[’']/g," ").split(/\s+/),r=[""];for(const p of w){if((r[r.length-1]+" "+p).trim().length<=COLS)r[r.length-1]=(r[r.length-1]+" "+p).trim();else r.push(p.slice(0,COLS))}return r};
+const MSG=[["שלום","SHALOM","IN CALENDARIO",""],...EV.map(([g,m,l,t])=>{const r=spezza(t.split(":")[0]);return[`${g} ${MESI[m]} 2027`,r[0]||"",r[1]||"",l.toUpperCase()]})];
+const ebr=s=>/[֐-׿]/.test(s);
+const riga=s=>{const a=[...(ebr(s)?[...s].reverse().join(""):s)],p=Math.floor((COLS-a.length)/2);return Array.from({length:COLS},(_,i)=>a[i-p]||" ")};
+const gr=$("#tabellone");gr.innerHTML=Array.from({length:COLS*4},()=>'<div class="c"> </div>').join("");
+const celle=[...gr.children];let mi=0,timer=[];
+const mostra=m=>{timer.forEach(clearTimeout);timer=[];m.forEach((s,r)=>riga(s).forEach((ch,ci)=>{const el=celle[r*COLS+ci];
+  if(RIDOTTO){el.textContent=ch;el.classList.toggle("b",ebr(ch));return}
+  const giri=ch==" "&&el.textContent==" "?0:5+Math.floor(Math.random()*9)+Math.floor(ci/2);let n=0;
+  const passo=()=>{n++;const fine=n>=giri,x=fine?ch:CH[Math.floor(Math.random()*CH.length)];el.textContent=x;el.classList.toggle("b",ebr(x)&&fine);el.classList.remove("f");void el.offsetWidth;el.classList.add("f");if(!fine)timer.push(setTimeout(passo,55))};
+  timer.push(setTimeout(passo,r*110+Math.random()*80))}))};
+mostra(MSG[0]);
+if(!RIDOTTO)setInterval(()=>{if(!gr.offsetParent)return;mi=(mi+1)%MSG.length;mostra(MSG[mi])},5200);
+}
+}
+
+
+/* conto alla rovescia */
+const ASSEMBLEA=new Date(2027,1,14,10,0,0);
+const rov=()=>{let d=Math.max(0,ASSEMBLEA-new Date());const g=Math.floor(d/864e5);d%=864e5;const h=Math.floor(d/36e5);d%=36e5;const m=Math.floor(d/6e4),sc=Math.floor(d%6e4/1e3);return[[g,"giorni"],[h,"ore"],[m,"min"],[sc,"sec"]]};
+const scriviRov=()=>{const r=rov();$("#cdm").innerHTML=r.map(([n,t])=>`<div><b>${String(n).padStart(2,"0")}</b><span>${t}</span></div>`).join("");const c=$("#dati .cd b");if(c)c.textContent=`${r[0][0]}g ${String(r[1][0]).padStart(2,"0")}:${String(r[2][0]).padStart(2,"0")}:${String(r[3][0]).padStart(2,"0")}`};
+$("#dati").innerHTML=`<div><b>${ASS.length}</b><span>associazioni in rete</span></div><div><b>${TAPPE.length}</b><span>tappe del tour</span></div><div><b>${EV.length}</b><span>eventi in calendario</span></div><div class="cd"><b>—</b><span>all'assemblea delle associazioni</span></div>`;
+scriviRov();setInterval(scriviRov,1000);
+
+/* home */
+$("#lineaHome").innerHTML=TAPPE.slice(0,5).map(([c,g,m])=>`<div><b>${esc(c)}</b><span>${g} ${m}</span></div>`).join("");
+$("#iconeHome").innerHTML=UNI.map(([i,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${SOC[i][0]} dell'Unione">${ic(i)}</a>`).join("");
+const schEv=([g,m,l,t,mo,u,h])=>`<${h?`a href="${h}"`:"article"} class="ev${h?" ev-tour":""}"><div class="data"><b>${g}</b><span>${m} 2027 · ${esc(l)}</span></div><h3>${esc(t)}</h3><div class="giu"><span class="chip"${u?"":' style="color:#c6cde3"'}><i${u?"":' style="background:#9cbcff;box-shadow:none"'}></i>${u?"Unione":"Associazione"}</span><span class="small">${h?"Mini-sito →":mo}</span></div></${h?"a":"article"}>`;
+$("#scorri").innerHTML=EV.map(schEv).join("");
+$$("[data-sc]").forEach(b=>b.addEventListener("click",()=>$("#scorri").scrollBy({left:b.dataset.sc*340,behavior:RIDOTTO?"auto":"smooth"})));
+const schNot=([d,f,t,s])=>`<article><div class="m">${d} · ${esc(f)}</div><h3>${esc(t)}</h3><p class="mute" style="margin:0">${esc(s)}</p></article>`;
+$("#notHome").innerHTML=NOT.map(schNot).join("");$("#notTutte").innerHTML=NOT.map(schNot).join("");
+
+/* associazioni */
+/* mappa interattiva delle associazioni */
+{
+const SIG={"Torino":"TO","Asti":"AT","Cuneo":"CN","Alba Roero Bra":"ALBA","Alessandria":"AL","Savona":"SV","Parma":"PR","Verona":"VR","Ferrara":"FE","Livorno":"LI","Firenze":"FI","Grosseto":"GR","Latina":"LT"};
+const PROV={"Torino":"Torino","Asti":"Asti","Cuneo":"Cuneo","Alba Roero Bra":"Cuneo","Alessandria":"Alessandria","Savona":"Savona","Parma":"Parma","Verona":"Verona","Ferrara":"Ferrara","Livorno":"Livorno","Firenze":"Firenze","Grosseto":"Grosseto","Latina":"Latina"};
+const SITO={"Alessandria":"https://www.italiaisraeleal.it"};
+const VB=[250,8,520,492],box=$("#cartaMap"),sch=$("#scheda");let aperta=-1;
+const chiudi=()=>{sch.hidden=true;aperta=-1;$$("#cartaMap .sede,#cartaElenco button").forEach(e=>e.classList.remove("su"))};
+const apri=(k,dalla)=>{const [c,r]=ASS[k],v=M2.C[c];if(!v)return;aperta=k;
+  $$("#cartaMap .sede").forEach((e,i)=>e.classList.toggle("su",i==k));$$("#cartaElenco button").forEach((e,i)=>e.classList.toggle("su",i==k));
+  const t=TAPPE.find(x=>x[0]==c),sito=SITO[c];
+  sch.innerHTML=`<button type="button" class="x" aria-label="Chiudi">×</button><span class="reg">${esc(r)} · provincia di ${esc(PROV[c]||c)}</span><h3>${esc(c)}</h3>
+  <dl><div><dt>Presidente</dt><dd>da inserire</dd></div><div><dt>Email</dt><dd>da inserire</dd></div><div><dt>Sito</dt><dd>${sito?`<a href="${sito}" target="_blank" rel="noopener">${sito.replace("https://www.","")}</a>`:"da inserire"}</dd></div></dl>
+  ${t?`<a class="tappa" href="#maryam"><b>${t[1]} gen 2027</b> Oltre il confine · tappa del tour di Maryam${t[5]?`, ore ${t[5]}`:""}</a>`:""}
+  <div class="soc">${[0,1,4].map(i=>`<a href="#associazioni" aria-label="${SOC[i][0]} di ${esc(c)} (da inserire)">${ic(i)}</a>`).join("")}</div>
+  <div class="az">${sito?`<a class="bt" href="${sito}" target="_blank" rel="noopener">Vai al sito ↗</a>`:""}<a class="bt gh" href="#area">Scrivi all'associazione</a></div>`;
+  sch.hidden=false;sch.querySelector(".x").onclick=()=>{const d=aperta;chiudi();const m=$$("#cartaMap .sede")[d];m&&m.focus()};
+  if(innerWidth<=980)sch.scrollIntoView({block:"nearest",behavior:"smooth"});
+  if(dalla)sch.querySelector(".x").focus()};
+let M2=null;
+fetch("mappa.json").then(r=>r.json()).then(m=>{M2=m;
+  const punti=[];for(let i=0;i<m.DI.length;i+=2)punti.push(`<circle cx="${m.DI[i]}" cy="${m.DI[i+1]}" r="1.35" style="--d:${((m.DI[i+1]-20)/470*2.4).toFixed(2)}s"/>`);
+  let griglia="";for(let x=VB[0];x<=VB[0]+VB[2];x+=26)griglia+=`M${x},${VB[1]}V${VB[1]+VB[3]}`;for(let y=VB[1];y<=VB[1]+VB[3];y+=26)griglia+=`M${VB[0]},${y}H${VB[0]+VB[2]}`;
+  const cc=ASS.map(a=>a[0]).filter(c=>m.C[c]),dd=(a,b)=>Math.hypot(m.C[a][0]-m.C[b][0],m.C[a][1]-m.C[b][1]),fatti=new Set();let rete="";
+  for(const c of cc)cc.filter(x=>x!=c).sort((a,b)=>dd(a,c)-dd(b,c)).slice(0,2).forEach(x=>{const k=[c,x].sort().join();if(fatti.has(k))return;fatti.add(k);const A=m.C[c],B=m.C[x];rete+=`<path d="M${A[0]},${A[1]}L${B[0]},${B[1]}" pathLength="100"/>`});
+  const sedi=ASS.map(([c],k)=>{const v=m.C[c];if(!v)return"";const sopra=c=="Asti",sotto=c=="Alba Roero Bra",sx=["Torino","Cuneo","Livorno","Grosseto"].includes(c);
+    return `<g class="sede" transform="translate(${v[0]} ${v[1]})" tabindex="0" role="button" aria-label="${esc(c)}: apri la scheda" data-k="${k}"><circle class="onda" r="4"/><circle class="al" r="8"/><circle class="pt" r="3"/><text x="${sopra||sotto?0:sx?-9:9}" y="${sopra?-9:sotto?14:2.4}" text-anchor="${sopra||sotto?"middle":sx?"end":"start"}">${SIG[c]||c}</text></g>`}).join("");
+  box.insertAdjacentHTML("afterbegin",`<svg viewBox="${VB.join(" ")}" aria-label="Mappa delle associazioni Italia Israele"><defs><filter id="bagl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path class="gr" d="${griglia}"/><path class="conf" d="${m.B}"/><g class="pti" filter="url(#bagl)">${punti.join("")}</g><g class="maglia">${rete}</g>${sedi}</svg><div class="scan" aria-hidden="true"></div><div class="hud" aria-hidden="true"><b>RETE UAII</b><span>${cc.length} SEDI · ${fatti.size} COLLEGAMENTI</span><span id="hudPos">42.50°N · 12.50°E</span></div>`);
+  const kS=Math.cos(40*Math.PI/180),S=1400/(40*kS),ll=v=>`${(47.5-v[1]/S).toFixed(2)}°N · ${(v[0]/(kS*S)-2).toFixed(2)}°E`;
+  box.addEventListener("pointerover",e=>{const g=e.target.closest(".sede");if(g)$("#hudPos").textContent=ll(m.C[ASS[+g.dataset.k][0]])});
+  box.addEventListener("focusin",e=>{const g=e.target.closest(".sede");if(g)$("#hudPos").textContent=ll(m.C[ASS[+g.dataset.k][0]])});
+  box.addEventListener("click",e=>{const g=e.target.closest(".sede");if(g)apri(+g.dataset.k);else if(!e.target.closest(".scheda"))chiudi()});
+  box.addEventListener("keydown",e=>{const g=e.target.closest(".sede");if(g&&(e.key=="Enter"||e.key==" ")){e.preventDefault();apri(+g.dataset.k,true)}if(e.key=="Escape")chiudi()});
+}).catch(()=>{});
+$("#cartaElenco").innerHTML=ASS.map(([c,r],k)=>`<li><button type="button" data-k="${k}"><b>${esc(c)}</b><span>${esc(r)}</span></button></li>`).join("");
+$("#cartaElenco").addEventListener("click",e=>{const b=e.target.closest("button");if(b)apri(+b.dataset.k,true)});
+addEventListener("resize",()=>{if(aperta>=0)apri(aperta)});
+}
+
+/* tour */
+const MESE={gen:"gennaio",feb:"febbraio",mar:"marzo"};
+const scegliTappa=k=>{const [c,g,m,,,ora,luogo]=TAPPE[k];const L=$(".locandina");L.style.setProperty("--riga",k);
+  $("#lcG").textContent=g;$("#lcM").textContent=MESE[m]||m;$("#lcCitta").textContent=c;$("#lcCitta").classList.toggle("lunga",c.length>8);
+  const o=$("#lcOra");if(ora){const [h,mi]=ora.split(":");o.classList.remove("nd");o.innerHTML=`<span>Ore</span><b>${h}<sup>${mi}</sup></b>`}else{o.classList.add("nd");o.innerHTML="<span>Ore</span><b>da<br>definire</b>"}
+  $("#lcLuogo").textContent=luogo||"Sede in via di definizione";
+  L.setAttribute("aria-label",`Locandina della tappa di ${c}, ${g} ${MESE[m]||m} 2027${ora?", ore "+ora:""}${luogo?", "+luogo:""}`);$$("#tappe article").forEach((a,i)=>a.classList.toggle("su",i==k))};
+$("#tappe").innerHTML=TAPPE.map(([c,g,m,p,o,ora,luogo],k)=>`<article tabindex="0" data-k="${k}"><div class="gg">${g}</div><div class="mm">${m} 2027</div><h3>${esc(c)}</h3><div class="small" style="color:#f3dfe3;margin:-2px 0 8px">${ora?`Ore ${ora} · ${esc(luogo.split(",")[0])}`:"Orario da definire"}</div><div class="posti"><i style="width:${Math.round(o/p*100)}%"></i></div><span class="small" style="color:#f3dfe3">${p-o} posti liberi su ${p}</span><br><a class="bt" href="#accredito">Accredito</a></article>`).join("");
+$("#tappe").addEventListener("click",e=>{const a=e.target.closest("article");if(a&&!e.target.closest("a"))scegliTappa(+a.dataset.k)});$("#tappe").addEventListener("keydown",e=>{const a=e.target.closest("article");if(a&&(e.key=="Enter"||e.key==" ")){e.preventDefault();scegliTappa(+a.dataset.k)}});scegliTappa(TAPPE.findIndex(t=>t[0]=="Alessandria"));
+$("#aTappa").innerHTML=TAPPE.map(([c,g,m])=>`<option>${esc(c)}, ${g} ${m}</option>`).join("");
+$("#formAccr").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoAccr");o.hidden=false;o.textContent=`Dimostrazione: nella versione definitiva ${$("#aNome").value||"chi si accredita"} riceve per email la conferma con il codice QR per l'ingresso.`});
+
+/* le date che ricordiamo: date civili, nessun calendario religioso */
+const RIC=[["2027-01-27","27 gennaio","Giorno della Memoria","Il 27 gennaio 1945 l'Armata Rossa entrò ad Auschwitz. Con la legge 211 del 2000 l'Italia ricorda in questo giorno la Shoah e le persecuzioni.","Memoria"],
+["2027-03-06","6 marzo","Giornata dei Giusti dell'umanità","Istituita dal Parlamento europeo nel 2012 e riconosciuta in Italia dalla legge 212 del 2017, onora chi si oppose ai genocidi salvando vite a rischio della propria.","Memoria"],
+["2027-04-25","25 aprile","Liberazione e Brigata Ebraica","Nel 1945 la Brigata Ebraica, composta da volontari della Palestina mandataria inquadrati nell'esercito britannico, combatté sul fronte italiano. Il 25 aprile ne ricordiamo il contributo alla Liberazione.","Italia"],
+["2027-05-04","4 maggio 2027","Yom HaShoah","Giornata israeliana della memoria della Shoah, vicina all'anniversario della rivolta del ghetto di Varsavia del 1943. Alle dieci del mattino le sirene suonano per due minuti e tutto il Paese si ferma.","Israele","Data mobile"],
+["2027-05-11","11 maggio 2027","Yom HaZikaron","Israele ricorda i soldati caduti e le vittime del terrorismo. Al tramonto il lutto lascia il posto alla festa dell'Indipendenza.","Israele","Data mobile"],
+["2027-05-12","12 maggio 2027","Yom HaAtzmaut","La festa dell'Indipendenza come la celebra Israele, che la fa cadere ogni anno in una data diversa del calendario civile.","Israele","Data mobile"],
+["2027-05-14","14 maggio","Proclamazione dello Stato d'Israele, 1948","Il 14 maggio 1948, a Tel Aviv, David Ben Gurion lesse la Dichiarazione d'indipendenza: è la data civile della nascita dello Stato d'Israele.","Israele"],
+["2027-06-04","4 giugno 2027","Yom Yerushalayim","Ricorda la riunificazione di Gerusalemme del giugno 1967, nella Guerra dei sei giorni: dopo diciannove anni gli ebrei tornarono a pregare al Muro occidentale.","Israele","Data mobile"],
+["2027-09-05","5 settembre · 17 novembre","Leggi razziali, 1938","Il 5 settembre 1938 gli ebrei furono esclusi dalle scuole italiane; il 17 novembre giunsero i provvedimenti per la difesa della razza. Alla persecuzione dei diritti seguì, dal 1943, quella delle vite.","Italia"],
+["2027-09-26","Settembre","Giornata europea della cultura ebraica","In una domenica di settembre sinagoghe, musei e luoghi ebraici aprono al pubblico in tutta Europa; in Italia la coordina l'Unione delle Comunità Ebraiche Italiane.","Cultura"],
+["2027-10-07","7 ottobre","Massacro del 7 ottobre 2023","Hamas uccise circa 1.200 persone in Israele e ne rapì 251. Dalla fine della Shoah nessun giorno aveva visto tanti ebrei uccisi.","Memoria"],
+["2027-10-09","9 ottobre","Attentato alla Sinagoga di Roma, 1982","Un commando palestinese attaccò i fedeli all'uscita del Tempio Maggiore. Morì Stefano Gaj Taché, di due anni, e decine di persone rimasero ferite.","Italia"],
+["2027-10-16","16 ottobre","Rastrellamento del Ghetto di Roma, 1943","Le SS arrestarono più di mille ebrei romani e li deportarono ad Auschwitz. Ne tornarono sedici.","Memoria"],
+["2027-11-09","9 novembre","Notte dei cristalli, 1938","Nella notte tra il 9 e il 10 novembre, in Germania e in Austria, furono devastate sinagoghe, negozi e case di ebrei; migliaia di persone furono arrestate e rinchiuse nei campi.","Memoria"],
+["2027-11-29","29 novembre","Voto dell'ONU sulla spartizione, 1947","L'Assemblea generale delle Nazioni Unite approvò la risoluzione 181 con il piano di spartizione della Palestina mandataria, aprendo la strada alla nascita dello Stato d'Israele.","Israele"]];
+{const oggi=new Date().toISOString().slice(0,10),pr=RIC.findIndex(x=>x[0]>=oggi);
+$("#ric").innerHTML=RIC.map(([d,dt,t,x,...tg],i)=>`<li${i==pr?' class="ora"':""}><div class="dt">${dt}</div><div><h3>${esc(t)}</h3><p>${esc(x)}</p><div class="tg">${tg.map(z=>`<span>${z}</span>`).join("")}</div></div></li>`).join("")}
+/* eventi */
+const tipi=["Tutti","Unione","Associazioni","Online"];let tipo="Tutti";
+const dEv=()=>{$("#filtroEv").innerHTML=tipi.map(z=>`<button type="button" aria-pressed="${z==tipo}">${z}</button>`).join("");$("#elencoEv").innerHTML=EV.filter(e=>tipo=="Tutti"||(tipo=="Unione"&&e[5])||(tipo=="Associazioni"&&!e[5])||(tipo=="Online"&&e[4]=="Online")).map(schEv).join("")};
+$("#filtroEv").addEventListener("click",e=>{const t=e.target.closest("button");if(t){tipo=t.textContent;dEv()}});dEv();
+
+/* social, stampa */
+
+/* donazioni */
+$("#importi").innerHTML=[18,36,54,180].map((n,i)=>`<button type="button" aria-pressed="${i==1}">${n} €</button>`).join("");
+$("#importi").addEventListener("click",e=>{const t=e.target.closest("button");if(t)$$("#importi button").forEach(x=>x.setAttribute("aria-pressed",x==t))});
+$("#freq").addEventListener("click",e=>{const t=e.target.closest("button");if(t)$$("#freq button").forEach(x=>x.setAttribute("aria-pressed",x==t))});
+$("#formDona").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoDona");o.hidden=false;o.textContent="Nella versione definitiva qui si apre il pagamento sicuro e arriva la ricevuta per email."});
+
+/* area riservata */
+const entra=()=>{$("#login").hidden=true;$("#cruscotto").hidden=false};
+$("#demo").addEventListener("click",entra);$("#formLogin").addEventListener("submit",e=>{e.preventDefault();entra()});
+const vai=t=>{if(t=="esci"){$("#cruscotto").hidden=true;$("#login").hidden=false;return}$$(".lato button").forEach(b=>b.dataset.t==t?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));$$("[data-p]").forEach(p=>p.hidden=p.dataset.p!=t)};
+$(".lato").addEventListener("click",e=>{const b=e.target.closest("button");if(b)vai(b.dataset.t)});
+$$("[data-vai]").forEach(b=>b.addEventListener("click",()=>vai(b.dataset.vai)));
+const spark=v=>{const mx=Math.max(...v),pts=v.map((y,i)=>`${i*100/(v.length-1)},${28-y/mx*24}`).join(" ");return `<svg viewBox="0 0 100 30" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="#3d7bff" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`};
+$("#kpi").innerHTML=[["Affiliazione 2027","In regola","Quota pagata il 12 gennaio",null,"ok"],["Accrediti tappa","84 / 120","+12 questa settimana",[10,18,25,33,47,60,72,84]],["Notizie inviate","3","1 in approvazione",[0,1,1,1,2,2,3,3]],["Copertura social","4.820","persone raggiunte",[900,1400,1300,2100,2800,3500,4100,4820]]].map(([t,v,n,sp,c])=>`<div><span class="small">${t}</span><b class="${c||""}">${v}</b><span class="small">${n}</span>${sp?spark(sp):""}</div>`).join("");
+const VOLTI=[["PR","Presidenza"],["AL","Alessandria"],["RM","Roma"],["MI","Milano"],["TO","Torino"],["FI","Firenze"]];
+$("#video").innerHTML=VOLTI.map(([a,n])=>`<i><span class="av">${a}</span><small>${n}</small></i>`).join("");
+let chi=0;setInterval(()=>{const v=$$("#video i");v.forEach((x,i)=>x.classList.toggle("parla",i==chi));chi=(chi+1+Math.floor(Math.random()*2))%v.length},2200);
+const RIS=[["Favorevole",15],["Contrario",2],["Astenuto",1]];
+const voto=f=>{$("#voto").innerHTML=`<span class="chip"><i></i>Votazione aperta</span><h3 style="margin-top:12px">Punto 2: programma delle iniziative 2027</h3><p class="small" style="margin:0">Voto segreto · vota il delegato dell'associazione</p>`+(f?`<div class="esito" style="margin-top:14px">Voto registrato. Nel voto segreto la scelta resta separata dal nome.</div><div class="ris">${RIS.map(([o,n])=>`<div class="r"><div><span>${o}</span><b>${n}</b></div><div class="t"><i data-w="${n/18*100}"></i></div></div>`).join("")}</div><p class="small" style="margin:10px 0 0">18 associazioni su 24 hanno votato</p>`:`<div class="opz">${RIS.map(([o])=>`<button type="button">${o}</button>`).join("")}</div>`);if(f)requestAnimationFrame(()=>requestAnimationFrame(()=>$$(".ris i").forEach(i=>i.style.width=i.dataset.w+"%")))};
+voto(false);$("#voto").addEventListener("click",e=>{if(e.target.closest(".opz button"))voto(true)});
+$("#tabEv").innerHTML=[["Il tour di Maryam: tappa di Alessandria","25 gen 2027","84 / 120","Pubblicato"],["Giorno della Memoria con le scuole","15 gen 2027","210 / 250","Pubblicato"],["Concerto per Yom HaAtzmaut","14 mag 2027","—","In approvazione"]].map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("");
+/* comunicati (di esempio): sala stampa e post social */
+const COM=[{id:"oltre-il-confine",d:"2026-12-12",dt:"12 dicembre 2026",t:"Oltre il confine: Maryam Younnes in sette città italiane",st:"Dal 20 al 26 gennaio 2027 la testimonianza di una giovane libanese cristiana arriva a Latina, Grosseto, Parma, Torino, Savona, Alessandria e Asti.",
+ p:["L'Unione Associazioni Italia-Israele presenta «Oltre il confine. Dal Libano a Israele», il tour italiano di Maryam Younnes, inserita da Forbes Israel tra i 30 under 30 del 2025.","Sette tappe in sette città, organizzate con le associazioni Italia Israele del territorio: un racconto in prima persona su Medio Oriente, memoria e pace.","L'ingresso è libero con accredito sul sito dell'Unione, dove si trovano il calendario delle tappe e i materiali per la stampa."],
+ h:["#OltreIlConfine","#MaryamYounnes","#Israele","#Libano","#UAII"]},
+{id:"nuova-piattaforma",d:"2026-12-10",dt:"10 dicembre 2026",t:"Nasce la nuova piattaforma dell'Unione",st:"Un unico punto d'accesso per le associazioni affiliate, con area riservata, eventi, accrediti e donazioni.",
+ p:["L'Unione Associazioni Italia-Israele presenta il proprio sito, pensato come piattaforma comune per tutte le associazioni affiliate.","Ogni associazione dispone di un'area riservata con assemblee, voto, documenti ed eventi; il pubblico trova il calendario nazionale, la mappa delle associazioni e le iniziative dell'Unione."],
+ h:["#UAII","#ItaliaIsraele"]},
+{id:"calendario-2027",d:"2026-11-28",dt:"28 novembre 2026",t:"Il calendario delle iniziative nazionali 2027",st:"Le date principali dell'anno, a partire dal Giorno della Memoria e dal tour di Maryam.",
+ p:["L'Unione presenta il calendario delle iniziative nazionali per il 2027.","Il programma si apre in gennaio con il Giorno della Memoria e con il tour «Oltre il confine», e prosegue con incontri, conversazioni online e iniziative per le scuole proposte dalle associazioni."],
+ h:["#UAII","#GiornoDellaMemoria","#ItaliaIsraele"]}];
+const SITO_U="https://www.uaii.it",url=c=>`${SITO_U}/notizie/${c.id}/`;
+const testoCS=c=>`COMUNICATO STAMPA\nUnione Associazioni Italia-Israele\n\n${c.t}\n${c.st}\n\n${c.dt}\n\n${c.p.join("\n\n")}\n\n${url(c)}\n\nContatti per la stampa\nstampa@uaii.it\n${SITO_U.replace("https://","")}\nMateriali per la stampa (testo, PDF, Word, immagini, logo):\n${SITO_U}/stampa/#${c.id}`;
+const copia=async(t,b)=>{const v=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent="Copiato"}catch(_){b.textContent="Copia non consentita qui"}setTimeout(()=>b.textContent=v,1600)};
+$("#nCom").textContent=COM.length;
+$("#cs").innerHTML=COM.map((c,k)=>`<article class="cs-riga" id="${c.id}"><button type="button" aria-expanded="false" aria-controls="csb-${k}"><svg class="fr2" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><time datetime="${c.d}">${c.dt}</time><span class="tt"><b>${esc(c.t)}</b><span class="st">${esc(c.st)}</span></span></button><div class="cs-corpo" id="csb-${k}" hidden><div class="cs-az"><button type="button" data-cp="${k}">Copia il testo</button><a href="#stampa">PDF</a><a href="#stampa">Word</a><a class="so" href="#social" data-so="${k}">Post social →</a></div>${c.p.map(x=>`<p>${esc(x)}</p>`).join("")}</div></article>`).join("");
+$("#cs").addEventListener("click",e=>{const cp=e.target.closest("[data-cp]");if(cp){copia(testoCS(COM[+cp.dataset.cp]),cp);return}
+  const so=e.target.closest("[data-so]");if(so){$("#soSorg").value=so.dataset.so;soDisegna();return}
+  const b=e.target.closest(".cs-riga>button");if(b){const a=b.parentElement,ap=b.getAttribute("aria-expanded")!="true";b.setAttribute("aria-expanded",ap);a.classList.toggle("su",ap);a.querySelector(".cs-corpo").hidden=!ap}});
+$$(".sala-tab button").forEach(b=>b.addEventListener("click",()=>{$$(".sala-tab button").forEach(x=>x.setAttribute("aria-selected",x==b));$$(".sala-p").forEach(p=>p.hidden=p.dataset.s!=b.dataset.s)}));
+
+/* post social: immagini disegnate su canvas, testi per canale */
+$("#soSorg").innerHTML=COM.map((c,k)=>`<option value="${k}">${esc(c.dt)} · ${esc(c.t)}</option>`).join("");
+const LOGO=new Image();LOGO.src="logo.svg";
+const righe=(x,t,w)=>{const p=t.split(" "),o=[];let l="";p.forEach(z=>{const n=l?l+" "+z:z;if(x.measureText(n).width>w&&l){o.push(l);l=z}else l=n});o.push(l);return o};
+const quadro=(cv,c)=>{const x=cv.getContext("2d"),W=cv.width,H=cv.height,m=96;
+  x.fillStyle="#05070e";x.fillRect(0,0,W,H);
+  let g=x.createRadialGradient(W*.95,H*.02,0,W*.95,H*.02,W*.95);g.addColorStop(0,"#3d7bffcc");g.addColorStop(1,"#3d7bff00");x.fillStyle=g;x.fillRect(0,0,W,H);
+  g=x.createRadialGradient(0,H,0,0,H,W*.75);g.addColorStop(0,"#ff5a6a66");g.addColorStop(1,"#ff5a6a00");x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.strokeStyle="#9cbcff14";x.lineWidth=1;for(let i=0;i<=W;i+=54){x.beginPath();x.moveTo(i,0);x.lineTo(i,H);x.stroke()}for(let i=0;i<=H;i+=54){x.beginPath();x.moveTo(0,i);x.lineTo(W,i);x.stroke()}
+  x.fillStyle="#9cbcff55";for(let i=0;i<26;i++){const a=i*2.4,rr=40+i*9;x.beginPath();x.arc(W*.82+Math.cos(a)*rr,H*.3+Math.sin(a)*rr*.8,2.6,0,7);x.fill()}
+  x.strokeStyle="#9cbcffaa";x.lineWidth=4;const k=44;[[m/2,m/2,1,1],[W-m/2,H-m/2,-1,-1]].forEach(([a,b,sx,sy])=>{x.beginPath();x.moveTo(a,b+k*sy);x.lineTo(a,b);x.lineTo(a+k*sx,b);x.stroke()});
+  if(LOGO.complete&&LOGO.naturalWidth){const L=190;x.drawImage(LOGO,m,m,L,L)}
+  x.fillStyle="#9cbcff";x.font='700 26px "Geist Mono",monospace';x.fillText(c.dt.toUpperCase(),m,m+262);
+  x.fillStyle="#fff";const fs=H>W?82:74;x.font=`700 ${fs}px Geist,sans-serif`;const tt=righe(x,c.t,W-2*m);let y=m+262+fs*1.25;tt.forEach(l=>{x.fillText(l,m,y);y+=fs*1.08});
+  x.fillStyle="#c6cde3";x.font="400 34px Geist,sans-serif";righe(x,c.st,W-2*m).slice(0,H>W?5:3).forEach(l=>{y+=12;x.fillText(l,m,y+30);y+=34});
+  x.fillStyle="#fff";x.font="600 30px Geist,sans-serif";x.fillText("Unione Associazioni Italia-Israele",m,H-m-40);x.fillStyle="#9cbcff";x.font='700 26px "Geist Mono",monospace';x.fillText("UAII.IT",m,H-m)};
+const CAN=c=>[["Facebook","Incolla il testo con il link: l'anteprima compare da sola. Oppure carica l'immagine verticale.",`${c.t}\n${c.st}\n\n${c.p.join("\n\n")}\n\nContinua a leggere sul sito dell'Unione:\n${url(c)}`],
+ ["Instagram","Carica l'immagine quadrata e incolla il testo. Su Instagram i link non sono cliccabili.",`${c.t}\n\n${c.st}\n\nTutti i dettagli sul sito dell'Unione, link in bio.\n\n${c.h.join(" ")}`],
+ ["X","Al massimo 280 caratteri; il link conta 23.",`${c.t}. ${c.st.split(".")[0]}.\n${url(c)}`,280],
+ ["WhatsApp","Per i gruppi e le liste broadcast delle associazioni.",`*${c.t}*\n${c.st}\n\n${url(c)}`]];
+const soDisegna=()=>{const c=COM[+$("#soSorg").value];quadro($("#soIG"),c);quadro($("#soFB"),c);
+  $("#soCanali").innerHTML=CAN(c).map(([n,a,t,max],k)=>{const L=max?t.replace(/https?:\/\/\S+/g,"x".repeat(23)).length:0;return `<div class="pan"><h3>${n}${max?`<small class="${L>max?"troppo":""}">${L} / ${max}</small>`:""}</h3><p class="small" style="margin:0">${a}</p><textarea id="soT${k}" aria-label="Testo per ${n}">${esc(t)}</textarea><button type="button" class="bt blu" data-ct="${k}">Copia il testo</button></div>`}).join("")};
+$("#soSorg").addEventListener("change",soDisegna);LOGO.onload=soDisegna;document.fonts?.ready.then(soDisegna);soDisegna();
+$("#soCanali").addEventListener("click",e=>{const b=e.target.closest("[data-ct]");if(b)copia($("#soT"+b.dataset.ct).value,b)});
+$$("[data-scarica]").forEach(b=>b.addEventListener("click",()=>{const a=document.createElement("a");a.download=`uaii-${COM[+$("#soSorg").value].id}-${b.dataset.scarica=="soIG"?"instagram":"facebook"}.png`;a.href=$("#"+b.dataset.scarica).toDataURL("image/png");a.click()}));
+$("#formDati").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoDati");o.hidden=false;o.textContent="Dimostrazione: nella versione definitiva i dati vanno nel database dell'Unione."});
+
+/* menu e viste */
+$("#apri").addEventListener("click",()=>{const su=$("#menu").classList.toggle("su");$("#apri").setAttribute("aria-expanded",su)});
+const VISTE=$$("section[data-v]").map(s=>s.dataset.v);
+const mostra=()=>{const h=location.hash.slice(1);let v=VISTE.includes(h)?h:null;if(!v){const el=h&&document.getElementById(h);const sz=el&&el.closest("section[data-v]");v=sz?sz.dataset.v:"home"}
+$$("section[data-v]").forEach(x=>x.classList.toggle("vista",x.dataset.v==v));$$("nav.menu a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("#menu").classList.remove("su");if(v=="maryam")$('nav.menu a[href="#eventi"]')?.setAttribute("aria-current","page");$$(".sch-ev a").forEach(a=>a.getAttribute("href")=="#"+(h=="ricorrenze"?"ricorrenze":"eventi")?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
+if(VISTE.includes(h)||!h)scrollTo(0,0);else document.getElementById(h)?.scrollIntoView();if(v=="home")misura()};
+addEventListener("hashchange",mostra);mostra();
+}
+</script>
+</body>
+</html>

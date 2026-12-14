@@ -901,11 +901,12 @@ $("#apri").addEventListener("click",()=>{if($("#menu").classList.contains("su"))
 {
 /* pagina d'ingresso: la si guarda almeno una volta, poi si entra */
 const intro=$("#intro"),entraB=$("#entra");let visto=false;try{visto=localStorage.getItem("uaii-intro")=="1"}catch(_){}
-const apriIntro=()=>{intro.hidden=false;intro.classList.remove("via");document.body.classList.add("chiuso");entraB.hidden=!RIDOTTO;if(RIDOTTO)entraB.focus()};
+try{history.scrollRestoration="manual"}catch(_){}
+const apriIntro=()=>{if(!location.hash||location.hash=="#home")scrollTo(0,0);intro.hidden=false;intro.classList.remove("via");document.body.classList.add("chiuso");entraB.hidden=!RIDOTTO;if(RIDOTTO)entraB.focus()};
 if(visto)intro.hidden=true;else apriIntro();
 intro.addEventListener("keydown",e=>{if(e.key=="Tab"||e.key=="Enter"||e.key==" ")intro.classList.add("tastiera")});
 const fineGiro=()=>{if(entraB.hidden){entraB.hidden=false;entraB.focus({preventScroll:true})}};
-entraB.addEventListener("click",()=>{window.riavviaRete?.();intro.classList.add("via");document.body.classList.remove("chiuso");try{localStorage.setItem("uaii-intro","1")}catch(_){}setTimeout(()=>{intro.hidden=true},720)});
+entraB.addEventListener("click",()=>{if(!location.hash||location.hash=="#home")scrollTo(0,0);window.riavviaRete?.();intro.classList.add("via");document.body.classList.remove("chiuso");try{localStorage.setItem("uaii-intro","1")}catch(_){}setTimeout(()=>{intro.hidden=true},720)});
 
 const rnd=(a,b)=>a+Math.random()*(b-a);
 const palchi=[];
@@ -948,7 +949,7 @@ const pt=palco($("#particelle"),(o,t)=>{const c=o.cx,el=(t-tf)/1000;
   if(fase<0)P.forEach(p=>{p.x=rnd(box[0],box[2]);p.y=rnd(box[1],box[3])});
   if(RIDOTTO){fase=0;tf=performance.now()-3000;P.forEach((p,i)=>{[p.x,p.y]=[p.tx,p.ty]=forme[0][i];p.kick=0;p.del=0})}});
 
-$("#rivedi").addEventListener("click",()=>{fase=-1;apriIntro();pt.size()});
+$("#rivedi").addEventListener("click",()=>{if(location.hash&&location.hash!="#home")location.hash="#home";scrollTo(0,0);fase=-1;apriIntro();pt.size()});
 /* ===== Nastri ===== */
 const NA=[["40,190,105",-1,0],["255,80,90",-1,1.7],["61,123,255",1,.6],["156,188,255",1,2.4]];
 const na=palco($("#nastri"),(o,t)=>{const c=o.cx,W=o.W,H=o.H,e=RIDOTTO?3:(t-o.t0)/1000,ent=Math.min(1,e/2.4);c.clearRect(0,0,W,H);

@@ -837,6 +837,7 @@ const avvia=m=>{M=m;
   if(RIDOTTO)disegna(T0+99999);else requestAnimationFrame(giro)};
 const lancia=now=>{const l=link[Math.floor(Math.random()*link.length)];imp.push({l,t:now,dur:Math.max(2600,l.L/rnd(55,90)*1000),rev:Math.random()<.5})};
 const ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
+window.riavviaRete=()=>{T0=performance.now();prossimo=T0+3200};
 const disegna=now=>{if(!M||!W)return;const e=now-T0;
   px+=(tx-px)*.04;py+=(ty-py)*.04;
   cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);
@@ -904,7 +905,7 @@ const apriIntro=()=>{intro.hidden=false;intro.classList.remove("via");document.b
 if(visto)intro.hidden=true;else apriIntro();
 intro.addEventListener("keydown",e=>{if(e.key=="Tab"||e.key=="Enter"||e.key==" ")intro.classList.add("tastiera")});
 const fineGiro=()=>{if(entraB.hidden){entraB.hidden=false;entraB.focus({preventScroll:true})}};
-entraB.addEventListener("click",()=>{intro.classList.add("via");document.body.classList.remove("chiuso");try{localStorage.setItem("uaii-intro","1")}catch(_){}setTimeout(()=>{intro.hidden=true},720)});
+entraB.addEventListener("click",()=>{window.riavviaRete?.();intro.classList.add("via");document.body.classList.remove("chiuso");try{localStorage.setItem("uaii-intro","1")}catch(_){}setTimeout(()=>{intro.hidden=true},720)});
 
 const rnd=(a,b)=>a+Math.random()*(b-a);
 const palchi=[];

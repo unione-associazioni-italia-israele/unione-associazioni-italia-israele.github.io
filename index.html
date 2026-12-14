@@ -45,8 +45,10 @@ label{font-weight:500;font-size:14px;display:block;margin-bottom:6px;color:var(-
 header{position:sticky;top:0;z-index:30;padding:12px 0}
 .barra{display:flex;align-items:center;gap:14px;height:62px;padding:0 10px 0 16px;border:1px solid var(--line);border-radius:18px;background:#070b18c7;backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4)}
 .marchio{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
-.marchio img{width:46px;height:46px;flex:none;display:block}
-.marchio b{font-size:19px;letter-spacing:-.02em;display:block;line-height:1}
+.marchio img{width:92px;height:92px;flex:none;display:block;margin:-10px 0 -34px -6px;border-radius:50%;box-shadow:0 10px 30px -8px #000c,0 0 0 3px #070b18;position:relative;z-index:2;transition:transform .3s}
+.marchio:hover img{transform:scale(1.04)}
+@media(max-width:600px){.marchio img{width:66px;height:66px;margin:-4px 0 -18px -4px}}
+.marchio b{font-size:22px;letter-spacing:-.02em;display:block;line-height:1}
 .marchio span{font-size:11.5px;color:var(--mute);display:block;line-height:1.3;margin-top:2px}
 nav.menu{display:flex;gap:2px}
 nav.menu a{text-decoration:none;font-weight:500;font-size:14.5px;padding:9px 12px;border-radius:10px;color:#c6cde3}
@@ -261,6 +263,43 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .so-canali .pan h3 small.troppo{color:#ff8a96}
 .so-canali textarea{width:100%;min-height:220px;margin:10px 0 12px;font:14.5px/1.55 var(--f)}
 @media(max-width:700px){.cs-riga>button{grid-template-columns:22px minmax(0,1fr)}.cs-riga time{grid-column:2}.cs-riga .tt{grid-column:2}.cs-corpo{padding:0 18px 18px}.so-img{grid-template-columns:1fr}}
+.segui{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px;padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#3d7bff1a,#ffffff05 60%);margin-bottom:clamp(30px,5vw,60px)}
+.segui h2{font-size:clamp(26px,3vw,40px);margin:0}
+.segui-l{display:flex;flex-wrap:wrap;gap:10px}
+.segui-l a{display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border:1px solid var(--line2);border-radius:16px;background:#0b1226;text-decoration:none;color:#fff;transition:border-color .2s,background .2s}
+.segui-l a:hover{border-color:#3d7bff;background:#3d7bff22}
+.segui-l svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.7;flex:none}
+.segui-l b{display:block;font-size:17px;line-height:1.1}
+.segui-l small{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+.segui-l.piccola{margin-top:auto}.segui-l.piccola small{display:none}.segui-l.piccola a{padding:10px 14px}
+.firma{position:relative;display:flex;flex-direction:column;align-items:center}
+.firma img{width:clamp(96px,11vw,150px);height:auto;border-radius:50%;box-shadow:0 0 0 4px #070b18,0 24px 60px -20px #3d7bffaa;position:relative;z-index:1;margin-bottom:calc(clamp(96px,26vw,420px)*-.28)}
+.carta-map .hud .hud-logo{width:44px;height:44px;justify-self:end;margin-bottom:6px;border-radius:50%;box-shadow:0 0 0 2px #070b18}
+.evid-tag{display:inline-flex;align-items:center;gap:8px;width:max-content;font:700 12px "Geist Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:#ff4d63;border-radius:999px;padding:6px 12px;box-shadow:0 0 0 0 #ff4d6399;animation:evid 2.4s ease-out infinite}
+.evid-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
+@keyframes evid{0%{box-shadow:0 0 0 0 #ff4d6399}70%,100%{box-shadow:0 0 0 12px #ff4d6300}}
+.ev .evid-tag{margin-bottom:14px}
+.ev .vai{color:#ffb2bd}
+.apri-mini{margin:10px 0 26px;align-self:flex-start;pointer-events:none}
+.box.tour{display:flex;flex-direction:column}
+.eroe .cta .bt.trova{min-height:56px;padding:0 24px;font-size:clamp(16px,1.25vw,18px);font-weight:700;box-shadow:0 14px 40px -12px #3d7bffaa}
+.ultime{position:relative;display:flex;align-items:center;gap:0;border-block:1px solid var(--line);background:#070b18e6;backdrop-filter:blur(10px);overflow:hidden}
+.ult-tit{flex:none;display:flex;align-items:center;gap:10px;padding:16px 22px;font:700 12.5px "Geist Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:#3d7bff;z-index:1}
+.ult-tit i{width:8px;height:8px;border-radius:50%;background:#fff;animation:evid 2s ease-out infinite}
+.ult-vista{overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 94%,transparent)}
+.ult-nastro{display:flex;width:max-content;animation:nastro 70s linear infinite}
+.ultime:hover .ult-nastro{animation-play-state:paused}
+.ult-nastro>span{display:flex;white-space:nowrap}
+.ult-nastro .it{padding:0 34px;border-right:1px solid var(--line);font-size:15px;color:#dbe3f7;white-space:nowrap}
+.ult-nastro b{font:700 13px "Geist Mono",ui-monospace,monospace;color:#9cbcff;margin-right:12px}
+@keyframes nastro{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ult-nastro{animation:none}.ult-vista{overflow-x:auto}.evid-tag,.ult-tit i{animation:none}}
+@media(max-width:600px){.ult-tit{padding:14px 14px;font-size:11px}}
+.contatti dl{margin:0;display:grid;gap:4px}
+.contatti dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.contatti dt{color:var(--mute);font-size:14.5px}.contatti dd{margin:0;font-size:16px}
+.contatti dd.dai{color:#ffb2bd;font-style:italic}
+@media(max-width:560px){.contatti dl div{grid-template-columns:1fr;gap:2px}}
 .ass{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
 .ass article{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--p1);transition:border-color .2s}
 .ass article:hover{border-color:#3d7bff88}
@@ -460,6 +499,49 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 .gigante{font-size:clamp(96px,26vw,420px);text-align:center;font-weight:800;letter-spacing:-.07em;line-height:.8;margin:0 0 clamp(24px,4vw,56px);background:linear-gradient(180deg,#ffffff22,transparent 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
 @media(max-width:760px){.piede{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* telefono: tutto più compatto, più contenuti per schermata */
+@media(max-width:600px){
+  body{font-size:14.5px;line-height:1.5}
+  html{scroll-padding-top:76px}
+  .w{padding:0 14px}
+  h1{font-size:34px}.capo h1{font-size:36px}.eroe h1{font-size:38px}
+  h2{font-size:25px}h3{font-size:17.5px}
+  .band{padding-block:38px}
+  .capo{padding-block:26px 16px}.capo p{font-size:15px}
+  .lead{font-size:15px!important}
+  .chip{font-size:11.5px;padding:4px 10px}
+  .bt{min-height:40px;padding:0 16px;font-size:14px}
+  .eroe .cta .bt.trova{min-height:46px;padding:0 18px;font-size:15px}
+  .barra{height:54px;gap:8px;padding:0 6px 0 10px}
+  .barra .bt{min-height:36px;padding:0 12px;font-size:13px}
+  .marchio b{font-size:18px}
+  .pan,.box{padding:16px;border-radius:16px}
+  .bento{gap:10px;grid-auto-rows:minmax(0,auto)}
+  .tour{min-height:0}
+  .tit{margin-bottom:18px;gap:8px}
+  .tit p{font-size:14px}
+  .dati div{padding:12px 14px}.dati b{font-size:24px}.dati span{font-size:12px}
+  .ev{min-height:0;padding:16px;border-radius:16px}.ev .data b{font-size:36px}.ev h3{font-size:17px;margin:8px 0 6px}
+  .not article{padding:16px;border-radius:16px}.not article:first-child{min-height:240px}.not article:first-child h3{font-size:24px}
+  .ric li{padding:12px 14px;border-radius:14px}.ric h3{font-size:16.5px}.ric p{font-size:14px}.ric .dt{font-size:12.5px}
+  .cs-riga>button{padding:14px}.cs-riga b{font-size:16px}.cs-riga .st{font-size:13.5px}
+  .mar .pre{font-size:16px;margin-top:14px}.mar .chi{font-size:19px}.mar .cta{margin-top:16px}
+  .locandina{max-width:300px;margin-inline:auto}
+  .importi button{min-height:64px;font-size:19px}
+  .carta-elenco button{padding:7px 10px;font-size:14px}.carta-elenco{gap:4px}
+  .scheda{padding:16px}.scheda h3{font-size:18px}.scheda dl div{font-size:13px}
+  .segui{padding:16px;gap:12px;border-radius:18px}.segui h2{font-size:22px}
+  .segui-l a{padding:8px 12px 8px 10px;gap:8px;border-radius:12px}.segui-l svg{width:20px;height:20px}.segui-l b{font-size:14.5px}.segui-l small{display:none}
+  .firma img{width:80px}
+  .gigante{font-size:88px}
+  footer{padding-block:40px 20px}
+  .modulo{gap:12px}
+  input,select,textarea{font-size:16px}
+  .so-canali textarea{min-height:160px}
+  .ult-nastro .it{font-size:13.5px;padding:0 22px}
+  .sch-ev a,.sala-tab button{padding:7px 12px;font-size:13.5px}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -472,13 +554,12 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 <header><div class="w">
   <div class="barra">
     <a class="marchio" href="#home" aria-label="UAII, pagina iniziale">
-      <img src="logo.svg" alt="" width="46" height="46">
+      <img src="logo.svg" alt="" width="92" height="92">
       <div><b>UAII</b><span>Unione Associazioni Italia-Israele</span></div>
     </a>
     <nav class="menu" id="menu" aria-label="Menu principale">
-      <a href="#unione" data-he="האיחוד">L'Unione</a><a href="#associazioni" data-he="אגודות">Associazioni</a><a href="#eventi" data-he="אירועים">Eventi</a><a href="#notizie" data-he="חדשות">Notizie</a><a class="mob" href="#area" data-he="אזור אישי">Area riservata</a>
+      <a href="#unione" data-he="האיחוד">L'Unione</a><a href="#associazioni" data-he="אגודות">Associazioni</a><a href="#eventi" data-he="אירועים">Eventi</a><a href="#notizie" data-he="חדשות">Notizie</a><a href="#contatti" data-he="צור קשר">Contatti</a><a class="mob" href="#area" data-he="אזור אישי">Area riservata</a>
     </nav>
-    <span class="soc-h" id="socHead"></span>
     <a class="bt gh pal" href="#area" data-he="אזור אישי">Area riservata</a>
     <a class="bt acc pal" href="#sostienici" data-he="תרמו">Dona</a>
     <button class="bt gh" id="apri" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -491,25 +572,31 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
   <div class="eroe"><canvas id="rete" role="img" aria-label="Mappa del Mediterraneo: l'Italia a punti con le città delle associazioni, unite a Israele da una rete di collegamenti luminosi"></canvas><div class="vel"></div><div class="w">
     <div class="g">
       <div class="testa">
-        <span class="chip"><i></i>Una rete, da Torino a Latina, collegata a Israele</span>
+        <span class="chip"><i></i>Una rete, da Torino a Lecce, collegata a Israele</span>
         <h1 style="margin-top:22px"><span class="sp">Italia</span><span class="sp grad">Israele.</span><span class="sp">Connesse.</span></h1>
       </div>
       <div class="eroe-basso">
         <p class="lead">L'Unione mette in rete le associazioni Italia Israele di tutta Italia: iniziative nazionali, eventi, informazione e una piattaforma comune per ogni associazione.</p>
-        <div class="cta"><a class="bt" href="#associazioni">Esplora la rete <span class="fr">→</span></a><a class="bt gh" href="#unione">Chi siamo</a></div>
+        <div class="cta"><a class="bt trova" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a><a class="bt gh" href="#unione">Chi siamo</a></div>
       </div>
     </div>
     <div class="dati" id="dati"></div>
     <p class="small" style="margin-top:10px">Numeri e città di esempio</p>
   </div></div>
 
+  <div class="ultime" aria-label="Ultime da Israele">
+    <span class="ult-tit"><i></i>Ultime da Israele</span>
+    <div class="ult-vista"><div class="ult-nastro" id="ultime"></div></div>
+  </div>
+
   <div class="band"><div class="w">
     <div class="tit"><h2>Tutto l'ecosistema, in un solo posto</h2><p>Iniziative nazionali, area riservata per le associazioni, donazioni e informazione: una piattaforma progettata per crescere.</p></div>
     <div class="bento">
       <a class="box b4 tour" href="#maryam">
-        <span class="chip"><i></i>Iniziativa nazionale · mini-sito</span>
+        <span class="evid-tag">In evidenza</span>
         <h3 style="margin-top:18px">Il tour di Maryam</h3>
-        <p class="mute">Tappe in tutta Italia, accrediti con QR, materiali e rassegna stampa.</p>
+        <p class="mute">Oltre il confine · 20–26 gennaio 2027, sette città. Programma, tappe e accrediti.</p>
+        <span class="bt acc apri-mini">Apri il sito del tour <span class="fr">→</span></span>
         <div class="linea giu" id="lineaHome"></div>
       </a>
       <a class="box b2" href="#area">
@@ -534,7 +621,7 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
       <div class="box b2">
         <h3>Seguici</h3>
         <p class="mute">I canali ufficiali dell'Unione. Quelli di ogni associazione sono nella sua scheda.</p>
-        <div class="icone" id="iconeHome"></div>
+        <div class="segui-l piccola"></div>
       </div>
     </div>
   </div></div>
@@ -663,7 +750,7 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
     </div>
     <div class="sala-p" data-s="uni" hidden>
       <div class="due" style="align-items:start">
-        <div class="pan"><p>L'Unione Associazioni Italia-Israele riunisce le associazioni Italia Israele attive sul territorio nazionale, oggi a Torino, Asti, Cuneo, Alba Roero Bra, Alessandria, Savona, Parma, Verona, Ferrara, Livorno, Firenze, Grosseto e Latina.</p><p style="margin-bottom:0">Promuove la conoscenza di Israele, l'amicizia tra i due Paesi e il contrasto all'antisemitismo, coordinando iniziative nazionali come il tour «Oltre il confine» con Maryam Younnes.</p><p class="small" style="margin:14px 0 0">Testo di esempio, da approvare dal Consiglio.</p></div>
+        <div class="pan"><p>L'Unione Associazioni Italia-Israele riunisce le associazioni Italia Israele attive sul territorio nazionale, oggi a Torino, Asti, Cuneo, Alba Roero Bra, Alessandria, Savona, Parma, Verona, Ferrara, Livorno, Firenze, Grosseto, Latina e Lecce, con un'associazione regionale per il Piemonte.</p><p style="margin-bottom:0">Promuove la conoscenza di Israele, l'amicizia tra i due Paesi e il contrasto all'antisemitismo, coordinando iniziative nazionali come il tour «Oltre il confine» con Maryam Younnes.</p><p class="small" style="margin:14px 0 0">Testo di esempio, da approvare dal Consiglio.</p></div>
         <aside class="pan"><h3>Contatti per la stampa</h3><p class="mute" style="margin-bottom:0">Ufficio stampa dell'Unione<br>stampa@uaii.it<br>www.uaii.it</p><a class="bt blu" style="margin-top:18px" href="#accredito">Accrediti al tour di Maryam <span class="fr">→</span></a></aside>
       </div>
     </div>
@@ -681,6 +768,36 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
     </div>
     <div class="so-canali" id="soCanali"></div>
     <p class="small" style="margin-top:22px"><a href="#stampa">Vai alla sala stampa</a> · <a href="https://business.facebook.com/latest/composer" target="_blank" rel="noopener">Apri Meta Business Suite</a></p>
+  </div>
+</section>
+
+<!-- CONTATTI -->
+<section data-v="contatti">
+  <div class="w capo"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Contatti</h1><p>Unione Associazioni Italia-Israele ETS. Per le associazioni del territorio, usa la mappa: ogni scheda ha i propri recapiti.</p></div>
+  <div class="w due" style="padding-bottom:110px;align-items:start">
+    <div class="pan contatti">
+      <dl>
+        <div><dt>Denominazione</dt><dd>Unione Associazioni Italia-Israele ETS</dd></div>
+        <div><dt>Sede legale</dt><dd class="dai">[indirizzo da inserire]</dd></div>
+        <div><dt>Email</dt><dd class="dai">[email da inserire]</dd></div>
+        <div><dt>PEC</dt><dd class="dai">[PEC da inserire]</dd></div>
+        <div><dt>Telefono</dt><dd class="dai">[telefono da inserire]</dd></div>
+        <div><dt>Codice fiscale</dt><dd class="dai">[codice fiscale da inserire]</dd></div>
+        <div><dt>RUNTS</dt><dd class="dai">Ente del Terzo Settore iscritto al RUNTS · [numero di repertorio da inserire]</dd></div>
+      </dl>
+      <p class="small" style="margin:14px 0 0">Dati in attesa dall'Unione.</p>
+    </div>
+    <div class="pan">
+      <h3>Scrivici</h3>
+      <form class="modulo" id="formCont">
+        <div><label for="cNome">Nome e cognome</label><input id="cNome" required autocomplete="name"></div>
+        <div><label for="cMail">Email</label><input id="cMail" type="email" required autocomplete="email"></div>
+        <div><label for="cMsg">Messaggio</label><textarea id="cMsg" rows="5" required></textarea></div>
+        <button class="bt acc" style="justify-self:start">Invia <span class="fr">→</span></button>
+        <div class="esito" id="esitoCont" hidden></div>
+      </form>
+      <a class="bt gh" style="margin-top:18px" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a>
+    </div>
   </div>
 </section>
 
@@ -782,11 +899,11 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 </main>
 
 <footer><div class="w">
-  <div class="gigante" aria-hidden="true">UAII</div>
+  <div class="segui"><h2>Seguici anche su</h2><div class="segui-l"></div></div>
+  <div class="firma"><img src="logo.svg" alt="Logo dell'Unione Associazioni Italia-Israele" width="140" height="140"><div class="gigante" aria-hidden="true">UAII</div></div>
   <div class="coda">
-    <span>© 2026 Unione Associazioni Italia-Israele</span>
-    <nav aria-label="Collegamenti di servizio"><a href="#unione">Chi siamo</a><a href="#sostienici">Sostienici</a><a href="#">Privacy</a><a href="#">Cookie</a><button type="button" id="rivedi">Rivedi l'introduzione</button></nav>
-    <span class="soc"><a href="https://www.facebook.com/unioneassociazioniitaliaisraele" target="_blank" rel="noopener" aria-label="Facebook">FB</a><a href="https://www.instagram.com/uaii.unione.associaz.ita.il" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="https://x.com/UAItaliaIsraele" target="_blank" rel="noopener" aria-label="X">X</a></span>
+    <span>© 2026 Unione Associazioni Italia-Israele ETS · C.F. [da inserire] · Sede [da inserire]</span>
+    <nav aria-label="Collegamenti di servizio"><a href="#unione">Chi siamo</a><a href="#contatti">Contatti</a><a href="#sostienici">Sostienici</a><a href="#">Privacy</a><a href="#">Cookie</a><button type="button" id="rivedi">Rivedi l'introduzione</button></nav>
   </div>
 </div></footer>
 
@@ -795,20 +912,22 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const RIDOTTO=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const ASS=[["Torino","Piemonte","Nord",1],["Asti","Piemonte","Nord",1],["Cuneo","Piemonte","Nord",1],["Alba Roero Bra","Piemonte","Nord",1],["Alessandria","Piemonte","Nord",0],["Savona","Liguria","Nord",1],["Parma","Emilia-Romagna","Nord",1],["Verona","Veneto","Nord",1],["Ferrara","Emilia-Romagna","Nord",1],["Livorno","Toscana","Centro",1],["Firenze","Toscana","Centro",1],["Grosseto","Toscana","Centro",1],["Latina","Lazio","Centro",1]];
+const ASS=[["Torino","Piemonte","Nord",1],["Piemonte","Piemonte","Nord",1],["Asti","Piemonte","Nord",1],["Cuneo","Piemonte","Nord",1],["Alba Roero Bra","Piemonte","Nord",1],["Alessandria","Piemonte","Nord",0],["Savona","Liguria","Nord",1],["Parma","Emilia-Romagna","Nord",1],["Verona","Veneto","Nord",1],["Ferrara","Emilia-Romagna","Nord",1],["Livorno","Toscana","Centro",1],["Firenze","Toscana","Centro",1],["Grosseto","Toscana","Centro",1],["Latina","Lazio","Centro",1],["Lecce","Puglia","Sud",1]];
 const TAPPE=[["Latina","20","gen",150,62],["Grosseto","21","gen",120,48],["Parma","22","gen",180,95],["Torino","23","gen",250,131],["Savona","24","gen",120,40,"18:30","Sala Caduti di Nassirya, Palazzo Nervi, via Sormano 12"],["Alessandria","25","gen",150,104],["Asti","26","gen",120,37]];
 const EV=[["15","gen","Alessandria","Giorno della Memoria: incontro con le scuole","In presenza",0],["20","gen","7 città","Oltre il confine: il tour di Maryam","20–26 gennaio",1,"#maryam"],["21","gen","Online","Israele oggi: ciclo di conversazioni","Online",0],["27","gen","Roma","Giorno della Memoria: cerimonia nazionale","In presenza",1],["14","feb","Roma","Assemblea delle associazioni","Riservato",1],["14","mag","Milano","Anniversario dell'indipendenza d'Israele","In presenza",0]];
 const NOT=[["10 dic 2026","Unione","Nasce la nuova piattaforma dell'Unione","Un unico punto d'accesso per tutte le associazioni affiliate, con area riservata, eventi e donazioni."],["5 dic 2026","Alessandria","Hanukkah in città: il programma","Serate con musica, letture e accensione delle candele."],["28 nov 2026","Unione","Il calendario delle iniziative nazionali 2027","Le date principali dell'anno e le tappe del tour di Maryam."]];
 const SOC=[["Facebook",'<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2.5H7.5v4H10V21h4v-6.5h3l.5-4H14V8.6c0-.3.3-.6.6-.6z"/>'],["Instagram",'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>'],["WhatsApp",'<path d="M20.5 11.7a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.4a8.5 8.5 0 1 1 15.7-4.4z"/>'],["YouTube",'<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>'],["X",'<path d="M4 4l16 16M20 4L4 20"/>']];
 const UNI=[[0,"https://www.facebook.com/unioneassociazioniitaliaisraele"],[1,"https://www.instagram.com/uaii.unione.associaz.ita.il"],[4,"https://x.com/UAItaliaIsraele"]];
 const ic=i=>`<svg viewBox="0 0 24 24" aria-hidden="true">${SOC[i][1]}</svg>`;
-document.getElementById("socHead").innerHTML=UNI.map(([i,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${SOC[i][0]} dell'Unione">${ic(i)}</a>`).join("");
+const HANDLE=["unioneassociazioniitaliaisraele","uaii.unione.associaz.ita.il","","","@UAItaliaIsraele"];
+const seguiHTML=()=>UNI.map(([i,u])=>`<a href="${u}" target="_blank" rel="noopener">${ic(i)}<span><b>${SOC[i][0]}</b><small>${HANDLE[i]}</small></span></a>`).join("");
+$$(".segui-l").forEach(e=>e.innerHTML=seguiHTML());
 
 /* rete di luce: il Mediterraneo in filigrana, l'Italia e Israele a punti, collegamenti stabili percorsi da impulsi tenui */
 const cv=$("#rete"),cx=cv.getContext("2d"),eroe=$(".eroe");
 const ISR=["Tel Aviv","Gerusalemme","Haifa"];
 const PRI=["Haifa","Tel Aviv","Gerusalemme","Torino","Alessandria","Savona","Parma","Verona","Ferrara","Firenze","Livorno","Grosseto","Latina","Cuneo","Asti","Alba Roero Bra"];
-const LAB={"Torino":"TO","Asti":"AT","Cuneo":"CN","Alba Roero Bra":"CN","Alessandria":"AL","Savona":"SV","Parma":"PR","Verona":"VR","Ferrara":"FE","Livorno":"LI","Firenze":"FI","Grosseto":"GR","Latina":"LT"},SX=["Torino","Cuneo","Livorno","Grosseto","Tel Aviv","Gerusalemme","Haifa"];
+const LAB={"Torino":"TO","Piemonte":"PIE","Lecce":"LE","Asti":"AT","Cuneo":"CN","Alba Roero Bra":"CN","Alessandria":"AL","Savona":"SV","Parma":"PR","Verona":"VR","Ferrara":"FE","Livorno":"LI","Firenze":"FI","Grosseto":"GR","Latina":"LT"},SX=["Torino","Cuneo","Livorno","Grosseto","Tel Aviv","Gerusalemme","Haifa"];
 let M=null,W=0,H=0,dpr=1,sc=1,ox=0,oy=0,fondo=null,T0=0,prossimo=0,vivo=true,px=0,py=0,tx=0,ty=0;
 const dots=[],link=[],imp=[],fase={};
 const rnd=(a,b)=>a+Math.random()*(b-a);
@@ -867,7 +986,7 @@ const disegna=now=>{if(!M||!W)return;const e=now-T0;
   const occ=[];if(kc)for(const c of Object.keys(M.C).sort((a,b)=>PRI.indexOf(a)-PRI.indexOf(b))){const v=M.C[c];const isr=ISR.includes(c),res=RIDOTTO?.5:.5+.5*Math.sin(now*.0011+fase[c]);
     cx.globalAlpha=kc;const R=(9+res*5)/sc*.8,g=cx.createRadialGradient(v[0],v[1],0,v[0],v[1],R);g.addColorStop(0,`rgba(156,188,255,${.28+res*.2})`);g.addColorStop(1,"rgba(156,188,255,0)");cx.fillStyle=g;cx.beginPath();cx.arc(v[0],v[1],R,0,7);cx.fill();
     cx.fillStyle="#fff";cx.beginPath();cx.arc(v[0],v[1],2.6/sc*.8,0,7);cx.fill();
-    cx.font=isr?`500 ${fs}px Geist, system-ui`:`600 ${fs*.92}px "Geist Mono", ui-monospace, monospace`;cx.fillStyle="rgba(238,242,255,.72)";const su=c=="Asti",sx=SX.includes(c),dy=su?-fs*.55:c=="Gerusalemme"?fs*1.25:c=="Tel Aviv"?fs*.05:fs*.35,nome=LAB[c]||c,lw=cx.measureText(nome).width,lx=su?v[0]:v[0]+(sx?-8:8)/sc*.8,x0=su?lx-lw/2:sx?lx-lw:lx,y0=v[1]+dy-fs*.8,q=[x0-2/sc,y0-2/sc,x0+lw+2/sc,y0+fs+2/sc];if(occ.some(o=>q[0]<o[2]&&q[2]>o[0]&&q[1]<o[3]&&q[3]>o[1]))continue;occ.push(q);cx.textAlign=su?"center":sx?"right":"left";cx.fillText(nome,lx,v[1]+dy)}
+    cx.font=isr?`500 ${fs}px Geist, system-ui`:`600 ${fs*.92}px "Geist Mono", ui-monospace, monospace`;cx.fillStyle="rgba(238,242,255,.72)";const su=c=="Asti"||c=="Piemonte",sx=SX.includes(c),dy=su?-fs*.55:c=="Gerusalemme"?fs*1.25:c=="Tel Aviv"?fs*.05:fs*.35,nome=LAB[c]||c,lw=cx.measureText(nome).width,lx=su?v[0]:v[0]+(sx?-8:8)/sc*.8,x0=su?lx-lw/2:sx?lx-lw:lx,y0=v[1]+dy-fs*.8,q=[x0-2/sc,y0-2/sc,x0+lw+2/sc,y0+fs+2/sc];if(occ.some(o=>q[0]<o[2]&&q[2]>o[0]&&q[1]<o[3]&&q[3]>o[1]))continue;occ.push(q);cx.textAlign=su?"center":sx?"right":"left";cx.fillText(nome,lx,v[1]+dy)}
   cx.globalAlpha=1};
 const giro=t=>{if(vivo&&eroe.offsetParent)disegna(t);requestAnimationFrame(giro)};
 const ro=new ResizeObserver(()=>{misura();if(RIDOTTO)disegna(T0+99999)});ro.observe(cv);
@@ -995,8 +1114,7 @@ scriviRov();setInterval(scriviRov,1000);
 
 /* home */
 $("#lineaHome").innerHTML=TAPPE.slice(0,5).map(([c,g,m])=>`<div><b>${esc(c)}</b><span>${g} ${m}</span></div>`).join("");
-$("#iconeHome").innerHTML=UNI.map(([i,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${SOC[i][0]} dell'Unione">${ic(i)}</a>`).join("");
-const schEv=([g,m,l,t,mo,u,h])=>`<${h?`a href="${h}"`:"article"} class="ev${h?" ev-tour":""}"><div class="data"><b>${g}</b><span>${m} 2027 · ${esc(l)}</span></div><h3>${esc(t)}</h3><div class="giu"><span class="chip"${u?"":' style="color:#c6cde3"'}><i${u?"":' style="background:#9cbcff;box-shadow:none"'}></i>${u?"Unione":"Associazione"}</span><span class="small">${h?"Mini-sito →":mo}</span></div></${h?"a":"article"}>`;
+const schEv=([g,m,l,t,mo,u,h])=>`<${h?`a href="${h}"`:"article"} class="ev${h?" ev-tour":""}">${h?"<span class=\"evid-tag\">In evidenza</span>":""}<div class="data"><b>${g}</b><span>${m} 2027 · ${esc(l)}</span></div><h3>${esc(t)}</h3><div class="giu"><span class="chip"${u?"":' style="color:#c6cde3"'}><i${u?"":' style="background:#9cbcff;box-shadow:none"'}></i>${u?"Unione":"Associazione"}</span><span class="small">${h?"<b class=\"vai\">Apri il sito del tour →</b>":mo}</span></div></${h?"a":"article"}>`;
 $("#scorri").innerHTML=EV.map(schEv).join("");
 $$("[data-sc]").forEach(b=>b.addEventListener("click",()=>$("#scorri").scrollBy({left:b.dataset.sc*340,behavior:RIDOTTO?"auto":"smooth"})));
 const schNot=([d,f,t,s])=>`<article><div class="m">${d} · ${esc(f)}</div><h3>${esc(t)}</h3><p class="mute" style="margin:0">${esc(s)}</p></article>`;
@@ -1005,15 +1123,15 @@ $("#notHome").innerHTML=NOT.map(schNot).join("");$("#notTutte").innerHTML=NOT.ma
 /* associazioni */
 /* mappa interattiva delle associazioni */
 {
-const SIG={"Torino":"TO","Asti":"AT","Cuneo":"CN","Alba Roero Bra":"ALBA","Alessandria":"AL","Savona":"SV","Parma":"PR","Verona":"VR","Ferrara":"FE","Livorno":"LI","Firenze":"FI","Grosseto":"GR","Latina":"LT"};
-const PROV={"Torino":"Torino","Asti":"Asti","Cuneo":"Cuneo","Alba Roero Bra":"Cuneo","Alessandria":"Alessandria","Savona":"Savona","Parma":"Parma","Verona":"Verona","Ferrara":"Ferrara","Livorno":"Livorno","Firenze":"Firenze","Grosseto":"Grosseto","Latina":"Latina"};
+const SIG={"Torino":"TO","Piemonte":"PIE","Lecce":"LE","Asti":"AT","Cuneo":"CN","Alba Roero Bra":"ALBA","Alessandria":"AL","Savona":"SV","Parma":"PR","Verona":"VR","Ferrara":"FE","Livorno":"LI","Firenze":"FI","Grosseto":"GR","Latina":"LT"};
+const PROV={"Torino":"Torino","Piemonte":"Torino","Lecce":"Lecce","Asti":"Asti","Cuneo":"Cuneo","Alba Roero Bra":"Cuneo","Alessandria":"Alessandria","Savona":"Savona","Parma":"Parma","Verona":"Verona","Ferrara":"Ferrara","Livorno":"Livorno","Firenze":"Firenze","Grosseto":"Grosseto","Latina":"Latina"};
 const SITO={"Alessandria":"https://www.italiaisraeleal.it"};
 const VB=[250,8,520,492],box=$("#cartaMap"),sch=$("#scheda");let aperta=-1;
 const chiudi=()=>{sch.hidden=true;aperta=-1;$$("#cartaMap .sede,#cartaElenco button").forEach(e=>e.classList.remove("su"))};
 const apri=(k,dalla)=>{const [c,r]=ASS[k],v=M2.C[c];if(!v)return;aperta=k;
   $$("#cartaMap .sede").forEach((e,i)=>e.classList.toggle("su",i==k));$$("#cartaElenco button").forEach((e,i)=>e.classList.toggle("su",i==k));
   const t=TAPPE.find(x=>x[0]==c),sito=SITO[c];
-  sch.innerHTML=`<button type="button" class="x" aria-label="Chiudi">×</button><span class="reg">${esc(r)} · provincia di ${esc(PROV[c]||c)}</span><h3>${esc(c)}</h3>
+  sch.innerHTML=`<button type="button" class="x" aria-label="Chiudi">×</button><span class="reg">${c=="Piemonte"?"Associazione regionale · sede a Torino":`${esc(r)} · provincia di ${esc(PROV[c]||c)}`}</span><h3>${esc(c)}</h3>
   <dl><div><dt>Presidente</dt><dd>da inserire</dd></div><div><dt>Email</dt><dd>da inserire</dd></div><div><dt>Sito</dt><dd>${sito?`<a href="${sito}" target="_blank" rel="noopener">${sito.replace("https://www.","")}</a>`:"da inserire"}</dd></div></dl>
   ${t?`<a class="tappa" href="#maryam"><b>${t[1]} gen 2027</b> Oltre il confine · tappa del tour di Maryam${t[5]?`, ore ${t[5]}`:""}</a>`:""}
   <div class="soc">${[0,1,4].map(i=>`<a href="#associazioni" aria-label="${SOC[i][0]} di ${esc(c)} (da inserire)">${ic(i)}</a>`).join("")}</div>
@@ -1027,16 +1145,16 @@ fetch("mappa.json").then(r=>r.json()).then(m=>{M2=m;
   let griglia="";for(let x=VB[0];x<=VB[0]+VB[2];x+=26)griglia+=`M${x},${VB[1]}V${VB[1]+VB[3]}`;for(let y=VB[1];y<=VB[1]+VB[3];y+=26)griglia+=`M${VB[0]},${y}H${VB[0]+VB[2]}`;
   const cc=ASS.map(a=>a[0]).filter(c=>m.C[c]),dd=(a,b)=>Math.hypot(m.C[a][0]-m.C[b][0],m.C[a][1]-m.C[b][1]),fatti=new Set();let rete="";
   for(const c of cc)cc.filter(x=>x!=c).sort((a,b)=>dd(a,c)-dd(b,c)).slice(0,2).forEach(x=>{const k=[c,x].sort().join();if(fatti.has(k))return;fatti.add(k);const A=m.C[c],B=m.C[x];rete+=`<path d="M${A[0]},${A[1]}L${B[0]},${B[1]}" pathLength="100"/>`});
-  const sedi=ASS.map(([c],k)=>{const v=m.C[c];if(!v)return"";const sopra=c=="Asti",sotto=c=="Alba Roero Bra",sx=["Torino","Cuneo","Livorno","Grosseto"].includes(c);
+  const sedi=ASS.map(([c],k)=>{const v=m.C[c];if(!v)return"";const sopra=c=="Asti"||c=="Piemonte",sotto=c=="Alba Roero Bra",sx=["Torino","Cuneo","Livorno","Grosseto"].includes(c);
     return `<g class="sede" transform="translate(${v[0]} ${v[1]})" tabindex="0" role="button" aria-label="${esc(c)}: apri la scheda" data-k="${k}"><circle class="onda" r="4"/><circle class="al" r="8"/><circle class="pt" r="3"/><text x="${sopra||sotto?0:sx?-9:9}" y="${sopra?-9:sotto?14:2.4}" text-anchor="${sopra||sotto?"middle":sx?"end":"start"}">${SIG[c]||c}</text></g>`}).join("");
-  box.insertAdjacentHTML("afterbegin",`<svg viewBox="${VB.join(" ")}" aria-label="Mappa delle associazioni Italia Israele"><defs><filter id="bagl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path class="gr" d="${griglia}"/><path class="conf" d="${m.B}"/><g class="pti" filter="url(#bagl)">${punti.join("")}</g><g class="maglia">${rete}</g>${sedi}</svg><div class="scan" aria-hidden="true"></div><div class="hud" aria-hidden="true"><b>RETE UAII</b><span>${cc.length} SEDI · ${fatti.size} COLLEGAMENTI</span><span id="hudPos">42.50°N · 12.50°E</span></div>`);
+  box.insertAdjacentHTML("afterbegin",`<svg viewBox="${VB.join(" ")}" aria-label="Mappa delle associazioni Italia Israele"><defs><filter id="bagl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path class="gr" d="${griglia}"/><path class="conf" d="${m.B}"/><g class="pti" filter="url(#bagl)">${punti.join("")}</g><g class="maglia">${rete}</g>${sedi}</svg><div class="scan" aria-hidden="true"></div><div class="hud" aria-hidden="true"><img src="logo.svg" alt="" width="44" height="44" class="hud-logo"><b>RETE UAII</b><span>${cc.length} SEDI · ${fatti.size} COLLEGAMENTI</span><span id="hudPos">42.50°N · 12.50°E</span></div>`);
   const kS=Math.cos(40*Math.PI/180),S=1400/(40*kS),ll=v=>`${(47.5-v[1]/S).toFixed(2)}°N · ${(v[0]/(kS*S)-2).toFixed(2)}°E`;
   box.addEventListener("pointerover",e=>{const g=e.target.closest(".sede");if(g)$("#hudPos").textContent=ll(m.C[ASS[+g.dataset.k][0]])});
   box.addEventListener("focusin",e=>{const g=e.target.closest(".sede");if(g)$("#hudPos").textContent=ll(m.C[ASS[+g.dataset.k][0]])});
   box.addEventListener("click",e=>{const g=e.target.closest(".sede");if(g)apri(+g.dataset.k);else if(!e.target.closest(".scheda"))chiudi()});
   box.addEventListener("keydown",e=>{const g=e.target.closest(".sede");if(g&&(e.key=="Enter"||e.key==" ")){e.preventDefault();apri(+g.dataset.k,true)}if(e.key=="Escape")chiudi()});
 }).catch(()=>{});
-$("#cartaElenco").innerHTML=ASS.map(([c,r],k)=>`<li><button type="button" data-k="${k}"><b>${esc(c)}</b><span>${esc(r)}</span></button></li>`).join("");
+$("#cartaElenco").innerHTML=ASS.map(([c,r],k)=>`<li><button type="button" data-k="${k}"><b>${esc(c)}</b><span>${c=="Piemonte"?"regionale · Torino":esc(r)}</span></button></li>`).join("");
 $("#cartaElenco").addEventListener("click",e=>{const b=e.target.closest("button");if(b)apri(+b.dataset.k,true)});
 addEventListener("resize",()=>{if(aperta>=0)apri(aperta)});
 }
@@ -1071,6 +1189,9 @@ const RIC=[["2027-01-27","27 gennaio","Giorno della Memoria","Il 27 gennaio 1945
 ["2027-11-29","29 novembre","Voto dell'ONU sulla spartizione, 1947","L'Assemblea generale delle Nazioni Unite approvò la risoluzione 181 con il piano di spartizione della Palestina mandataria, aprendo la strada alla nascita dello Stato d'Israele.","Israele"]];
 {const oggi=new Date().toISOString().slice(0,10),pr=RIC.findIndex(x=>x[0]>=oggi);
 $("#ric").innerHTML=RIC.map(([d,dt,t,x,...tg],i)=>`<li${i==pr?' class="ora"':""}><div class="dt">${dt}</div><div><h3>${esc(t)}</h3><p>${esc(x)}</p><div class="tg">${tg.map(z=>`<span>${z}</span>`).join("")}</div></div></li>`).join("")}
+/* ultime da Israele: esempi, la fonte è da concordare */
+{const U=[["08:40","Esempio · titolo della notizia dal corrispondente in Israele"],["10:15","Esempio · economia e innovazione: aggiornamento del giorno"],["12:30","Esempio · cultura: un appuntamento da segnalare"],["16:05","Esempio · diplomazia e rapporti con l'Italia"],["18:50","Esempio · sintesi della giornata"]];
+const h=U.map(([o,t])=>`<span class="it"><b>${o}</b>${esc(t)}</span>`).join("");$("#ultime").innerHTML=h+`<span aria-hidden="true" class="dup">${h}</span>`}
 /* eventi */
 const tipi=["Tutti","Unione","Associazioni","Online"];let tipo="Tutti";
 const dEv=()=>{$("#filtroEv").innerHTML=tipi.map(z=>`<button type="button" aria-pressed="${z==tipo}">${z}</button>`).join("");$("#elencoEv").innerHTML=EV.filter(e=>tipo=="Tutti"||(tipo=="Unione"&&e[5])||(tipo=="Associazioni"&&!e[5])||(tipo=="Online"&&e[4]=="Online")).map(schEv).join("")};
@@ -1146,6 +1267,7 @@ const soDisegna=()=>{const c=COM[+$("#soSorg").value];quadro($("#soIG"),c);quadr
 $("#soSorg").addEventListener("change",soDisegna);LOGO.onload=soDisegna;document.fonts?.ready.then(soDisegna);soDisegna();
 $("#soCanali").addEventListener("click",e=>{const b=e.target.closest("[data-ct]");if(b)copia($("#soT"+b.dataset.ct).value,b)});
 $$("[data-scarica]").forEach(b=>b.addEventListener("click",()=>{const a=document.createElement("a");a.download=`uaii-${COM[+$("#soSorg").value].id}-${b.dataset.scarica=="soIG"?"instagram":"facebook"}.png`;a.href=$("#"+b.dataset.scarica).toDataURL("image/png");a.click()}));
+$("#formCont").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoCont");o.hidden=false;o.textContent="Dimostrazione: nella versione definitiva il messaggio arriva alla segreteria dell'Unione."});
 $("#formDati").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoDati");o.hidden=false;o.textContent="Dimostrazione: nella versione definitiva i dati vanno nel database dell'Unione."});
 
 /* menu e viste */

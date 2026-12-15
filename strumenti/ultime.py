@@ -9,20 +9,25 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
+# Solo notizie su Israele: si prova prima la sezione "Israele" del feed (se la testata ce l'ha),
+# poi il feed generale; in ogni caso passano solo i titoli (o le categorie) che parlano di Israele.
+ISRAELE = (r"israel|gerusalemme|jerusalem|tel aviv|haifa|eilat|negev|galilea|galilee|cisgiordania|west bank|giudea|judea|samaria"
+           r"|gaza|hamas|hezbollah|houthi|idf|tsahal|knesset|netanyahu|herzog|kibbutz|mossad|shin bet|iron dome|intifada"
+           r"|ebraico di stato|stato ebraico|jewish state|aliyah|beer ?sheva|ashkelon|ashdod|sderot|golan")
 FONTI = [
-    # nome, lingua, indirizzi da provare, filtro (None = tutte le notizie)
-    ("Pagine Ebraiche", "it", ["https://moked.it/feed/", "https://www.moked.it/feed/", "https://paginebraiche.it/feed/"], None),
-    ("Shalom", "it", ["https://www.shalom.it/feed/", "https://www.shalom.it/rss", "https://shalom.it/feed/"], None),
-    ("Mosaico", "it", ["https://www.mosaico-cem.it/feed/", "https://mosaico-cem.it/feed/", "https://www.betmagazine.it/feed/"], None),
-    ("Informazione Corretta", "it", ["https://www.informazionecorretta.com/feed/", "https://www.informazionecorretta.com/rss.xml", "https://www.informazionecorretta.com/rss.php"], None),
-    ("Progetto Dreyfus", "it", ["https://www.progettodreyfus.com/feed/", "https://progettodreyfus.com/feed/"], None),
-    ("ANSA", "it", ["https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml", "https://www.ansa.it/sito/ansait_rss.xml"], "israel|gaza|hamas|hezbollah|netanyahu|gerusalemme|tel aviv|cisgiordania|libano|iran"),
-    ("The Times of Israel", "en", ["https://www.timesofisrael.com/feed/"], None),
-    ("The Jerusalem Post", "en", ["https://www.jpost.com/rss/rssfeedsfrontpage.aspx", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"], None),
-    ("Ynetnews", "en", ["https://www.ynetnews.com/Integration/StoryRss3082.xml", "https://www.ynetnews.com/category/3082"], None),
-    ("i24NEWS", "en", ["https://www.i24news.tv/en/rss", "https://www.i24news.tv/en/rss/news", "https://www.i24news.tv/rss"], None),
-    ("Israel Hayom", "en", ["https://www.israelhayom.com/feed/"], None),
-    ("JNS", "en", ["https://www.jns.org/feed/", "https://www.jns.org/rss/"], None),
+    # nome, lingua, indirizzi da provare (prima le sezioni Israele)
+    ("Pagine Ebraiche", "it", ["https://moked.it/category/israele/feed/", "https://moked.it/tag/israele/feed/", "https://moked.it/feed/"]),
+    ("Shalom", "it", ["https://www.shalom.it/category/israele/feed/", "https://www.shalom.it/israele/feed/", "https://www.shalom.it/feed/"]),
+    ("Mosaico", "it", ["https://www.mosaico-cem.it/category/attualita/israele/feed/", "https://www.mosaico-cem.it/category/israele/feed/", "https://www.mosaico-cem.it/feed/"]),
+    ("Informazione Corretta", "it", ["https://www.informazionecorretta.com/feed/", "https://www.informazionecorretta.com/rss.xml"]),
+    ("Progetto Dreyfus", "it", ["https://www.progettodreyfus.com/category/israele/feed/", "https://www.progettodreyfus.com/feed/"]),
+    ("ANSA", "it", ["https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml"]),
+    ("The Times of Israel", "en", ["https://www.timesofisrael.com/israel-and-the-region/feed/", "https://www.timesofisrael.com/feed/"]),
+    ("The Jerusalem Post", "en", ["https://www.jpost.com/rss/rssfeedsisraelnews.aspx", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"]),
+    ("Ynetnews", "en", ["https://www.ynetnews.com/Integration/StoryRss3082.xml"]),
+    ("i24NEWS", "en", ["https://www.i24news.tv/en/rss"]),
+    ("Israel Hayom", "en", ["https://www.israelhayom.com/feed/"]),
+    ("JNS", "en", ["https://www.jns.org/category/israel-news/feed/", "https://www.jns.org/category/israel/feed/", "https://www.jns.org/feed/"]),
 ]
 PER_FONTE = 4
 MAX = 36
@@ -69,21 +74,24 @@ def leggi(xml):
         if tag(e) not in ("item", "entry"):
             continue
         t = link = quando = None
+        cat = []
         for c in e:
             n = tag(c)
-            if n == "title":
+            if n == "category":
+                cat.append(c.get("term") or testo(c))
+            elif n == "title":
                 t = testo(c)
             elif n == "link":
                 link = c.get("href") or (c.text or "").strip() or link
             elif n in ("pubDate", "published", "updated", "date") and not quando:
                 quando = data(c.text)
         if t and link:
-            voci.append({"t": t, "link": link, "d": quando})
+            voci.append({"t": t, "link": link, "d": quando, "cat": " ".join(x for x in cat if x)})
     return voci
 
 def main(out):
     notizie, esito = [], []
-    for nome, lingua, urls, filtro in FONTI:
+    for nome, lingua, urls in FONTI:
         ok = None
         for u in urls:
             try:
@@ -99,10 +107,12 @@ def main(out):
             esito.append({"fonte": nome, "ok": False})
             continue
         u, voci = ok
-        if filtro:
-            voci = [v for v in voci if re.search(filtro, v["t"], re.I)]
+        tot = len(voci)
+        voci = [v for v in voci if re.search(ISRAELE, v["t"] + " " + v["cat"], re.I)]
+        limite = datetime.now(timezone.utc).timestamp() - 7 * 86400
+        voci = [v for v in voci if not v["d"] or v["d"].timestamp() >= limite]
         voci = sorted(voci, key=lambda v: v["d"] or datetime(1970, 1, 1, tzinfo=timezone.utc), reverse=True)[:PER_FONTE]
-        print(f"OK  {nome}: {u} ({len(voci)} notizie)")
+        print(f"OK  {nome}: {u} ({len(voci)} su Israele, {tot} nel feed)")
         esito.append({"fonte": nome, "ok": True, "feed": u, "n": len(voci)})
         for v in voci:
             notizie.append({"t": v["t"][:180], "link": v["link"], "fonte": nome, "lingua": lingua,

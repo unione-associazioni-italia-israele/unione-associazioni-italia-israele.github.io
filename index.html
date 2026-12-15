@@ -473,7 +473,8 @@ th{font-size:13px;color:var(--mute);font-weight:500}
 .chiaro .capo p{margin-inline:auto}
 
 /* menu: capsula di vetro, al passaggio sale la traduzione in ebraico */
-.rr{display:inline-grid;overflow:hidden;vertical-align:top;line-height:1.5;height:1.5em}
+.rr{display:inline-grid;overflow:visible;-webkit-clip-path:inset(0 -2em);clip-path:inset(0 -2em);vertical-align:top;line-height:1.5;height:1.5em;white-space:nowrap}
+.rr>span{white-space:nowrap}
 .rr>span{grid-area:1/1;text-align:center;will-change:transform,opacity;transition:transform .55s cubic-bezier(.5,0,.2,1),opacity .45s ease}.rr>.he{transition-delay:.06s}
 :is(nav.menu a,.barra a.vb) .rr .it{text-transform:uppercase;letter-spacing:.08em;font-size:.9em;font-weight:600}
 #apri{text-transform:uppercase;letter-spacing:.08em;font-size:13px}

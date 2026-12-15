@@ -469,7 +469,7 @@ th{font-size:13px;color:var(--mute);font-weight:500}
 
 /* menu: capsula di vetro, al passaggio sale la traduzione in ebraico */
 .rr{display:inline-grid;overflow:hidden;vertical-align:top;line-height:1.5;height:1.5em}
-.rr>span{grid-area:1/1;text-align:center;transition:transform .38s cubic-bezier(.3,.7,.2,1),opacity .38s}
+.rr>span{grid-area:1/1;text-align:center;will-change:transform,opacity;transition:transform .55s cubic-bezier(.5,0,.2,1),opacity .45s ease}.rr>.he{transition-delay:.06s}
 .rr .he{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",Arial,sans-serif;font-weight:600;transform:translateY(105%);opacity:0;color:var(--blu2)}
 :is(nav.menu a,.barra a.vb):is(:hover,:focus-visible) .rr .it{transform:translateY(-105%);opacity:0}
 :is(nav.menu a,.barra a.vb):is(:hover,:focus-visible) .rr .he{transform:none;opacity:1}

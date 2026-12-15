@@ -263,9 +263,9 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .so-canali .pan h3 small.troppo{color:#ff8a96}
 .so-canali textarea{width:100%;min-height:220px;margin:10px 0 12px;font:14.5px/1.55 var(--f)}
 @media(max-width:700px){.cs-riga>button{grid-template-columns:22px minmax(0,1fr)}.cs-riga time{grid-column:2}.cs-riga .tt{grid-column:2}.cs-corpo{padding:0 18px 18px}.so-img{grid-template-columns:1fr}}
-.segui{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px;padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#3d7bff1a,#ffffff05 60%);margin-bottom:clamp(30px,5vw,60px)}
+.segui{display:flex;flex-direction:column;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;gap:18px 30px;padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#3d7bff1a,#ffffff05 60%);margin-bottom:clamp(30px,5vw,60px)}
 .segui h2{font-size:clamp(26px,3vw,40px);margin:0}
-.segui-l{display:flex;flex-wrap:wrap;gap:10px}
+.segui-l{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.segui-l a{text-align:left}
 .segui-l a{display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border:1px solid var(--line2);border-radius:16px;background:#0b1226;text-decoration:none;color:#fff;transition:border-color .2s,background .2s}
 .segui-l a:hover{border-color:#3d7bff;background:#3d7bff22}
 .segui-l svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.7;flex:none}
@@ -536,7 +536,7 @@ th{font-size:13px;color:var(--mute);font-weight:500}
 #introNome[hidden]{display:none!important}
 @keyframes compari{from{opacity:0;transform:translateY(8px)}}
 body.chiuso{overflow:hidden}
-footer{padding-block:clamp(60px,9vw,140px) 28px;position:relative;overflow:hidden;background:linear-gradient(180deg,transparent,var(--bg) clamp(120px,14vw,220px))}
+footer{padding-block:clamp(24px,3vw,48px) 28px;position:relative;overflow:hidden;background:linear-gradient(180deg,transparent,var(--bg) clamp(120px,14vw,220px))}
 footer .coda{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;font-size:12.5px;color:#7d87a6;letter-spacing:.01em}
 footer .coda nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer .coda a,footer .coda button{color:#7d87a6;text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;transition:color .2s}
@@ -708,6 +708,15 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
         <div><b>Revisori</b><span class="small">Controllo dei conti</span></div>
       </div>
       <p class="small" style="margin-top:10px">Nomi e cariche da inserire</p>
+      <div class="pan contatti" style="margin-top:22px"><h3>Dati dell'ente</h3>
+        <dl>
+          <div><dt>Denominazione</dt><dd>Unione Associazioni Italia Israele APS</dd></div>
+          <div><dt>Natura</dt><dd>Associazione di promozione sociale, ente del Terzo Settore</dd></div>
+          <div><dt>Sede legale</dt><dd>Via Bonaini 10, 57126 Livorno (LI)</dd></div>
+          <div><dt>Codice fiscale</dt><dd>97810900015</dd></div>
+          <div><dt>RUNTS</dt><dd>Sezione APS · repertorio n. 154034 · iscritta dal 26 giugno 2025</dd></div>
+        </dl>
+      </div>
     </div>
     <aside class="pan">
       <h3>Documenti ufficiali</h3>
@@ -889,19 +898,21 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 
 <!-- CONTATTI -->
 <section data-v="contatti">
-  <div class="w capo"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Contatti</h1><p>Unione Associazioni Italia Israele APS, ente del Terzo Settore. Per le associazioni del territorio, usa la mappa: ogni scheda ha i propri recapiti.</p></div>
-  <div class="w due" style="padding-bottom:110px;align-items:start">
-    <div class="pan contatti">
+  <div class="w capo"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Contatti</h1><p>I recapiti dell'Unione. Per le associazioni del territorio, usa la mappa: ogni scheda ha i propri recapiti.</p></div>
+  <div class="w due" style="padding-bottom:40px;align-items:stretch">
+    <div class="pan contatti" style="display:flex;flex-direction:column">
       <dl>
-        <div><dt>Denominazione</dt><dd>Unione Associazioni Italia Israele APS</dd></div>
         <div><dt>Sede legale</dt><dd>Via Bonaini 10, 57126 Livorno (LI)</dd></div>
         <div><dt>Email</dt><dd><a href="mailto:info@uaii.it">info@uaii.it</a></dd></div>
         <div><dt>PEC</dt><dd><a href="mailto:uaii@recapitopec.it">uaii@recapitopec.it</a></dd></div>
         <div><dt>Telefono</dt><dd class="dai">[telefono da inserire]</dd></div>
-        <div><dt>Codice fiscale</dt><dd>97810900015</dd></div>
-        <div><dt>RUNTS</dt><dd>Sezione Associazioni di promozione sociale · repertorio n. 154034 · iscritta dal 26 giugno 2025</dd></div>
       </dl>
       <p class="small" style="margin:14px 0 0">Telefono in attesa dall'Unione.</p>
+      <div style="margin-top:auto;padding-top:28px">
+        <h3 style="margin:0 0 8px">Le associazioni sul territorio</h3>
+        <p class="small" style="margin:0 0 16px">Per iniziative locali, iscrizioni e incontri rivolgiti direttamente all'associazione della tua città.</p>
+        <a class="bt gh" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a>
+      </div>
     </div>
     <div class="pan">
       <h3>Scrivici</h3>
@@ -912,7 +923,6 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
         <button class="bt acc" style="justify-self:start">Invia <span class="fr">→</span></button>
         <div class="esito" id="esitoCont" hidden></div>
       </form>
-      <a class="bt gh" style="margin-top:18px" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a>
     </div>
   </div>
 </section>

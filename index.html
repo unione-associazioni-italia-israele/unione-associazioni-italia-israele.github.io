@@ -136,7 +136,7 @@ a.box:hover{border-color:#3d7bff88;transform:translateY(-2px)}
 
 /* pagine interne */
 .capo{padding-block:clamp(40px,6vw,90px) clamp(24px,3vw,40px);position:relative}
-.capo::before{content:"";position:absolute;top:-120px;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);z-index:-1;pointer-events:none;background:radial-gradient(min(760px,60vw) 420px at max(14vw,calc(50% - 520px)) 0%,#1f4fd155,transparent 70%)}
+.capo::before{content:"";position:absolute;top:-260px;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);z-index:-1;pointer-events:none;background:radial-gradient(min(760px,60vw) 420px at max(14vw,calc(50% - 520px)) 0%,#1f4fd155,transparent 70%)}
 .capo h1{font-size:clamp(44px,7vw,92px)}
 .capo p{font-size:clamp(17px,1.6vw,20px);color:#b8c2de}
 .due{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
@@ -283,7 +283,11 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .apri-mini{margin:10px 0 26px;align-self:flex-start;pointer-events:none}
 .box.tour{display:flex;flex-direction:column}
 .eroe .cta .bt.trova{min-height:56px;padding:0 24px;font-size:clamp(16px,1.25vw,18px);font-weight:700;box-shadow:0 14px 40px -12px #3d7bffaa}
-.ultime{position:relative;display:flex;align-items:center;gap:0;border-block:1px solid var(--line);background:#070b18e6;backdrop-filter:blur(10px);overflow:hidden}
+.ult-w{position:relative;z-index:5;margin-top:30px}
+@media(max-width:600px){.ult-w{margin-top:20px}.ultime{border-radius:12px}.ult-tit{border-radius:11px 0 0 11px;padding:10px 12px!important;font-size:10px!important;letter-spacing:.1em;gap:7px}.ult-tit i{width:6px;height:6px}}
+.ultime{position:relative;display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:16px;background:#070b18e6;backdrop-filter:blur(10px);overflow:hidden}
+.ult-tit{border-radius:15px 0 0 15px}
+body:is([data-vista=maryam],[data-vista=tour-legge],[data-vista=stampa],[data-vista=social]) .ult-w{display:none}
 .ult-tit{flex:none;display:flex;align-items:center;gap:10px;padding:16px 22px;font:700 12.5px "Geist Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:#3d7bff;z-index:1}
 .ult-tit i{width:8px;height:8px;border-radius:50%;background:#fff;animation:evid 2s ease-out infinite}
 .ult-vista{overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 94%,transparent)}
@@ -592,6 +596,10 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
     <button class="bt gh" id="apri" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </div></header>
+<div class="w ult-w"><div class="ultime" aria-label="Ultime da Israele">
+  <span class="ult-tit"><i></i>Ultime da Israele</span>
+  <div class="ult-vista"><div class="ult-nastro" id="ultime"></div></div>
+</div></div>
 
 <main>
 <!-- HOME -->
@@ -610,11 +618,6 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
     <div class="dati" id="dati"></div>
     <p class="small" style="margin-top:10px">Numeri e città di esempio</p>
   </div></div>
-
-  <div class="ultime" aria-label="Ultime da Israele">
-    <span class="ult-tit"><i></i>Ultime da Israele</span>
-    <div class="ult-vista"><div class="ult-nastro" id="ultime"></div></div>
-  </div>
 
   <div class="band"><div class="w">
     <div class="tit"><h2>Tutto l'ecosistema, in un solo posto</h2><p>Iniziative nazionali, area riservata per le associazioni, donazioni e informazione: una piattaforma progettata per crescere.</p></div>
@@ -1017,7 +1020,7 @@ const misura=()=>{if(!M)return;const r=cv.getBoundingClientRect();if(!r.width)re
   const f=fondo.getContext("2d");f.setTransform(dpr*sc,0,0,dpr*sc,dpr*ox,dpr*oy);f.lineJoin="round";
   f.strokeStyle="#ffffff0c";f.lineWidth=1/sc;f.setLineDash([2/sc,6/sc]);f.stroke(new Path2D(M.G));f.setLineDash([]);
   f.fillStyle="#ffffff05";f.strokeStyle="#9cbcff2e";f.lineWidth=1/sc;const b=new Path2D(M.B);f.fill(b);f.stroke(b)};
-const navB=()=>{const b=document.querySelector(".barra");return b?b.getBoundingClientRect().bottom:100};
+const navB=()=>{const u=document.querySelector(".ult-w .ultime"),b=u&&u.offsetParent?u:document.querySelector(".barra");return b?b.getBoundingClientRect().bottom:100};
 const bbc=a=>{let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(let i=0;i<a.length;i+=2){x0=Math.min(x0,a[i]);x1=Math.max(x1,a[i]);y0=Math.min(y0,a[i+1]);y1=Math.max(y1,a[i+1])}return[(x0+x1)/2,(y0+y1)/2]};
 const qb=(p,t)=>{const u=1-t;return[u*u*p.a[0]+2*u*t*p.c[0]+t*t*p.b[0],u*u*p.a[1]+2*u*t*p.c[1]+t*t*p.b[1]]};
 const collega=(a,b,k,tipo)=>{const A=M.C[a],B=M.C[b],dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);
@@ -1073,7 +1076,7 @@ const io=new IntersectionObserver(e=>{vivo=e[0].isIntersecting});io.observe(cv);
 /* la mappa resta sullo sfondo della home e si scurisce quando si scorre, per leggere i contenuti */
 const gtop=()=>{const g=$(".eroe .g");if(!g||!g.offsetParent)return;const t=g.getBoundingClientRect().top+scrollY;document.documentElement.style.setProperty("--gtop",Math.round(t)+"px")};addEventListener("resize",gtop);addEventListener("hashchange",()=>setTimeout(gtop,30));gtop();
 let sp=0;const centra=()=>{const t=$(".eroe .testa"),b=$(".eroe-basso");if(!t||!t.offsetParent)return;if(innerWidth<=900){sp=0;document.documentElement.style.setProperty("--sp","0px");return}
-  const T=t.getBoundingClientRect().top+scrollY-sp,B=b.getBoundingClientRect().bottom+scrollY-sp,nav=$(".barra").getBoundingClientRect().bottom+scrollY+18;
+  const T=t.getBoundingClientRect().top+scrollY-sp,B=b.getBoundingClientRect().bottom+scrollY-sp,nav=navB()+scrollY+22;
   let d=innerHeight*.48-(T+B)/2;d=Math.max(d,nav-T);d=Math.min(d,innerHeight-40-B);sp=Math.round(d);document.documentElement.style.setProperty("--sp",sp+"px")};
 addEventListener("resize",centra);addEventListener("hashchange",()=>setTimeout(centra,40));document.fonts?.ready.then(centra);setTimeout(centra,0);
 const scurisci=()=>{if(innerWidth<=900){cv.style.opacity="";return}const k=Math.min(1,scrollY/(innerHeight*.45));cv.style.opacity=(1-.78*k).toFixed(3);eroe.querySelector(".vel").style.opacity=(1-k).toFixed(3)};
@@ -1353,7 +1356,7 @@ $("#formDati").addEventListener("submit",e=>{e.preventDefault();const o=$("#esit
 $("#apri").addEventListener("click",()=>{const su=$("#menu").classList.toggle("su");$("#apri").setAttribute("aria-expanded",su)});
 const VISTE=$$("section[data-v]").map(s=>s.dataset.v);
 const mostra=()=>{const h=location.hash.slice(1);let v=VISTE.includes(h)?h:null;if(!v){const el=h&&document.getElementById(h);const sz=el&&el.closest("section[data-v]");v=sz?sz.dataset.v:"home"}
-$$("section[data-v]").forEach(x=>x.classList.toggle("vista",x.dataset.v==v));$$("nav.menu a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("#menu").classList.remove("su");if(v=="maryam")$('nav.menu a[href="#eventi"]')?.setAttribute("aria-current","page");if(v=="tour-legge")$('nav.menu a[href="#antisemitismo"]')?.setAttribute("aria-current","page");$$(".sch-ev a").forEach(a=>a.getAttribute("href")=="#"+(h=="ricorrenze"?"ricorrenze":"eventi")?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
+document.body.dataset.vista=v;$$("section[data-v]").forEach(x=>x.classList.toggle("vista",x.dataset.v==v));$$("nav.menu a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("#menu").classList.remove("su");if(v=="maryam")$('nav.menu a[href="#eventi"]')?.setAttribute("aria-current","page");if(v=="tour-legge")$('nav.menu a[href="#antisemitismo"]')?.setAttribute("aria-current","page");$$(".sch-ev a").forEach(a=>a.getAttribute("href")=="#"+(h=="ricorrenze"?"ricorrenze":"eventi")?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
 if(VISTE.includes(h)||!h)scrollTo(0,0);else document.getElementById(h)?.scrollIntoView();if(v=="home")misura()};
 addEventListener("hashchange",mostra);mostra();
 }

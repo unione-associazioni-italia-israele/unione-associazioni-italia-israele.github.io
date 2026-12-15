@@ -1,0 +1,43 @@
+name: Ultime da Israele
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["strumenti/ultime.py", ".github/workflows/ultime.yml"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: ultime
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Legge i feed
+        run: python3 strumenti/ultime.py ultime.json
+      - name: Salva se cambiato
+        run: |
+          if git diff --quiet -- ultime.json && git ls-files --error-unmatch ultime.json >/dev/null 2>&1; then
+            echo "Nessuna novita"; exit 0
+          fi
+          git config user.name "UAII"
+          git config user.email "uaii@users.noreply.github.com"
+          git add ultime.json
+          git commit -m "Ultime da Israele: aggiornamento"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "cambiato=1" >> "$GITHUB_ENV"
+      - name: Ripubblica le pagine
+        if: env.cambiato == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

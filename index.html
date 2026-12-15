@@ -297,6 +297,26 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .ult-nastro>span{display:flex;white-space:nowrap}
 .ult-nastro .it{padding:0 34px;border-right:1px solid var(--line);font-size:15px;color:#dbe3f7;white-space:nowrap}
 .ult-nastro b{font:700 13px "Geist Mono",ui-monospace,monospace;color:#9cbcff;margin-right:12px}
+.isr{padding:clamp(20px,2.4vw,32px)}
+.isr-testa{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin-bottom:18px}
+.isr-testa h2{display:flex;align-items:center;gap:12px;margin:0;font-size:clamp(24px,2.4vw,32px)}
+.isr-testa .small{margin:6px 0 0}
+.isr-punto{width:10px;height:10px;border-radius:50%;background:#3d7bff;box-shadow:0 0 12px #3d7bff;animation:evid 2s ease-out infinite}
+.isr-filtri{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px}
+.isr-filtri button{font:500 13.5px var(--f);color:#c6cde3;background:none;border:0;padding:7px 14px;border-radius:999px;cursor:pointer}
+.isr-filtri button[aria-pressed=true]{background:#3d7bff33;color:#fff;box-shadow:inset 0 0 0 1px #9cbcff66}
+.isr-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.isr-lista li{border-top:1px solid var(--line)}
+.isr-lista a{display:block;padding:14px 4px;text-decoration:none;color:#e6ecfb}
+.isr-lista a:hover .tt,.isr-lista a:focus-visible .tt{color:#fff;text-decoration:underline;text-decoration-color:#9cbcff88;text-underline-offset:3px}
+.isr-lista .meta{display:flex;align-items:center;gap:10px;margin-bottom:5px;font:600 11.5px "Geist Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+.isr-lista .meta b{color:#9cbcff;font-weight:700}
+.isr-lista .meta i{font-style:normal;color:#ff8a98}
+.isr-lista .meta em{font-style:normal;color:#7d87a6;border:1px solid var(--line);border-radius:5px;padding:0 5px}
+.isr-lista .tt{font-size:16.5px;line-height:1.4;font-weight:500}
+.isr-piede{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.isr-piede .small{margin:0}
+@media(max-width:760px){.isr-lista{grid-template-columns:minmax(0,1fr)}.isr-lista .tt{font-size:15.5px}}
 .ult-nastro a.it{text-decoration:none;transition:color .2s}.ult-nastro a.it:hover,.ult-nastro a.it:focus-visible{color:#fff}
 .ult-nastro .fo{font-style:normal;font:600 11px "Geist Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#ff8a98;margin-right:10px;padding:2px 7px;border:1px solid #ff4d6340;border-radius:6px}
 @keyframes nastro{to{transform:translateX(-50%)}}
@@ -817,10 +837,14 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 <!-- NOTIZIE -->
 <section data-v="notizie">
   <div class="w capo"><span class="chip"><i></i>Notizie</span><h1 style="margin-top:20px">Notizie</h1><p>Comunicati dell'Unione e notizie dalle associazioni, con versione audio e immagini pronte per i social.</p></div>
-  <div class="w ult-w" style="margin:0 auto clamp(24px,3vw,40px)"><div class="ultime" aria-label="Ultime da Israele">
-    <span class="ult-tit"><i></i>Ultime da Israele</span>
-    <div class="ult-vista"><div class="ult-nastro"></div></div>
-  </div></div>
+  <div class="w" style="margin-bottom:clamp(32px,4vw,56px)"><section class="pan isr" aria-labelledby="isrT">
+    <div class="isr-testa">
+      <div><h2 id="isrT"><i class="isr-punto" aria-hidden="true"></i>Ultime da Israele</h2><p class="small" id="isrAgg">Titoli dalle testate italiane e internazionali, aggiornati ogni ora.</p></div>
+      <div class="isr-filtri" role="group" aria-label="Filtra le testate"><button type="button" data-f="" aria-pressed="true">Tutte</button><button type="button" data-f="it" aria-pressed="false">Italiane</button><button type="button" data-f="en" aria-pressed="false">Internazionali</button></div>
+    </div>
+    <ol class="isr-lista" id="isrLista"></ol>
+    <div class="isr-piede"><button type="button" class="bt gh" id="isrAltre" hidden>Mostra altre</button><span class="small">I titoli rimandano agli articoli originali delle testate.</span></div>
+  </section></div>
   <div class="w" style="padding-bottom:100px"><div class="not" id="notTutte"></div><p class="small" style="margin-top:10px">Titoli di esempio</p></div>
 </section>
 
@@ -1281,8 +1305,17 @@ $("#ric").innerHTML=RIC.map(([d,dt,t,x,...tg],i)=>`<li${i==pr?' class="ora"':""}
 const ESEMPI=[["08:40","Esempio · titolo della notizia dal corrispondente in Israele"],["10:15","Esempio · economia e innovazione: aggiornamento del giorno"],["12:30","Esempio · cultura: un appuntamento da segnalare"],["16:05","Esempio · diplomazia e rapporti con l'Italia"],["18:50","Esempio · sintesi della giornata"]];
 const metti=h=>$$(".ult-nastro").forEach(n=>{n.innerHTML=h+`<span aria-hidden="true" class="dup">${h}</span>`;const w=n.textContent.length/2*8.4;n.style.animationDuration=Math.max(40,Math.round(w/55))+"s"});
 metti(ESEMPI.map(([o,t])=>`<span class="it"><b>${o}</b>${esc(t)}</span>`).join(""));
-const ora=d=>{const x=new Date(d),oggi=new Date().toDateString()==x.toDateString();return oggi?x.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):x.toLocaleDateString("it-IT",{day:"numeric",month:"short",timeZone:"Europe/Rome"})};
+const ora=d=>{const x=new Date(d),g=y=>y.toLocaleDateString("it-IT",{timeZone:"Europe/Rome"}),oggi=g(new Date())==g(x);return oggi?x.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):x.toLocaleDateString("it-IT",{day:"numeric",month:"short",timeZone:"Europe/Rome"})};
+const pannello=j=>{const L=$("#isrLista");if(!L)return;const tutte=j.notizie.filter(v=>/^https?:\/\//.test(v.link));let f="",molte=false;
+  const ok=j.fonti?j.fonti.filter(x=>x.ok).length:0;
+  if(j.aggiornato)$("#isrAgg").textContent=`Aggiornato alle ${new Date(j.aggiornato).toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"})} · ${ok} testate italiane e internazionali, ogni ora.`;
+  const disegna=()=>{const el=tutte.filter(v=>!f||v.lingua==f),vis=molte?el:el.slice(0,16);
+    L.innerHTML=vis.map(v=>`<li><a href="${esc(v.link)}" target="_blank" rel="noopener"${v.lingua&&v.lingua!="it"?` lang="${esc(v.lingua)}"`:""}><span class="meta">${v.data?`<b>${ora(v.data)}</b>`:""}<i>${esc(v.fonte)}</i>${v.lingua=="en"?"<em>EN</em>":""}</span><span class="tt">${esc(v.t)}</span></a></li>`).join("");
+    const b=$("#isrAltre");b.hidden=molte||el.length<=16;b.textContent=`Mostra altre ${el.length-16}`};
+  $$(".isr-filtri button").forEach(b=>b.onclick=()=>{f=b.dataset.f;molte=false;$$(".isr-filtri button").forEach(x=>x.setAttribute("aria-pressed",x==b));disegna()});
+  $("#isrAltre").onclick=()=>{molte=true;disegna()};disegna()};
 fetch("ultime.json?v="+Math.floor(Date.now()/600000)).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.notizie||!j.notizie.length)return;
+  pannello(j);
   metti(j.notizie.filter(v=>/^https?:\/\//.test(v.link)).map(v=>`<a class="it" href="${esc(v.link)}" target="_blank" rel="noopener"${v.lingua&&v.lingua!="it"?` lang="${esc(v.lingua)}"`:""}>${v.data?`<b>${ora(v.data)}</b>`:""}<i class="fo">${esc(v.fonte)}</i>${esc(v.t)}</a>`).join(""))}).catch(()=>{})}
 /* la legge in tour: sei tappe, una per macro area (città e date da definire) */
 {const AREE=["Nord-ovest","Nord-est","Centro","Roma e Lazio","Sud","Isole"];

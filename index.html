@@ -284,6 +284,8 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .box.tour{display:flex;flex-direction:column}
 .eroe .cta .bt.trova{min-height:56px;padding:0 24px;font-size:clamp(16px,1.25vw,18px);font-weight:700;box-shadow:0 14px 40px -12px #3d7bffaa}
 .ult-w{position:relative;margin-top:clamp(20px,3vw,36px)}
+.ult-w.ult-eroe{margin:0 0 clamp(18px,2.6vh,30px)}
+@media(min-width:901px){.eroe .eroe-basso{justify-self:stretch!important;max-width:none!important}.eroe .eroe-basso>.lead,.eroe .eroe-basso>.cta{max-width:500px}}
 .ultime{position:relative;display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:16px;background:#070b18e6;backdrop-filter:blur(10px);overflow:hidden}
 .ult-tit{border-radius:15px 0 0 15px}
 @media(max-width:600px){.ultime{border-radius:12px}.ult-tit{border-radius:11px 0 0 11px;padding:10px 12px!important;font-size:10px!important;letter-spacing:.1em;gap:7px}}
@@ -606,6 +608,10 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
         <h1 style="margin-top:22px"><span class="sp">Italia</span><span class="sp grad">Israele.</span><span class="sp">Connesse.</span></h1>
       </div>
       <div class="eroe-basso">
+        <div class="ult-w ult-eroe"><div class="ultime" aria-label="Ultime da Israele">
+          <span class="ult-tit"><i></i>Ultime da Israele</span>
+          <div class="ult-vista"><div class="ult-nastro" id="ultime"></div></div>
+        </div></div>
         <p class="lead">L'Unione mette in rete le associazioni Italia Israele di tutta Italia: iniziative nazionali, eventi, informazione e una piattaforma comune per ogni associazione.</p>
         <div class="cta"><a class="bt trova" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a><a class="bt gh" href="#unione">Chi siamo</a></div>
       </div>
@@ -614,10 +620,6 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
     <p class="small" style="margin-top:10px">Numeri e città di esempio</p>
   </div></div>
 
-  <div class="w ult-w"><div class="ultime" aria-label="Ultime da Israele">
-    <span class="ult-tit"><i></i>Ultime da Israele</span>
-    <div class="ult-vista"><div class="ult-nastro" id="ultime"></div></div>
-  </div></div>
 
   <div class="band"><div class="w">
     <div class="tit"><h2>Tutto l'ecosistema, in un solo posto</h2><p>Iniziative nazionali, area riservata per le associazioni, donazioni e informazione: una piattaforma progettata per crescere.</p></div>

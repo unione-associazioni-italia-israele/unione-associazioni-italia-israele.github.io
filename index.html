@@ -297,6 +297,8 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .ult-nastro>span{display:flex;white-space:nowrap}
 .ult-nastro .it{padding:0 34px;border-right:1px solid var(--line);font-size:15px;color:#dbe3f7;white-space:nowrap}
 .ult-nastro b{font:700 13px "Geist Mono",ui-monospace,monospace;color:#9cbcff;margin-right:12px}
+.ult-nastro a.it{text-decoration:none;transition:color .2s}.ult-nastro a.it:hover,.ult-nastro a.it:focus-visible{color:#fff}
+.ult-nastro .fo{font-style:normal;font:600 11px "Geist Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#ff8a98;margin-right:10px;padding:2px 7px;border:1px solid #ff4d6340;border-radius:6px}
 @keyframes nastro{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ult-nastro{animation:none}.ult-vista{overflow-x:auto}.evid-tag,.ult-tit i{animation:none}}
 @media(max-width:600px){.ult-tit{padding:14px 14px;font-size:11px}}
@@ -863,19 +865,19 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 
 <!-- CONTATTI -->
 <section data-v="contatti">
-  <div class="w capo"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Contatti</h1><p>Unione Associazioni Italia-Israele ETS. Per le associazioni del territorio, usa la mappa: ogni scheda ha i propri recapiti.</p></div>
+  <div class="w capo"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Contatti</h1><p>Unione Associazioni Italia Israele APS, ente del Terzo Settore. Per le associazioni del territorio, usa la mappa: ogni scheda ha i propri recapiti.</p></div>
   <div class="w due" style="padding-bottom:110px;align-items:start">
     <div class="pan contatti">
       <dl>
-        <div><dt>Denominazione</dt><dd>Unione Associazioni Italia-Israele ETS</dd></div>
-        <div><dt>Sede legale</dt><dd class="dai">[indirizzo da inserire]</dd></div>
+        <div><dt>Denominazione</dt><dd>Unione Associazioni Italia Israele APS</dd></div>
+        <div><dt>Sede legale</dt><dd>Via Bonaini 10, 57126 Livorno (LI)</dd></div>
         <div><dt>Email</dt><dd class="dai">[email da inserire]</dd></div>
         <div><dt>PEC</dt><dd class="dai">[PEC da inserire]</dd></div>
         <div><dt>Telefono</dt><dd class="dai">[telefono da inserire]</dd></div>
-        <div><dt>Codice fiscale</dt><dd class="dai">[codice fiscale da inserire]</dd></div>
-        <div><dt>RUNTS</dt><dd class="dai">Ente del Terzo Settore iscritto al RUNTS · [numero di repertorio da inserire]</dd></div>
+        <div><dt>Codice fiscale</dt><dd>97810900015</dd></div>
+        <div><dt>RUNTS</dt><dd>Sezione Associazioni di promozione sociale · repertorio n. 154034 · iscritta dal 26 giugno 2025</dd></div>
       </dl>
-      <p class="small" style="margin:14px 0 0">Dati in attesa dall'Unione.</p>
+      <p class="small" style="margin:14px 0 0">Email, PEC e telefono in attesa dall'Unione.</p>
     </div>
     <div class="pan">
       <h3>Scrivici</h3>
@@ -992,7 +994,7 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
   <div class="segui"><h2>Seguici anche su</h2><div class="segui-l"></div></div>
   <div class="firma"><img src="logo.svg" alt="Logo dell'Unione Associazioni Italia-Israele" width="140" height="140"><div class="gigante" aria-hidden="true">UAII</div></div>
   <div class="coda">
-    <span>© 2026 Unione Associazioni Italia-Israele ETS · C.F. [da inserire] · Sede [da inserire]</span>
+    <span>© 2026 Unione Associazioni Italia Israele APS · C.F. 97810900015 · Via Bonaini 10, Livorno</span>
     <nav aria-label="Collegamenti di servizio"><a href="#unione">Chi siamo</a><a href="#contatti">Contatti</a><a href="#sostienici">Sostienici</a><a href="#">Privacy</a><a href="#">Cookie</a><button type="button" id="rivedi">Rivedi l'introduzione</button></nav>
   </div>
 </div></footer>
@@ -1275,8 +1277,13 @@ const RIC=[["2027-01-27","27 gennaio","Giorno della Memoria","Il 27 gennaio 1945
 {const oggi=new Date().toISOString().slice(0,10),pr=RIC.findIndex(x=>x[0]>=oggi);
 $("#ric").innerHTML=RIC.map(([d,dt,t,x,...tg],i)=>`<li${i==pr?' class="ora"':""}><div class="dt">${dt}</div><div><h3>${esc(t)}</h3><p>${esc(x)}</p><div class="tg">${tg.map(z=>`<span>${z}</span>`).join("")}</div></div></li>`).join("")}
 /* ultime da Israele: esempi, la fonte è da concordare */
-{const U=[["08:40","Esempio · titolo della notizia dal corrispondente in Israele"],["10:15","Esempio · economia e innovazione: aggiornamento del giorno"],["12:30","Esempio · cultura: un appuntamento da segnalare"],["16:05","Esempio · diplomazia e rapporti con l'Italia"],["18:50","Esempio · sintesi della giornata"]];
-const h=U.map(([o,t])=>`<span class="it"><b>${o}</b>${esc(t)}</span>`).join("");$$(".ult-nastro").forEach(n=>n.innerHTML=h+`<span aria-hidden="true" class="dup">${h}</span>`)}
+{/* Ultime da Israele: titoli reali dai feed delle testate (ultime.json, aggiornato ogni ora); se manca, esempi */
+const ESEMPI=[["08:40","Esempio · titolo della notizia dal corrispondente in Israele"],["10:15","Esempio · economia e innovazione: aggiornamento del giorno"],["12:30","Esempio · cultura: un appuntamento da segnalare"],["16:05","Esempio · diplomazia e rapporti con l'Italia"],["18:50","Esempio · sintesi della giornata"]];
+const metti=h=>$$(".ult-nastro").forEach(n=>{n.innerHTML=h+`<span aria-hidden="true" class="dup">${h}</span>`;const w=n.scrollWidth/2;if(w)n.style.animationDuration=Math.max(40,Math.round(w/55))+"s"});
+metti(ESEMPI.map(([o,t])=>`<span class="it"><b>${o}</b>${esc(t)}</span>`).join(""));
+const ora=d=>{const x=new Date(d),oggi=new Date().toDateString()==x.toDateString();return oggi?x.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):x.toLocaleDateString("it-IT",{day:"numeric",month:"short",timeZone:"Europe/Rome"})};
+fetch("ultime.json?v="+Math.floor(Date.now()/600000)).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.notizie||!j.notizie.length)return;
+  metti(j.notizie.filter(v=>/^https?:\/\//.test(v.link)).map(v=>`<a class="it" href="${esc(v.link)}" target="_blank" rel="noopener"${v.lingua&&v.lingua!="it"?` lang="${esc(v.lingua)}"`:""}>${v.data?`<b>${ora(v.data)}</b>`:""}<i class="fo">${esc(v.fonte)}</i>${esc(v.t)}</a>`).join(""))}).catch(()=>{})}
 /* la legge in tour: sei tappe, una per macro area (città e date da definire) */
 {const AREE=["Nord-ovest","Nord-est","Centro","Roma e Lazio","Sud","Isole"];
 $("#tl-tappe").innerHTML=AREE.map((a,i)=>`<article><div class="gg">${String(i+1).padStart(2,"0")}</div><div class="mm">2027 · data da definire</div><h3>${a}</h3><div class="small" style="color:#cfe0ff">Città e sede da definire</div><a class="bt" href="#tl-accredito">Accredito</a></article>`).join("");

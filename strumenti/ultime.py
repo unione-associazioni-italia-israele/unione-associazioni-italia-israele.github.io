@@ -30,7 +30,7 @@ UA = "Mozilla/5.0 (compatible; UAII-notizie/1.0; +https://unione-associazioni-it
 
 def scarica(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.urlopen(req, timeout=40) as r:
         return r.read()
 
 def testo(el):
@@ -56,7 +56,13 @@ def data(s):
     return d.astimezone(timezone.utc)
 
 def leggi(xml):
-    root = ET.fromstring(xml)
+    try:
+        root = ET.fromstring(xml)
+    except ET.ParseError:
+        # alcuni feed hanno "&" non codificati: si correggono e si riprova
+        t = xml.decode("utf-8", "replace").lstrip("\ufeff \r\n\t")
+        t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
+        root = ET.fromstring(t.encode("utf-8"))
     tag = lambda e: e.tag.rsplit("}", 1)[-1]
     voci = []
     for e in root.iter():

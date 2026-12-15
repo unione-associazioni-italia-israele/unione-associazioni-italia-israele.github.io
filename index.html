@@ -1279,7 +1279,7 @@ $("#ric").innerHTML=RIC.map(([d,dt,t,x,...tg],i)=>`<li${i==pr?' class="ora"':""}
 /* ultime da Israele: esempi, la fonte è da concordare */
 {/* Ultime da Israele: titoli reali dai feed delle testate (ultime.json, aggiornato ogni ora); se manca, esempi */
 const ESEMPI=[["08:40","Esempio · titolo della notizia dal corrispondente in Israele"],["10:15","Esempio · economia e innovazione: aggiornamento del giorno"],["12:30","Esempio · cultura: un appuntamento da segnalare"],["16:05","Esempio · diplomazia e rapporti con l'Italia"],["18:50","Esempio · sintesi della giornata"]];
-const metti=h=>$$(".ult-nastro").forEach(n=>{n.innerHTML=h+`<span aria-hidden="true" class="dup">${h}</span>`;const w=n.scrollWidth/2;if(w)n.style.animationDuration=Math.max(40,Math.round(w/55))+"s"});
+const metti=h=>$$(".ult-nastro").forEach(n=>{n.innerHTML=h+`<span aria-hidden="true" class="dup">${h}</span>`;const w=n.textContent.length/2*8.4;n.style.animationDuration=Math.max(40,Math.round(w/55))+"s"});
 metti(ESEMPI.map(([o,t])=>`<span class="it"><b>${o}</b>${esc(t)}</span>`).join(""));
 const ora=d=>{const x=new Date(d),oggi=new Date().toDateString()==x.toDateString();return oggi?x.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"}):x.toLocaleDateString("it-IT",{day:"numeric",month:"short",timeZone:"Europe/Rome"})};
 fetch("ultime.json?v="+Math.floor(Date.now()/600000)).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.notizie||!j.notizie.length)return;

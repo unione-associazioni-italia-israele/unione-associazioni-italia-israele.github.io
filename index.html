@@ -6,7 +6,7 @@
 <title>Unione Associazioni Italia-Israele · bozza</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@700&family=Noto+Sans+Hebrew:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#05070e;--p1:#0b1020;--p2:#111833;--line:#ffffff17;--line2:#ffffff2e;--ink:#eef2ff;--mute:#8d97b5;--blu:#3d7bff;--blu2:#9cbcff;--acc:#ff4d63;--f:"Geist",system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -467,26 +467,29 @@ th{font-size:13px;color:var(--mute);font-weight:500}
 .chiaro .capo::before{display:none}
 .chiaro .capo p{margin-inline:auto}
 
-/* menu a palette */
-nav.menu a .l.he,a.pal .l.he{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",Arial,sans-serif;font-size:15px;font-weight:700}@media(max-width:1240px){nav.menu a .l.he{font-size:19px}}
-.barra a.pal.acc{padding:4px 4px}
-.barra a.pal.acc .l{width:19px;height:30px;font-size:17px;line-height:30px;border-radius:3.5px}
-.barra a.pal.acc .l.he{font-size:20px;line-height:30px}
-.barra a.pal{background:transparent!important;border:1px solid transparent;min-height:0;padding:7px 6px;gap:1px;box-shadow:none!important;transform:none!important}
-.barra a.pal.gh .l:not(.s){background:linear-gradient(#24305c 49%,#121a3a 51%);color:#fff;box-shadow:inset 0 0 0 1px #9cbcff3a}
-.barra a.pal.acc .l:not(.s){background:linear-gradient(#ff5a6a 49%,#e23a4c 51%);color:#fff;box-shadow:inset 0 0 0 1px #ffffff26}
-.barra a.pal.gh:hover .l:not(.s){background:linear-gradient(#3d7bff 49%,#2a62e0 51%)}
-.barra a.pal.acc:hover .l:not(.s){background:linear-gradient(#ff7280 49%,#f0485a 51%)}
-nav.menu a{display:flex;align-items:center;gap:1px;padding:9px 6px}
-nav.menu a .l,a.pal .l{width:12px;height:21px;border-radius:2.5px;background:linear-gradient(#1b2446 49%,#0b1024 51%);box-shadow:inset 0 0 0 1px #ffffff10;font:700 11.5px/21px "Geist Mono",ui-monospace,monospace;color:#dfe6ff;text-align:center;position:relative;overflow:hidden}
-nav.menu a .l::after,a.pal .l::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0009}
-nav.menu a .l.s,a.pal .l.s{background:transparent;box-shadow:none}
-nav.menu a .l.f,a.pal .l.f{animation:flip .08s linear}
-nav.menu a:hover,nav.menu a[aria-current]{background:transparent;box-shadow:none}
-nav.menu a:hover .l:not(.s){background:linear-gradient(#24305c 49%,#121a3a 51%);color:#fff}
-nav.menu a[aria-current] .l:not(.s){background:linear-gradient(#3d7bff 49%,#2a62e0 51%);color:#fff}
+/* menu: capsula di vetro, al passaggio sale la traduzione in ebraico */
+.rr{display:inline-grid;overflow:hidden;vertical-align:top;line-height:1.5;height:1.5em}
+.rr>span{grid-area:1/1;text-align:center;transition:transform .38s cubic-bezier(.3,.7,.2,1),opacity .38s}
+.rr .he{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",Arial,sans-serif;font-weight:600;transform:translateY(105%);opacity:0;color:var(--blu2)}
+:is(nav.menu a,.barra a.vb):is(:hover,:focus-visible) .rr .it{transform:translateY(-105%);opacity:0}
+:is(nav.menu a,.barra a.vb):is(:hover,:focus-visible) .rr .he{transform:none;opacity:1}
+.barra a.vb{min-height:40px;padding:0 16px;border-radius:12px;font-size:14.5px;font-weight:600;color:#fff;backdrop-filter:blur(8px);transition:box-shadow .3s,border-color .3s,background .3s}
+.barra a.vb:hover{transform:none}
+.barra a.vb.gh{background:linear-gradient(180deg,#3d7bff2e,#3d7bff10);border-color:#9cbcff44}
+.barra a.vb.gh:hover,.barra a.vb.gh:focus-visible{border-color:#9cbcff77;box-shadow:0 0 22px -4px #3d7bff99,inset 0 0 0 1px #9cbcff33}
+.barra a.vb.acc{background:linear-gradient(180deg,#ff5a6ae0,#e23a4cc8);border-color:#ffffff30;box-shadow:inset 0 1px 0 #ffffff30,0 0 24px -8px #ff4d63aa}
+.barra a.vb.acc:hover,.barra a.vb.acc:focus-visible{box-shadow:inset 0 1px 0 #ffffff40,0 0 28px -4px #ff4d63cc}
+.barra a.vb.acc .rr .he{color:#fff}
+@media(min-width:1241px){
+  nav.menu{position:relative;gap:0;padding:4px;border:1px solid var(--line);border-radius:14px;background:#ffffff06}
+  nav.menu a{position:relative;z-index:1;padding:7px 12px;background:transparent!important;color:#c6cde3}
+  nav.menu a:hover,nav.menu a:focus-visible,nav.menu a[aria-current]{color:#fff}
+  nav.menu .ind{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:10px;background:linear-gradient(180deg,#3d7bff40,#3d7bff18);box-shadow:inset 0 0 0 1px #9cbcff55,0 0 22px -4px #3d7bff99;transition:left .35s cubic-bezier(.3,.7,.2,1),width .35s cubic-bezier(.3,.7,.2,1),opacity .25s;pointer-events:none;opacity:0}
+  nav.menu .ind.on{opacity:1}
+}
 @media(max-width:1440px){.marchio span{display:none}}
-@media(max-width:1240px){nav.menu{display:none;position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}#apri{display:inline-flex}nav.menu a{padding:10px 8px}nav.menu a .l{width:17px;height:28px;font-size:15px;line-height:28px}}
+@media(max-width:1240px){nav.menu{display:none;position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}#apri{display:inline-flex}nav.menu a{padding:12px 14px;font-size:16px}nav.menu a[aria-current]{background:linear-gradient(180deg,#3d7bff40,#3d7bff18);box-shadow:inset 0 0 0 1px #9cbcff55}nav.menu .ind{display:none}nav.menu.su{background:#0a0f1e;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media (prefers-reduced-motion:reduce){.rr>span,nav.menu .ind{transition:none}}
 
 /* pagina d'ingresso */
 #intro{position:fixed;inset:0;z-index:100;background:radial-gradient(60% 50% at 50% 45%,#0f1a3d,#05070e 70%);transition:opacity .7s}
@@ -584,8 +587,8 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
     <nav class="menu" id="menu" aria-label="Menu principale">
       <a href="#unione" data-he="האיחוד">L'Unione</a><a href="#associazioni" data-he="אגודות">Associazioni</a><a href="#eventi" data-he="אירועים">Eventi</a><a href="#antisemitismo" data-he="אנטישמיות">Antisemitismo</a><a href="#notizie" data-he="חדשות">Notizie</a><a href="#contatti" data-he="צור קשר">Contatti</a><a class="mob" href="#area" data-he="אזור אישי">Area riservata</a>
     </nav>
-    <a class="bt gh pal" href="#area" data-he="אזור אישי">Area riservata</a>
-    <a class="bt acc pal" href="#sostienici" data-he="תרמו">Dona</a>
+    <a class="bt gh vb" href="#area" data-he="אזור אישי">Area riservata</a>
+    <a class="bt acc vb" href="#sostienici" data-he="תרמו">Dona</a>
     <button class="bt gh" id="apri" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </div></header>
@@ -1078,22 +1081,17 @@ addEventListener("scroll",scurisci,{passive:true});addEventListener("resize",scu
 fetch("mappa.json").then(r=>r.json()).then(avvia).catch(()=>{cv.hidden=true});
 document.fonts?.ready.then(()=>{if(RIDOTTO)disegna(T0+99999)});
 
-/* menu a palette: lettere che girano all'apertura e al passaggio */
+/* menu: voci in una capsula di vetro che scivola dietro la voce indicata; al passaggio sale la traduzione in ebraico */
 {
-const CHM="ABCDEFGHIJKLMNOPQRSTUVWXYZאבגדהוזחטיכלמנסעפצקרשת0123456789";
-const voci=$$("nav.menu a, .barra a.pal");
-/* ogni voce: italiano a riposo, ebraico (da destra a sinistra) al passaggio; le caselle vuote restano trasparenti */
-const centro=(s,n)=>{const p=Math.floor((n-s.length)/2);return(" ".repeat(p)+s).padEnd(n," ")};
-voci.forEach(a=>{const it=a.textContent.trim().toUpperCase(),he=[...(a.dataset.he||"")].reverse().join(""),n=Math.max(it.length,he.length);
-  a.setAttribute("aria-label",a.textContent.trim());a.dataset.it=centro(it,n);a.dataset.ebr=he?centro(he,n):a.dataset.it;
-  a.innerHTML=[...a.dataset.it].map(ch=>`<span class="l${ch==" "?" s":""}" aria-hidden="true">${ch==" "?"":esc(ch)}</span>`).join("")});
-const gira=(a,rit,ritmo,lingua)=>{const fin=a.dataset[lingua||"it"];a._lingua=lingua||"it";[...a.children].forEach((el,i)=>{clearTimeout(el._t);const ch=fin[i];
-  if(RIDOTTO){el.textContent=ch==" "?"":ch;el.classList.toggle("s",ch==" ");el.classList.toggle("he",/[\u0590-\u05FF]/.test(ch));return}
-  if(ch==" "&&el.classList.contains("s")&&lingua!="ebr")return;let n=0;const giri=3+Math.floor(Math.random()*4)+Math.floor(i/2);
-  const passo=()=>{n++;const ok=n>=giri;el.classList.toggle("s",ok&&ch==" "&&lingua!="ebr");el.textContent=ok?(ch==" "?"":ch):CHM[Math.floor(Math.random()*CHM.length)];el.classList.toggle("he",/[\u0590-\u05FF]/.test(el.textContent));el.classList.remove("f");void el.offsetWidth;el.classList.add("f");if(!ok)el._t=setTimeout(passo,ritmo)};el._t=setTimeout(passo,rit+i*12)})};
-voci.forEach((a,k)=>{gira(a,300+k*140,50);const su=()=>a.dataset.he&&gira(a,0,30,"ebr"),giu=()=>a._lingua=="ebr"&&gira(a,0,30,"it");
-  a.addEventListener("mouseenter",su);a.addEventListener("focus",su);a.addEventListener("mouseleave",giu);a.addEventListener("blur",giu)});
-$("#apri").addEventListener("click",()=>{if($("#menu").classList.contains("su"))voci.forEach((a,k)=>gira(a,k*60,40))});
+$$("nav.menu a, .barra a.vb").forEach(a=>{const it=a.textContent.trim(),he=a.dataset.he;if(!he)return;
+  a.innerHTML=`<span class="rr"><span class="it">${esc(it)}</span><span class="he" lang="he" dir="rtl" aria-hidden="true">${esc(he)}</span></span>`});
+const nav=$("nav.menu"),ind=document.createElement("i");ind.className="ind";ind.setAttribute("aria-hidden","true");nav.prepend(ind);
+const cur=()=>nav.querySelector("a[aria-current]");
+const va=a=>{if(!a||!a.offsetWidth||innerWidth<=1240){ind.classList.remove("on");return}ind.style.left=a.offsetLeft+"px";ind.style.width=a.offsetWidth+"px";ind.classList.add("on")};
+nav.querySelectorAll("a").forEach(a=>{a.addEventListener("mouseenter",()=>va(a));a.addEventListener("focus",()=>va(a))});
+nav.addEventListener("mouseleave",()=>va(cur()));nav.addEventListener("focusout",()=>setTimeout(()=>va(cur()),0));
+addEventListener("hashchange",()=>setTimeout(()=>va(cur()),60));addEventListener("resize",()=>va(cur()));
+document.fonts?.ready.then(()=>va(cur()));setTimeout(()=>va(cur()),80);
 }
 /* animazioni: particelle (pagina d'ingresso), tabellone (eventi in home), nastri (Sostienici) */
 {

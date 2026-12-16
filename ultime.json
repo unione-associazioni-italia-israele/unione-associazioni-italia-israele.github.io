@@ -1,9 +1,11 @@
 {
- "aggiornato": "2026-12-15T03:55:54+00:00",
+ "aggiornato": "2026-12-16T00:24:26+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
-   "ok": false
+   "ok": true,
+   "feed": "https://moked.it/category/israele/feed/",
+   "n": 4
   },
   {
    "fonte": "Shalom",
@@ -24,14 +26,14 @@
   {
    "fonte": "Progetto Dreyfus",
    "ok": true,
-   "feed": "https://www.progettodreyfus.com/category/israele/feed/",
+   "feed": "https://www.progettodreyfus.com/feed/",
    "n": 0
   },
   {
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 2
+   "n": 0
   },
   {
    "fonte": "The Times of Israel",
@@ -47,7 +49,7 @@
    "fonte": "Ynetnews",
    "ok": true,
    "feed": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
-   "n": 3
+   "n": 4
   },
   {
    "fonte": "i24NEWS",
@@ -55,7 +57,9 @@
   },
   {
    "fonte": "Israel Hayom",
-   "ok": false
+   "ok": true,
+   "feed": "https://www.israelhayom.com/feed/",
+   "n": 4
   },
   {
    "fonte": "JNS",
@@ -66,25 +70,39 @@
  ],
  "notizie": [
   {
-   "t": "Eisenkot's challenge: Trying to improve Israel’s standing with US politicians, legislators",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918215",
+   "t": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
+   "link": "https://www.jpost.com/israel-news/article-918346",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-15T01:29:31+00:00"
+   "data": "2026-12-15T22:48:37+00:00"
   },
   {
-   "t": "Morocco appoints first ambassador to Israel",
-   "link": "https://www.jns.org/news/israel-news/morocco-appoints-first-ambassador-to-israel",
+   "t": "‘A very optimistic day,’ says lawyer suing Mamdani for records on Israel, Jew-hatred",
+   "link": "https://www.jns.org/news/u-s-news/a-very-optimistic-day-says-lawyer-suing-mamdani-for-records-on-israel-jew-hatred",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-14T22:23:00+00:00"
+   "data": "2026-12-15T21:34:40+00:00"
   },
   {
-   "t": "Eisenkot avvia la commissione sul 7 ottobre, ira di Netanyahu",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/il-governo-eisenkot-approva-la-commissione-dinchiesta-sul-7-ottobre_97a6b38d-4f3e-4197-93e6-a62a714baacc.html",
-   "fonte": "ANSA",
+   "t": "Israel's faces opportunity to rebuild ties with Europe",
+   "link": "https://www.israelhayom.com/2026/12/15/israels-faces-opportunity-to-rebuild-ties-with-europe/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-15T15:45:16+00:00"
+  },
+  {
+   "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
+   "link": "https://moked.it/2026/12/15/lex-ostaggio-eli-sharabi-ritrova-lamore/",
+   "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-14T19:06:38+00:00"
+   "data": "2026-12-15T14:51:10+00:00"
+  },
+  {
+   "t": "“Non dimentichiamo Itay”: il padre del soldato ucciso il 7 ottobre porta la sua memoria alla Knesset",
+   "link": "https://www.shalom.it/israele/non-dimentichiamo-itay-il-padre-del-soldato-ucciso-il-7-ottobre-porta-la-sua-memoria-alla-knesset/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-15T14:08:04+00:00"
   },
   {
    "t": "Israele, via libera alla commissione d’inchiesta sul 7 ottobre: dopo oltre tre anni si apre la strada alla ricerca delle responsabilità",
@@ -94,39 +112,46 @@
    "data": "2026-12-14T17:38:48+00:00"
   },
   {
+   "t": "Beirut under siege: Hezbollah escalates its showdown with Lebanon’s government",
+   "link": "https://www.ynetnews.com/article/rjhh009ugqe",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-09T09:48:59+00:00"
+  },
+  {
+   "t": "Netanyahu slams top defense brass for blocking Iran strikes for political reasons - report",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918329",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-15T19:40:56+00:00"
+  },
+  {
+   "t": "Mother who lost son to friendly fire protests incoming Israeli National Security Council advisor",
+   "link": "https://www.jns.org/news/israel-news/mother-who-lost-son-to-friendly-fire-protests-incoming-israeli-national-security-council-advisor",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-15T16:45:08+00:00"
+  },
+  {
+   "t": "Trump promises Erdogan swift delivery of F-35s despite Israeli opposition",
+   "link": "https://www.israelhayom.com/2026/12/15/trump-promises-erdogan-swift-delivery-of-f-35s-despite-israeli-opposition/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-15T15:40:00+00:00"
+  },
+  {
+   "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
+   "link": "https://moked.it/2026/12/15/lapid-incontra-kallas-e-rilancia-il-dialogo-con-leuropa/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T13:56:56+00:00"
+  },
+  {
    "t": "Israele approva la Commissione d’inchiesta sul 7 ottobre",
    "link": "https://www.shalom.it/israele/israele-approva-la-commissione-dinchiesta-sul-7-ottobre/",
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-14T14:47:36+00:00"
-  },
-  {
-   "t": "Trump’s incoming White House press secretary on Israel’s political transition: ‘The people have spoken’",
-   "link": "https://www.ynetnews.com/article/hkqhebsg7x",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-08T09:19:21+00:00"
-  },
-  {
-   "t": "Argentinian tango company to tour Israel in January",
-   "link": "https://www.jpost.com/israel-news/culture/article-918212",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-15T00:47:47+00:00"
-  },
-  {
-   "t": "'UK sanctions Israel amid trade with Turkish-occupied Cyprus'",
-   "link": "https://www.jns.org/news/world/uk-sanctions-israel-amid-trade-with-turkish-occupied-cyprus",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-14T19:53:58+00:00"
-  },
-  {
-   "t": "Tajani parla con Lapid, 'accellerare sul piano di pace per Gaza'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/14/tajani-parla-con-lapid-accellerare-sul-piano-di-pace-per-gaza_e59bb136-da4c-497f-a1bc-c79fe2a56f79.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-14T08:42:37+00:00"
   },
   {
    "t": "Contro l’inverno demografico occidentale, Israele è una società che cresce, con fiducia nella vita",
@@ -136,32 +161,46 @@
    "data": "2026-12-14T08:00:42+00:00"
   },
   {
+   "t": "Knesset repeals key Netanyahu judicial overhaul law ahead of Eisenkot government swearing-in",
+   "link": "https://www.ynetnews.com/article/hjah5quexg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-09T09:09:57+00:00"
+  },
+  {
+   "t": "Ex-hostage’s father MK Tzvika Mor warns of eroding Jewish identity in maiden Knesset speech",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918319",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-15T18:47:38+00:00"
+  },
+  {
+   "t": "Eisenkot, Lapid hold first working meeting",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-lapid-hold-first-working-meeting",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-15T15:44:24+00:00"
+  },
+  {
+   "t": "History is up for debate only when no one knows it",
+   "link": "https://www.israelhayom.com/2026/12/15/iraqi-jews-documentary-long-journey-home-knowledge-is-power/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-15T14:18:58+00:00"
+  },
+  {
+   "t": "Chi è Zineb Bentahila, prima ambasciatrice del Marocco",
+   "link": "https://moked.it/2026/12/15/chi-e-zineb-bentahila-prima-ambasciatrice-del-marocco/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T11:29:52+00:00"
+  },
+  {
    "t": "Il nuovo governo d’Israele al centro de «Il Caffè con Sechi»",
    "link": "https://www.shalom.it/italia/l-nuovo-governo-disraele-al-centro-de-il-caffe-con-sechi/",
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-11T11:58:37+00:00"
-  },
-  {
-   "t": "Israeli Navy prepares for the next war: Submarines, missile ships and C-Dome air defense",
-   "link": "https://www.ynetnews.com/article/rj6pvzhemg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-08T05:46:25+00:00"
-  },
-  {
-   "t": "Jerusalem man extradited from US over suspected sexual offenses after four-year legal battle",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918206",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-14T23:27:48+00:00"
-  },
-  {
-   "t": "‘Incredibly hopeful,’ Gottheimer tells JNS after recent meetings in Israel",
-   "link": "https://www.jns.org/news/u-s-news/incredibly-hopeful-gottheimer-tells-jns-after-recent-meetings-in-israel",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-14T16:16:21+00:00"
   },
   {
    "t": "Israele, Gadi Eisenkot è il nuovo primo ministro. ll voto alla Knesset segna la fine dell’era Netanyahu",
@@ -171,32 +210,46 @@
    "data": "2026-12-10T17:41:09+00:00"
   },
   {
+   "t": "Democrats block expansion of US-Israel military and intelligence cooperation in defense bill",
+   "link": "https://www.ynetnews.com/article/bkyxoy8g7x",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-09T08:14:45+00:00"
+  },
+  {
+   "t": "Sigdiada Festival celebrates Ethiopian-Israeli culture at Habima",
+   "link": "https://www.jpost.com/israel-news/culture/article-918326",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-15T18:02:53+00:00"
+  },
+  {
+   "t": "Hebron woman arrested for online incitement",
+   "link": "https://www.jns.org/news/israel-news/hebron-woman-arrested-for-online-incitement",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-15T15:42:47+00:00"
+  },
+  {
+   "t": "Iranian threat, Israeli assistance brings Kuwait closer to Abraham Accords",
+   "link": "https://www.israelhayom.com/2026/12/15/iranian-threat-israeli-assistance-brings-kuwait-closer-to-abraham-accords/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-15T09:02:16+00:00"
+  },
+  {
+   "t": "Braccio di ferro ministero-giudici su accoglienza per la nipote di un Giusto",
+   "link": "https://moked.it/2026/12/14/braccio-di-ferro-ministero-giudici-su-accoglienza-per-la-nipote-di-un-giusto/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-14T14:50:47+00:00"
+  },
+  {
    "t": "Israele, al via il governo Eisenkot: una sfida tra equilibri fragili",
    "link": "https://www.shalom.it/israele/israele-al-via-il-governo-eisenkot-una-sfida-tra-equilibri-fragili/",
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-11T08:29:28+00:00"
-  },
-  {
-   "t": "Two years after Assad's fall, Syria's new leader faces unrest, minority tensions and Israel",
-   "link": "https://www.ynetnews.com/article/h16o0gsgqg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-08T04:41:49+00:00"
-  },
-  {
-   "t": "Parts of the Left threaten Israel’s identity, says UTJ leader after joining Eisenkot’s coalition",
-   "link": "https://www.jpost.com/israel-news/article-918205",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-14T22:50:58+00:00"
-  },
-  {
-   "t": "The world got rid of Netanyahu. Now we're seeing what it really wants",
-   "link": "https://www.jns.org/jns-tv/israel-undiplomatic/the-world-got-rid-of-netanyahu-now-were-seeing-what-it-really-wants",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-14T16:10:39+00:00"
   },
   {
    "t": "Da Begin a Netanyahu, come è cambiato il Likud: intervista a Dan Meridor",
@@ -206,11 +259,11 @@
    "data": "2026-12-09T08:42:29+00:00"
   },
   {
-   "t": "Micha Bar-Am, l’uomo che ha fotografato la storia di Israele",
-   "link": "https://www.shalom.it/cultura/micha-bar-am-luomo-che-ha-fotografato-la-storia-di-israele/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-10T23:15:37+00:00"
+   "t": "Elon Musk provided Starlink access to Hamas, his father claims",
+   "link": "https://www.ynetnews.com/article/hkob11tixqx",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-09T07:24:40+00:00"
   }
  ]
 }

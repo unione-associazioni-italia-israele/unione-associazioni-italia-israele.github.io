@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T12:25:27+00:00",
+ "aggiornato": "2026-12-16T21:44:55+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 3
+   "n": 4
   },
   {
    "fonte": "The Times of Israel",
@@ -70,11 +70,39 @@
  ],
  "notizie": [
   {
-   "t": "Watchdog finds more than 60% of ‘journalists’ killed in Gaza tied to terrorism",
-   "link": "https://www.jns.org/news/israel-news/watchdog-finds-more-than-60-of-journalists-killed-in-gaza-tied-to-terrorism",
+   "t": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-16T21:30:06+00:00"
+  },
+  {
+   "t": "Eisenkot, Huckabee meet to discuss upcoming Mar-a-Lago visit",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-huckabee-meet-to-discuss-upcoming-mar-a-lago-visit",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T12:23:59+00:00"
+   "data": "2026-12-16T21:25:41+00:00"
+  },
+  {
+   "t": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
+   "link": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-16T20:55:03+00:00"
+  },
+  {
+   "t": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
+   "link": "https://www.jpost.com/israel-news/article-918458",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-16T20:47:39+00:00"
+  },
+  {
+   "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",
+   "link": "https://moked.it/2026/12/16/inchiesta-sul-7-ottobre-i-candidati-alla-guida/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-16T14:51:19+00:00"
   },
   {
    "t": "L’Enciclopedia Talmudica entra nell’era digitale",
@@ -84,39 +112,11 @@
    "data": "2026-12-16T12:21:17+00:00"
   },
   {
-   "t": "Israeli court bars Meta, WhatsApp from imposing further restrictions on AI agents",
-   "link": "https://www.jpost.com/israel-news/article-918405",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-16T12:07:45+00:00"
-  },
-  {
-   "t": "Al Pe proposta legislativa bipartisan per stop a prodotti da insediamenti Israele",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/al-pe-proposta-legislativa-bipartisan-per-stop-a-prodotti-da-insediamenti-israele_6fcafec7-7540-427a-82be-bc46f3ba81be.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T11:43:29+00:00"
-  },
-  {
    "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-ha-un-nuovo-governo-tra-promesse-elettorali-mancate-e-volonta-di-salvare-il-paese/",
    "fonte": "Mosaico",
    "lingua": "it",
    "data": "2026-12-16T10:10:24+00:00"
-  },
-  {
-   "t": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
-   "link": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-16T09:44:03+00:00"
-  },
-  {
-   "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
-   "link": "https://moked.it/2026/12/15/lex-ostaggio-eli-sharabi-ritrova-lamore/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-15T14:51:10+00:00"
   },
   {
    "t": "Stranded at sea in Thailand, Israeli father swims for miles to save two children",
@@ -126,11 +126,39 @@
    "data": "2026-12-11T07:11:38+00:00"
   },
   {
-   "t": "Yesha Council head warns new government on building freeze",
-   "link": "https://www.jns.org/news/israel-news/yesha-council-head-warns-new-government-on-building-freeze",
+   "t": "Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-avvia-pianificazione-per-creare-3.000-nuove-case-in-cisgiordania_89b67b89-828c-4cef-b78a-3170fc7dccd1.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-16T21:28:19+00:00"
+  },
+  {
+   "t": "Incoming House members who voted against Jeffries for speaker say they’ll back him, but remain anti-Israel",
+   "link": "https://www.jns.org/news/u-s-news/incoming-house-members-who-voted-against-jeffries-for-speaker-say-theyll-back-him-but-remain-anti-israel",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T12:22:05+00:00"
+   "data": "2026-12-16T19:22:00+00:00"
+  },
+  {
+   "t": "This is how Israel should act on Iran",
+   "link": "https://www.israelhayom.com/2026/12/16/israel-iran-strategy-intelligence-enriched-uranium-eisenkot/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-16T19:00:36+00:00"
+  },
+  {
+   "t": "Yair Golan vows to fight terrorism with 'iron fist,' maintain strict security prisoner conditions",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918451",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-16T20:45:09+00:00"
+  },
+  {
+   "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
+   "link": "https://moked.it/2026/12/15/lex-ostaggio-eli-sharabi-ritrova-lamore/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T14:51:10+00:00"
   },
   {
    "t": "Israele-Ue, a Gerusalemme Kallas incontra Lapid",
@@ -140,39 +168,11 @@
    "data": "2026-12-16T08:23:12+00:00"
   },
   {
-   "t": "Israel Police issued 34% more traffic tickets in 2025 as road deaths hit 19-year high",
-   "link": "https://www.jpost.com/israel-news/article-918387",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-16T11:01:19+00:00"
-  },
-  {
-   "t": "Media, scarseggiano le risorse a Gaza, muore coppia di gemelli siamesi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/media-scarseggiano-le-risorse-a-gaza-muore-coppia-di-gemelli-siamesi_e487165a-7b82-4cfc-a231-a47f29adcb12.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T11:31:14+00:00"
-  },
-  {
    "t": "Israele, via libera alla commissione d’inchiesta sul 7 ottobre: dopo oltre tre anni si apre la strada alla ricerca delle responsabilità",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-via-libera-alla-commissione-dinchiesta-sul-7-ottobre-dopo-oltre-tre-anni-si-apre-la-strada-alla-ricerca-delle-responsabilita/",
    "fonte": "Mosaico",
    "lingua": "it",
    "data": "2026-12-14T17:38:48+00:00"
-  },
-  {
-   "t": "IDF opens combat roles to recruits previously deemed medically unfit",
-   "link": "https://www.israelhayom.com/2026/12/16/idf-opens-combat-roles-to-recruits-previously-deemed-medically-unfit/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-16T09:43:34+00:00"
-  },
-  {
-   "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
-   "link": "https://moked.it/2026/12/15/lapid-incontra-kallas-e-rilancia-il-dialogo-con-leuropa/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-15T13:56:56+00:00"
   },
   {
    "t": "Jerusalem celebrates Hanukkah and Christmas with a message of unity",
@@ -182,11 +182,39 @@
    "data": "2026-12-11T06:04:42+00:00"
   },
   {
-   "t": "Russian envoy raises property rights, protection of Russian Orthodox in talks with Israel",
-   "link": "https://www.jns.org/news/israel-news/russian-envoy-raises-property-rights-protection-of-russian-orthodox-in-talks-with-israel",
+   "t": "Herzog al Papa, 'condanno atti di violenza contro luoghi cristiani in Terra Santa'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/herzog-al-papa-condanno-atti-di-violenza-contro-luoghi-cristiani-in-terra-santa_8f582689-1cf5-4010-809d-5073818b77d4.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-16T16:41:39+00:00"
+  },
+  {
+   "t": "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers",
+   "link": "https://www.jns.org/news/israel-news/syria-idf-offers-assistance-after-errant-shell-hits-un-facility",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T12:07:02+00:00"
+   "data": "2026-12-16T15:00:04+00:00"
+  },
+  {
+   "t": "IDF errant fire on UN post kills 3 peacekeepers in Golan buffer zone",
+   "link": "https://www.israelhayom.com/2026/12/16/idf-mistaken-fire-un-outpost-syria/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-16T14:45:12+00:00"
+  },
+  {
+   "t": "After deadly strike on UN force, Israel fears Trump will push to wind down Syria front",
+   "link": "https://www.jpost.com/israel-news/article-918455",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-16T20:37:08+00:00"
+  },
+  {
+   "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
+   "link": "https://moked.it/2026/12/15/lapid-incontra-kallas-e-rilancia-il-dialogo-con-leuropa/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T13:56:56+00:00"
   },
   {
    "t": "“Non dimentichiamo Itay”: il padre del soldato ucciso il 7 ottobre porta la sua memoria alla Knesset",
@@ -196,39 +224,11 @@
    "data": "2026-12-15T14:08:04+00:00"
   },
   {
-   "t": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-16T11:00:01+00:00"
-  },
-  {
-   "t": "Eisenkot, attacchi contro gli arabi a Gerusalemme hanno superato la linea rossa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-attacchi-contro-gli-arabi-a-gerusalemme-hanno-superato-la-linea-rossa_0e0be63b-b05d-4c29-a58b-e54e62c0d7b6.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T07:01:58+00:00"
-  },
-  {
    "t": "Contro l’inverno demografico occidentale, Israele è una società che cresce, con fiducia nella vita",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/contro-linverno-demografico-occidentale-israele-e-una-societa-che-cresce-con-fiducia-nella-vita/",
    "fonte": "Mosaico",
    "lingua": "it",
    "data": "2026-12-14T08:00:42+00:00"
-  },
-  {
-   "t": "Ex-CNN anchor confirms romance with released Hamas hostage",
-   "link": "https://www.israelhayom.com/2026/12/16/eli-sharabi-alisyn-camerota-relationship/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-16T08:30:30+00:00"
-  },
-  {
-   "t": "Chi è Zineb Bentahila, prima ambasciatrice del Marocco",
-   "link": "https://moked.it/2026/12/15/chi-e-zineb-bentahila-prima-ambasciatrice-del-marocco/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-15T11:29:52+00:00"
   },
   {
    "t": "Eisenkot and Netanyahu expected to meet for handover without formal transition ceremony",
@@ -238,11 +238,39 @@
    "data": "2026-12-11T01:37:23+00:00"
   },
   {
-   "t": "What Tel Aviv's builders and Miami's founders should trade notes on",
-   "link": "https://www.jns.org/wire/Jordan-Kavana/what-tel-avivs-builders-and-miamis-founders-should-trade-notes-on",
+   "t": "Telefonata Papa-Herzog, riprendere dialogo per Gaza e Cisgiordania",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/telefonata-papa-herzog-riprendere-dialogo-per-gaza-e-cisgiordania_fbbaf67e-15cf-4427-9220-5316a05a5f09.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-16T16:37:49+00:00"
+  },
+  {
+   "t": "Likud MK: Netanyahu will cooperate with Oct. 7 inquiry",
+   "link": "https://www.jns.org/news/israel-news/likud-mk-netanyahu-will-cooperate-with-oct-7-inquiry",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T12:05:00+00:00"
+   "data": "2026-12-16T14:07:33+00:00"
+  },
+  {
+   "t": "New security minister to review detention policy, triggering right-wing backlash",
+   "link": "https://www.israelhayom.com/2026/12/16/security-minister-golan-prison-review/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-16T13:46:36+00:00"
+  },
+  {
+   "t": "Eisenkot may push IDF chief Zamir to be more diplomatic than he wishes, starting in Gaza - analysis",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918449",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-16T19:14:05+00:00"
+  },
+  {
+   "t": "Chi è Zineb Bentahila, prima ambasciatrice del Marocco",
+   "link": "https://moked.it/2026/12/15/chi-e-zineb-bentahila-prima-ambasciatrice-del-marocco/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T11:29:52+00:00"
   },
   {
    "t": "Israele approva la Commissione d’inchiesta sul 7 ottobre",
@@ -252,32 +280,11 @@
    "data": "2026-12-14T14:47:36+00:00"
   },
   {
-   "t": "Iran to top agenda at first Eisenkot-Trump meeting as US eyes progress on Gaza, Syria",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918377",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-16T10:57:50+00:00"
-  },
-  {
    "t": "Israele, Gadi Eisenkot è il nuovo primo ministro. ll voto alla Knesset segna la fine dell’era Netanyahu",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-gadi-eisenkot-e-il-nuovo-primo-ministro-ll-voto-alla-knesset-segna-la-fine-dellera-netanyahu/",
    "fonte": "Mosaico",
    "lingua": "it",
    "data": "2026-12-10T17:41:09+00:00"
-  },
-  {
-   "t": "This is how Israel should act on Iran",
-   "link": "https://www.israelhayom.com/2026/12/16/israel-iran-strategy-intelligence-enriched-uranium-eisenkot/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-16T07:00:36+00:00"
-  },
-  {
-   "t": "Braccio di ferro ministero-giudici su accoglienza per la nipote di un Giusto",
-   "link": "https://moked.it/2026/12/14/braccio-di-ferro-ministero-giudici-su-accoglienza-per-la-nipote-di-un-giusto/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-14T14:50:47+00:00"
   },
   {
    "t": "Eisenkot to live in Jerusalem hotel as official prime minister’s residence remains under renovation",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T16:35:59+00:00",
+ "aggiornato": "2026-12-17T21:14:03+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -17,7 +17,7 @@
    "fonte": "Mosaico",
    "ok": true,
    "feed": "https://www.mosaico-cem.it/category/attualita/israele/feed/",
-   "n": 4
+   "n": 3
   },
   {
    "fonte": "Informazione Corretta",
@@ -70,32 +70,32 @@
  ],
  "notizie": [
   {
-   "t": "Anti-Arab violence at right-wing protests shows what Yair Golan is up against - comment",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918582",
+   "t": "Maccabi and Hapoel at a crossroads as Tel Aviv giants face critical decisions",
+   "link": "https://www.jpost.com/israel-news/sports/article-918607",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T16:28:59+00:00"
+   "data": "2026-12-17T20:51:47+00:00"
   },
   {
-   "t": "Israel foils Hamas plot for October 7-style attack in Judea and Samaria",
-   "link": "https://www.israelhayom.com/2026/12/17/israel-foils-hamas-plot-for-october-7-style-attack-in-judea-and-samaria/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-17T16:24:22+00:00"
-  },
-  {
-   "t": "Israel’s impossible situation",
-   "link": "https://www.jns.org/opinion/column/melanie-phillips/israels-impossible-situation",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "t": "Il cardinale Pizzaballa è a Gaza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_cc821d8b-f24b-4fbe-bef0-307cc73c7b1f.html",
+   "t": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/oggetto-sospetto-in-cabina-di-pilotaggio-volo-per-tel-aviv-rientra-a-fiumicino_330dacd0-d9f6-49e2-9c4b-e577351668a1.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-17T14:48:47+00:00"
+   "data": "2026-12-17T20:33:10+00:00"
+  },
+  {
+   "t": "IDF official to JNS: Data error, storm led to shell hitting UN post in Syria",
+   "link": "https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T19:57:12+00:00"
+  },
+  {
+   "t": "Trump's Iran endgame could unlock Saudi normalization with Israel",
+   "link": "https://www.israelhayom.com/2026/12/17/trumps-iran-endgame-could-unlock-saudi-normalization-with-israel/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T17:42:50+00:00"
   },
   {
    "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
@@ -126,32 +126,32 @@
    "data": "2026-12-11T07:11:38+00:00"
   },
   {
-   "t": "Netanyahu's man in Washington: Achievements and limitations of Yechiel Leiter - analysis",
-   "link": "https://www.jpost.com/israel-news/article-918579",
+   "t": "IDF accuses UN of ignoring years of Israeli restraint in Lebanon war crimes report",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918597",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T16:03:55+00:00"
+   "data": "2026-12-17T19:14:00+00:00"
   },
   {
-   "t": "Israel set to launch sweeping crackdown on Jewish nationalist violence",
-   "link": "https://www.israelhayom.com/2026/12/17/israel-set-to-launch-sweeping-crackdown-on-jewish-nationalist-violence/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-17T14:39:35+00:00"
-  },
-  {
-   "t": "18 arrested at protests in northern Israel",
-   "link": "https://www.jns.org/news/israel-news/18-arrested-at-protests-in-northern-israel",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T14:12:32+00:00"
-  },
-  {
-   "t": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
+   "t": "'Legoland', l'alleanza degli 007 del Nord per destabilizzare Mosca",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/legoland-lalleanza-degli-007-del-nord-per-destabilizzare-mosca_fc934dd8-eead-45ca-a5c1-aa80ad627cfe.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-17T09:08:21+00:00"
+   "data": "2026-12-17T19:06:51+00:00"
+  },
+  {
+   "t": "Former apartment exec extradited from Israel to US pleads guilty to wire fraud",
+   "link": "https://www.jns.org/news/u-s-news/former-apartment-exec-extradited-from-israel-to-us-pleads-guilty-to-wire-fraud",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T19:32:45+00:00"
+  },
+  {
+   "t": "Israel foils Hamas plot for October 7-style attack in Judea and Samaria",
+   "link": "https://www.israelhayom.com/2026/12/17/israel-foils-hamas-plot-for-october-7-style-attack-in-judea-and-samaria/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T16:24:22+00:00"
   },
   {
    "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
@@ -182,32 +182,32 @@
    "data": "2026-12-11T06:04:42+00:00"
   },
   {
-   "t": "Right-wing protests against Eisenkot's government set to disrupt traffic across Israel Thursday",
-   "link": "https://www.jpost.com/israel-news/article-918564",
+   "t": "Syria UN deaths incident caused by human error, environmental conditions, IDF probe finds",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918591",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T15:23:55+00:00"
+   "data": "2026-12-17T18:06:21+00:00"
   },
   {
-   "t": "Germany turns to Israel in $5 billion arms deal",
-   "link": "https://www.israelhayom.com/2026/12/17/germany-turns-to-israel-in-5-billion-arms-deal/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-17T14:00:42+00:00"
-  },
-  {
-   "t": "Israel’s Jewish character is not a coalition bargaining chip",
-   "link": "https://www.jns.org/opinion/aaron-j-shuster/israels-jewish-character-is-not-a-coalition-bargaining-chip",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "t": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+   "t": "L'Onu rinnova la missione sul Golan siriano, subbi su 'errore' Idf",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/lonu-rinnova-la-missione-sul-golan-siriano-subbi-su-errore-idf_88cae63a-292c-4eb5-83ee-8bc8bc899e6d.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-17T08:45:44+00:00"
+   "data": "2026-12-17T18:03:06+00:00"
+  },
+  {
+   "t": "Israel busts Hamas network preparing coordinated wave of attacks",
+   "link": "https://www.jns.org/news/israel-news/israel-busts-hamas-network-preparing-coordinated-wave-of-attacks",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T18:23:13+00:00"
+  },
+  {
+   "t": "Israel set to launch sweeping crackdown on Jewish nationalist violence",
+   "link": "https://www.israelhayom.com/2026/12/17/israel-set-to-launch-sweeping-crackdown-on-jewish-nationalist-violence/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T14:39:35+00:00"
   },
   {
    "t": "L’Enciclopedia Talmudica entra nell’era digitale",
@@ -238,32 +238,32 @@
    "data": "2026-12-11T01:37:23+00:00"
   },
   {
-   "t": "'Prisoner of Zion': Netanyahu devoting hours on plans to topple Eisenkot gov't, Likud source says",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918567",
+   "t": "Liberman orders demolition of illegal West Bank outposts, requests list of violent settlers",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918588",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T14:15:07+00:00"
+   "data": "2026-12-17T17:10:41+00:00"
   },
   {
-   "t": "'Archaeology is mute': Unearthing the Temple Mount's hidden history",
-   "link": "https://www.israelhayom.com/2026/12/17/temple-mount-sifting-project-hanukkah-exhibition/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-17T11:15:38+00:00"
-  },
-  {
-   "t": "Four Arab Israelis arrested in connection with assault on Jewish contractor in Ariel",
-   "link": "https://www.jns.org/news/israel-news/four-arab-israelis-arrested-in-connection-with-assault-on-jewish-contractor-in-ariel",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T12:26:07+00:00"
-  },
-  {
-   "t": "Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-avvia-pianificazione-per-creare-3.000-nuove-case-in-cisgiordania_89b67b89-828c-4cef-b78a-3170fc7dccd1.html",
+   "t": "Il cardinale Pizzaballa a Gaza, domenica la messa di Natale",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_cc821d8b-f24b-4fbe-bef0-307cc73c7b1f.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-16T21:28:19+00:00"
+   "data": "2026-12-17T17:18:24+00:00"
+  },
+  {
+   "t": "Lapid concludes first trip as foreign minister in UAE",
+   "link": "https://www.jns.org/news/israel-news/lapid-concludes-first-trip-as-foreign-minister-in-uae",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T18:11:34+00:00"
+  },
+  {
+   "t": "FBI warns West Wing aides after Israeli woman charms young White House aide",
+   "link": "https://www.israelhayom.com/2026/12/17/israeli-woman-white-house-espionage-scare/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T14:01:05+00:00"
   },
   {
    "t": "Israele-Ue, a Gerusalemme Kallas incontra Lapid",
@@ -278,13 +278,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-15T13:56:56+00:00"
-  },
-  {
-   "t": "Israele, Gadi Eisenkot è il nuovo primo ministro. ll voto alla Knesset segna la fine dell’era Netanyahu",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-gadi-eisenkot-e-il-nuovo-primo-ministro-ll-voto-alla-knesset-segna-la-fine-dellera-netanyahu/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-10T17:41:09+00:00"
   },
   {
    "t": "Eisenkot to live in Jerusalem hotel as official prime minister’s residence remains under renovation",

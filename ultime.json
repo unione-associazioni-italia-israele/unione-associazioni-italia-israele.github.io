@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T09:51:03+00:00",
+ "aggiornato": "2026-12-17T16:35:59+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -57,7 +57,9 @@
   },
   {
    "fonte": "Israel Hayom",
-   "ok": false
+   "ok": true,
+   "feed": "https://www.israelhayom.com/feed/",
+   "n": 4
   },
   {
    "fonte": "JNS",
@@ -68,39 +70,46 @@
  ],
  "notizie": [
   {
-   "t": "Liberman taps Ayelet Shaked as Defense Ministry director general",
-   "link": "https://www.jns.org/news/israel-news/liberman-taps-ayelet-shaked-as-defense-ministry-director-general",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T09:34:32+00:00"
-  },
-  {
-   "t": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-17T09:08:21+00:00"
-  },
-  {
-   "t": "Hezbollah ordered to pay NIS 115 million to wounded Majdal Shams attack victims",
-   "link": "https://www.jpost.com/israel-news/article-918495",
+   "t": "Anti-Arab violence at right-wing protests shows what Yair Golan is up against - comment",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918582",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T08:57:11+00:00"
+   "data": "2026-12-17T16:28:59+00:00"
   },
   {
-   "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",
-   "link": "https://moked.it/2026/12/16/inchiesta-sul-7-ottobre-i-candidati-alla-guida/",
-   "fonte": "Pagine Ebraiche",
+   "t": "Israel foils Hamas plot for October 7-style attack in Judea and Samaria",
+   "link": "https://www.israelhayom.com/2026/12/17/israel-foils-hamas-plot-for-october-7-style-attack-in-judea-and-samaria/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T16:24:22+00:00"
+  },
+  {
+   "t": "Israel’s impossible situation",
+   "link": "https://www.jns.org/opinion/column/melanie-phillips/israels-impossible-situation",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "t": "Il cardinale Pizzaballa è a Gaza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_cc821d8b-f24b-4fbe-bef0-307cc73c7b1f.html",
+   "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-16T14:51:19+00:00"
+   "data": "2026-12-17T14:48:47+00:00"
   },
   {
-   "t": "L’Enciclopedia Talmudica entra nell’era digitale",
-   "link": "https://www.shalom.it/israele/lenciclopedia-talmudica-entra-nellera-digitale/",
+   "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
+   "link": "https://www.shalom.it/israele/eisenkot-vola-da-trump-a-mar-a-lago-il-primo-incontro-tra-i-due-leader/",
    "fonte": "Shalom",
    "lingua": "it",
-   "data": "2026-12-16T12:21:17+00:00"
+   "data": "2026-12-17T13:56:29+00:00"
+  },
+  {
+   "t": "Eisenkot primo incontro con Trump il 22 dicembre",
+   "link": "https://moked.it/2026/12/17/eisenkot-primo-incontro-con-trump-il-22-dicembre/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-17T13:15:02+00:00"
   },
   {
    "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
@@ -117,39 +126,46 @@
    "data": "2026-12-11T07:11:38+00:00"
   },
   {
-   "t": "Germany approves funding for $7.5 billion Elbit missile procurement",
-   "link": "https://www.jns.org/news/israel-news/germany-approves-funding-for-7-5-billion-elbit-missile-procurement",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T09:24:54+00:00"
-  },
-  {
-   "t": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-17T08:45:44+00:00"
-  },
-  {
-   "t": "IDF Northern Command orders halt to artillery, mortar fire after deadly accidental hit on UN post",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918487",
+   "t": "Netanyahu's man in Washington: Achievements and limitations of Yechiel Leiter - analysis",
+   "link": "https://www.jpost.com/israel-news/article-918579",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T06:50:59+00:00"
+   "data": "2026-12-17T16:03:55+00:00"
   },
   {
-   "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
-   "link": "https://moked.it/2026/12/15/lex-ostaggio-eli-sharabi-ritrova-lamore/",
-   "fonte": "Pagine Ebraiche",
+   "t": "Israel set to launch sweeping crackdown on Jewish nationalist violence",
+   "link": "https://www.israelhayom.com/2026/12/17/israel-set-to-launch-sweeping-crackdown-on-jewish-nationalist-violence/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T14:39:35+00:00"
+  },
+  {
+   "t": "18 arrested at protests in northern Israel",
+   "link": "https://www.jns.org/news/israel-news/18-arrested-at-protests-in-northern-israel",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T14:12:32+00:00"
+  },
+  {
+   "t": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
+   "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-15T14:51:10+00:00"
+   "data": "2026-12-17T09:08:21+00:00"
   },
   {
-   "t": "Israele-Ue, a Gerusalemme Kallas incontra Lapid",
-   "link": "https://www.shalom.it/israele/israele-ue-a-gerusalemme-kallas-incontra-lapid/",
+   "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
+   "link": "https://www.shalom.it/israele/sono-pronta-ayelet-shaked-nominata-la-prima-donna-direttrice-generale-del-ministero-della-difesa-israeliano/",
    "fonte": "Shalom",
    "lingua": "it",
-   "data": "2026-12-16T08:23:12+00:00"
+   "data": "2026-12-17T10:00:26+00:00"
+  },
+  {
+   "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",
+   "link": "https://moked.it/2026/12/16/inchiesta-sul-7-ottobre-i-candidati-alla-guida/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-16T14:51:19+00:00"
   },
   {
    "t": "Israele, via libera alla commissione d’inchiesta sul 7 ottobre: dopo oltre tre anni si apre la strada alla ricerca delle responsabilità",
@@ -166,39 +182,46 @@
    "data": "2026-12-11T06:04:42+00:00"
   },
   {
-   "t": "Israel’s coalition agreement raises fears on the right",
-   "link": "https://www.jns.org/feature/israels-coalition-agreement-raises-fears-on-the-right",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T09:05:30+00:00"
-  },
-  {
-   "t": "Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-avvia-pianificazione-per-creare-3.000-nuove-case-in-cisgiordania_89b67b89-828c-4cef-b78a-3170fc7dccd1.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T21:28:19+00:00"
-  },
-  {
-   "t": "Jewish rioters attempt to torch West Bank mosque, burn Palestinian truck in overnight attack",
-   "link": "https://www.jpost.com/israel-news/article-918486",
+   "t": "Right-wing protests against Eisenkot's government set to disrupt traffic across Israel Thursday",
+   "link": "https://www.jpost.com/israel-news/article-918564",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T06:46:05+00:00"
+   "data": "2026-12-17T15:23:55+00:00"
   },
   {
-   "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
-   "link": "https://moked.it/2026/12/15/lapid-incontra-kallas-e-rilancia-il-dialogo-con-leuropa/",
-   "fonte": "Pagine Ebraiche",
+   "t": "Germany turns to Israel in $5 billion arms deal",
+   "link": "https://www.israelhayom.com/2026/12/17/germany-turns-to-israel-in-5-billion-arms-deal/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T14:00:42+00:00"
+  },
+  {
+   "t": "Israel’s Jewish character is not a coalition bargaining chip",
+   "link": "https://www.jns.org/opinion/aaron-j-shuster/israels-jewish-character-is-not-a-coalition-bargaining-chip",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T14:00:00+00:00"
+  },
+  {
+   "t": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+   "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-15T13:56:56+00:00"
+   "data": "2026-12-17T08:45:44+00:00"
   },
   {
-   "t": "“Non dimentichiamo Itay”: il padre del soldato ucciso il 7 ottobre porta la sua memoria alla Knesset",
-   "link": "https://www.shalom.it/israele/non-dimentichiamo-itay-il-padre-del-soldato-ucciso-il-7-ottobre-porta-la-sua-memoria-alla-knesset/",
+   "t": "L’Enciclopedia Talmudica entra nell’era digitale",
+   "link": "https://www.shalom.it/israele/lenciclopedia-talmudica-entra-nellera-digitale/",
    "fonte": "Shalom",
    "lingua": "it",
-   "data": "2026-12-15T14:08:04+00:00"
+   "data": "2026-12-16T12:21:17+00:00"
+  },
+  {
+   "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
+   "link": "https://moked.it/2026/12/15/lex-ostaggio-eli-sharabi-ritrova-lamore/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T14:51:10+00:00"
   },
   {
    "t": "Contro l’inverno demografico occidentale, Israele è una società che cresce, con fiducia nella vita",
@@ -215,39 +238,46 @@
    "data": "2026-12-11T01:37:23+00:00"
   },
   {
-   "t": "Eisenkot government advances 3,104 housing units in Judea and Samaria",
-   "link": "https://www.jns.org/news/israel-news/eisenkot-government-advances-3-104-housing-units-in-judea-and-samaria",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T08:38:24+00:00"
-  },
-  {
-   "t": "Herzog al Papa, 'condanno atti di violenza contro luoghi cristiani in Terra Santa'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/herzog-al-papa-condanno-atti-di-violenza-contro-luoghi-cristiani-in-terra-santa_8f582689-1cf5-4010-809d-5073818b77d4.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T16:41:39+00:00"
-  },
-  {
-   "t": "'I am ready': Ayelet Shaked named Israel's first female Defense Ministry director-general",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
+   "t": "'Prisoner of Zion': Netanyahu devoting hours on plans to topple Eisenkot gov't, Likud source says",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918567",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-17T06:07:11+00:00"
+   "data": "2026-12-17T14:15:07+00:00"
   },
   {
-   "t": "Chi è Zineb Bentahila, prima ambasciatrice del Marocco",
-   "link": "https://moked.it/2026/12/15/chi-e-zineb-bentahila-prima-ambasciatrice-del-marocco/",
-   "fonte": "Pagine Ebraiche",
+   "t": "'Archaeology is mute': Unearthing the Temple Mount's hidden history",
+   "link": "https://www.israelhayom.com/2026/12/17/temple-mount-sifting-project-hanukkah-exhibition/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-17T11:15:38+00:00"
+  },
+  {
+   "t": "Four Arab Israelis arrested in connection with assault on Jewish contractor in Ariel",
+   "link": "https://www.jns.org/news/israel-news/four-arab-israelis-arrested-in-connection-with-assault-on-jewish-contractor-in-ariel",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-17T12:26:07+00:00"
+  },
+  {
+   "t": "Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-avvia-pianificazione-per-creare-3.000-nuove-case-in-cisgiordania_89b67b89-828c-4cef-b78a-3170fc7dccd1.html",
+   "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-15T11:29:52+00:00"
+   "data": "2026-12-16T21:28:19+00:00"
   },
   {
-   "t": "Israele approva la Commissione d’inchiesta sul 7 ottobre",
-   "link": "https://www.shalom.it/israele/israele-approva-la-commissione-dinchiesta-sul-7-ottobre/",
+   "t": "Israele-Ue, a Gerusalemme Kallas incontra Lapid",
+   "link": "https://www.shalom.it/israele/israele-ue-a-gerusalemme-kallas-incontra-lapid/",
    "fonte": "Shalom",
    "lingua": "it",
-   "data": "2026-12-14T14:47:36+00:00"
+   "data": "2026-12-16T08:23:12+00:00"
+  },
+  {
+   "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
+   "link": "https://moked.it/2026/12/15/lapid-incontra-kallas-e-rilancia-il-dialogo-con-leuropa/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-15T13:56:56+00:00"
   },
   {
    "t": "Israele, Gadi Eisenkot è il nuovo primo ministro. ll voto alla Knesset segna la fine dell’era Netanyahu",

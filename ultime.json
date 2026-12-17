@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T02:26:14+00:00",
+ "aggiornato": "2026-12-17T09:51:03+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -57,9 +57,7 @@
   },
   {
    "fonte": "Israel Hayom",
-   "ok": true,
-   "feed": "https://www.israelhayom.com/feed/",
-   "n": 4
+   "ok": false
   },
   {
    "fonte": "JNS",
@@ -70,32 +68,25 @@
  ],
  "notizie": [
   {
-   "t": "Enigma to bring 1990s electronic hits to Israel in May",
-   "link": "https://www.jpost.com/israel-news/culture/article-918472",
-   "fonte": "The Jerusalem Post",
+   "t": "Liberman taps Ayelet Shaked as Defense Ministry director general",
+   "link": "https://www.jns.org/news/israel-news/liberman-taps-ayelet-shaked-as-defense-ministry-director-general",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-17T01:07:45+00:00"
+   "data": "2026-12-17T09:34:32+00:00"
   },
   {
    "t": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-16T21:30:06+00:00"
+   "data": "2026-12-17T09:08:21+00:00"
   },
   {
-   "t": "Eisenkot, Huckabee meet to discuss upcoming Mar-a-Lago visit",
-   "link": "https://www.jns.org/news/israel-news/eisenkot-huckabee-meet-to-discuss-upcoming-mar-a-lago-visit",
-   "fonte": "JNS",
+   "t": "Hezbollah ordered to pay NIS 115 million to wounded Majdal Shams attack victims",
+   "link": "https://www.jpost.com/israel-news/article-918495",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-16T21:25:41+00:00"
-  },
-  {
-   "t": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
-   "link": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-16T20:55:03+00:00"
+   "data": "2026-12-17T08:57:11+00:00"
   },
   {
    "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",
@@ -126,32 +117,25 @@
    "data": "2026-12-11T07:11:38+00:00"
   },
   {
-   "t": "Knesset officially repeals Shlomo Karhi's Broadcasting Law",
-   "link": "https://www.jpost.com/israel-news/article-918470",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-17T00:29:36+00:00"
-  },
-  {
-   "t": "Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-avvia-pianificazione-per-creare-3.000-nuove-case-in-cisgiordania_89b67b89-828c-4cef-b78a-3170fc7dccd1.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T21:28:19+00:00"
-  },
-  {
-   "t": "Incoming House members who voted against Jeffries for speaker say they’ll back him, but remain anti-Israel",
-   "link": "https://www.jns.org/news/u-s-news/incoming-house-members-who-voted-against-jeffries-for-speaker-say-theyll-back-him-but-remain-anti-israel",
+   "t": "Germany approves funding for $7.5 billion Elbit missile procurement",
+   "link": "https://www.jns.org/news/israel-news/germany-approves-funding-for-7-5-billion-elbit-missile-procurement",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T19:22:00+00:00"
+   "data": "2026-12-17T09:24:54+00:00"
   },
   {
-   "t": "This is how Israel should act on Iran",
-   "link": "https://www.israelhayom.com/2026/12/16/israel-iran-strategy-intelligence-enriched-uranium-eisenkot/",
-   "fonte": "Israel Hayom",
+   "t": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-17T08:45:44+00:00"
+  },
+  {
+   "t": "IDF Northern Command orders halt to artillery, mortar fire after deadly accidental hit on UN post",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918487",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-16T19:00:36+00:00"
+   "data": "2026-12-17T06:50:59+00:00"
   },
   {
    "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
@@ -182,32 +166,25 @@
    "data": "2026-12-11T06:04:42+00:00"
   },
   {
-   "t": "Israeli Euroleague sides suffer defeats as Hapoel, Maccabi fall to start double week",
-   "link": "https://www.jpost.com/israel-news/sports/article-918464",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-16T22:47:24+00:00"
-  },
-  {
-   "t": "Herzog al Papa, 'condanno atti di violenza contro luoghi cristiani in Terra Santa'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/herzog-al-papa-condanno-atti-di-violenza-contro-luoghi-cristiani-in-terra-santa_8f582689-1cf5-4010-809d-5073818b77d4.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T16:41:39+00:00"
-  },
-  {
-   "t": "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers",
-   "link": "https://www.jns.org/news/israel-news/syria-idf-offers-assistance-after-errant-shell-hits-un-facility",
+   "t": "Israel’s coalition agreement raises fears on the right",
+   "link": "https://www.jns.org/feature/israels-coalition-agreement-raises-fears-on-the-right",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T15:00:04+00:00"
+   "data": "2026-12-17T09:05:30+00:00"
   },
   {
-   "t": "IDF errant fire on UN post kills 3 peacekeepers in Golan buffer zone",
-   "link": "https://www.israelhayom.com/2026/12/16/idf-mistaken-fire-un-outpost-syria/",
-   "fonte": "Israel Hayom",
+   "t": "Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-avvia-pianificazione-per-creare-3.000-nuove-case-in-cisgiordania_89b67b89-828c-4cef-b78a-3170fc7dccd1.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-16T21:28:19+00:00"
+  },
+  {
+   "t": "Jewish rioters attempt to torch West Bank mosque, burn Palestinian truck in overnight attack",
+   "link": "https://www.jpost.com/israel-news/article-918486",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-16T14:45:12+00:00"
+   "data": "2026-12-17T06:46:05+00:00"
   },
   {
    "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
@@ -238,32 +215,25 @@
    "data": "2026-12-11T01:37:23+00:00"
   },
   {
-   "t": "A new game plan for women’s soccer: Eture, Israeli teen Romy Soglowek lead way",
-   "link": "https://www.jpost.com/israel-news/sports/article-918461",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-16T22:21:53+00:00"
-  },
-  {
-   "t": "Telefonata Papa-Herzog, riprendere dialogo per Gaza e Cisgiordania",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/telefonata-papa-herzog-riprendere-dialogo-per-gaza-e-cisgiordania_fbbaf67e-15cf-4427-9220-5316a05a5f09.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-16T16:37:49+00:00"
-  },
-  {
-   "t": "Likud MK: Netanyahu will cooperate with Oct. 7 inquiry",
-   "link": "https://www.jns.org/news/israel-news/likud-mk-netanyahu-will-cooperate-with-oct-7-inquiry",
+   "t": "Eisenkot government advances 3,104 housing units in Judea and Samaria",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-government-advances-3-104-housing-units-in-judea-and-samaria",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-16T14:07:33+00:00"
+   "data": "2026-12-17T08:38:24+00:00"
   },
   {
-   "t": "New security minister to review detention policy, triggering right-wing backlash",
-   "link": "https://www.israelhayom.com/2026/12/16/security-minister-golan-prison-review/",
-   "fonte": "Israel Hayom",
+   "t": "Herzog al Papa, 'condanno atti di violenza contro luoghi cristiani in Terra Santa'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/herzog-al-papa-condanno-atti-di-violenza-contro-luoghi-cristiani-in-terra-santa_8f582689-1cf5-4010-809d-5073818b77d4.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-16T16:41:39+00:00"
+  },
+  {
+   "t": "'I am ready': Ayelet Shaked named Israel's first female Defense Ministry director-general",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-16T13:46:36+00:00"
+   "data": "2026-12-17T06:07:11+00:00"
   },
   {
    "t": "Chi è Zineb Bentahila, prima ambasciatrice del Marocco",

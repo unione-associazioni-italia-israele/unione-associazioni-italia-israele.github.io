@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T06:36:17+00:00",
+ "aggiornato": "2026-12-18T13:53:52+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -17,7 +17,7 @@
    "fonte": "Mosaico",
    "ok": true,
    "feed": "https://www.mosaico-cem.it/category/attualita/israele/feed/",
-   "n": 3
+   "n": 4
   },
   {
    "fonte": "Informazione Corretta",
@@ -70,25 +70,53 @@
  ],
  "notizie": [
   {
-   "t": "Netanyahu is already plotting his comeback, but can he really bring down Eisenkot? - analysis",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918626",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-18T05:56:42+00:00"
-  },
-  {
-   "t": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/proteste-antigovernative-in-israele-arrestati-una-ventina-di-manifestanti_2606281d-bd47-470c-b23e-e39c1dc91484.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-18T03:01:18+00:00"
-  },
-  {
-   "t": "EXCLUSIVE: ‘Shameful’ response from UN to Israeli complaint about Gaza exhibit, Danon tells JNS",
-   "link": "https://www.jns.org/news/world/exclusive-shameful-response-from-un-to-israeli-complaint-about-gaza-exhibit-danon-tells-jns",
+   "t": "Hamas appeal against UK terror ban concludes without ruling",
+   "link": "https://www.jns.org/news/world/hamas-appeal-against-uk-terror-ban-concludes-without-ruling",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-17T21:46:55+00:00"
+   "data": "2026-12-18T13:51:46+00:00"
+  },
+  {
+   "t": "Eisenkot, 'fino al disarmo di Hamas, l'Idf rimarrà con forze ingenti dentro Gaza'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/eisenkot-fino-al-disarmo-di-hamas-lidf-rimarra-con-forze-ingenti-dentro_10b10c98-a1c5-41a6-9b6c-c83fdbaa7164.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-18T13:49:39+00:00"
+  },
+  {
+   "t": "Britain wants its consul-general back in Jerusalem after move to Jordan",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918653",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-18T12:27:33+00:00"
+  },
+  {
+   "t": "Eisenkot incontra Trump, l’Iran e il futuro di Gaza: il Caffè con Sechi",
+   "link": "https://www.shalom.it/israele/eisenkot-incontra-trump-liran-e-il-futuro-di-gaza-il-caffe-con-sechi/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-18T11:50:16+00:00"
+  },
+  {
+   "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",
+   "link": "https://moked.it/2026/12/18/eisenkot-e-lapid-ad-abu-dhabi-a-mar-a-lago-prossima-fermata-kiev/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-18T10:33:42+00:00"
+  },
+  {
+   "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/dalle-rive-del-lago-di-tiberiade-alla-stazione-spaziale-internazionale-la-storia-di-ohalo-23-000-anni-di-agricoltura/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-18T10:03:25+00:00"
+  },
+  {
+   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
+   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-18T05:52:51+00:00"
   },
   {
    "t": "Trump's Iran endgame could unlock Saudi normalization with Israel",
@@ -98,6 +126,27 @@
    "data": "2026-12-17T17:42:50+00:00"
   },
   {
+   "t": "Israeli Air Force to hand pilot wings to five women",
+   "link": "https://www.jns.org/news/israel-news/israeli-air-force-to-hand-pilot-wings-to-five-women",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-18T13:41:41+00:00"
+  },
+  {
+   "t": "Carenza di incubatrici a Gaza, l'allarme del ministero della Sanità",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/carenza-di-incubatrici-a-gaza-lallarme-del-ministero-della-sanita_7d02d957-7358-4bf4-b170-18b750ac226d.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-18T10:43:12+00:00"
+  },
+  {
+   "t": "Likud MKs seek to expel Nir Barkat after he called on Netanyahu to quit",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918649",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-18T12:14:46+00:00"
+  },
+  {
    "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
    "link": "https://www.shalom.it/israele/eisenkot-vola-da-trump-a-mar-a-lago-il-primo-incontro-tra-i-due-leader/",
    "fonte": "Shalom",
@@ -105,11 +154,11 @@
    "data": "2026-12-17T13:56:29+00:00"
   },
   {
-   "t": "Eisenkot primo incontro con Trump il 22 dicembre",
-   "link": "https://moked.it/2026/12/17/eisenkot-primo-incontro-con-trump-il-22-dicembre/",
+   "t": "Demografia e destino di un Paese",
+   "link": "https://moked.it/2026/12/18/demografia-e-destino-di-un-paese/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-17T13:15:02+00:00"
+   "data": "2026-12-18T10:33:39+00:00"
   },
   {
    "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
@@ -119,32 +168,11 @@
    "data": "2026-12-16T10:10:24+00:00"
   },
   {
-   "t": "Eisenkot’s first survival test: Pass Israel’s state budget or face new elections",
-   "link": "https://www.ynetnews.com/article/h1joxqrlxl",
+   "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
+   "link": "https://www.ynetnews.com/article/r1kungf117l",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-15T10:11:16+00:00"
-  },
-  {
-   "t": "US Democrats slam Eisenkot government for advancing over 3,000 West Bank settlement homes",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918621",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-18T03:06:35+00:00"
-  },
-  {
-   "t": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/oggetto-sospetto-in-cabina-di-pilotaggio-volo-per-tel-aviv-rientra-a-fiumicino_330dacd0-d9f6-49e2-9c4b-e577351668a1.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-17T20:33:10+00:00"
-  },
-  {
-   "t": "Departing House Democrats call for pro-Israel revival as incoming radicals set to be sworn in",
-   "link": "https://www.jns.org/news/u-s-news/departing-house-democrats-call-for-pro-israel-revival-as-incoming-radicals-set-to-be-sworn-in",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T21:25:37+00:00"
+   "data": "2026-12-18T02:56:47+00:00"
   },
   {
    "t": "Israel foils Hamas plot for October 7-style attack in Judea and Samaria",
@@ -154,6 +182,27 @@
    "data": "2026-12-17T16:24:22+00:00"
   },
   {
+   "t": "Israeli forces apprehend 230 Palestinian terrorists in Judea and Samaria",
+   "link": "https://www.jns.org/news/israel-news/israeli-forces-apprehend-230-palestinian-terrorists-in-judea-and-samaria",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-18T13:31:50+00:00"
+  },
+  {
+   "t": "Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/media-neonata-muore-di-freddo-a-gaza-la-terza-vittima-questinverno_b075a0b8-684d-484a-be0d-019944a2f296.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-18T08:51:35+00:00"
+  },
+  {
+   "t": "Who will pay for Israel’s F-15s? Eisenkot seeks US aid deal with Trump",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918650",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-18T12:13:56+00:00"
+  },
+  {
    "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
    "link": "https://www.shalom.it/israele/sono-pronta-ayelet-shaked-nominata-la-prima-donna-direttrice-generale-del-ministero-della-difesa-israeliano/",
    "fonte": "Shalom",
@@ -161,11 +210,11 @@
    "data": "2026-12-17T10:00:26+00:00"
   },
   {
-   "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",
-   "link": "https://moked.it/2026/12/16/inchiesta-sul-7-ottobre-i-candidati-alla-guida/",
+   "t": "Eisenkot primo incontro con Trump il 22 dicembre",
+   "link": "https://moked.it/2026/12/17/eisenkot-primo-incontro-con-trump-il-22-dicembre/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-16T14:51:19+00:00"
+   "data": "2026-12-17T13:15:02+00:00"
   },
   {
    "t": "Israele, via libera alla commissione d’inchiesta sul 7 ottobre: dopo oltre tre anni si apre la strada alla ricerca delle responsabilità",
@@ -175,32 +224,11 @@
    "data": "2026-12-14T17:38:48+00:00"
   },
   {
-   "t": "Jerusalem tower fire: Investigators probe suspected arson after flammable material found",
-   "link": "https://www.ynetnews.com/article/hk2dmyceml",
+   "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
+   "link": "https://www.ynetnews.com/article/bjk9fefbme",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-15T09:12:54+00:00"
-  },
-  {
-   "t": "Israeli lawmakers in new gov't roll back Netanyahu-era judiciary, media overhauls",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918620",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-18T02:08:36+00:00"
-  },
-  {
-   "t": "'Legoland', l'alleanza degli 007 del Nord per destabilizzare Mosca",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/legoland-lalleanza-degli-007-del-nord-per-destabilizzare-mosca_fc934dd8-eead-45ca-a5c1-aa80ad627cfe.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-17T19:06:51+00:00"
-  },
-  {
-   "t": "IDF official to JNS: Data error, storm led to shell hitting UN post in Syria",
-   "link": "https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T19:57:12+00:00"
+   "data": "2026-12-17T23:52:43+00:00"
   },
   {
    "t": "Israel set to launch sweeping crackdown on Jewish nationalist violence",
@@ -210,6 +238,27 @@
    "data": "2026-12-17T14:39:35+00:00"
   },
   {
+   "t": "Israel’s new leaders face hard choices and the same threats",
+   "link": "https://www.jns.org/wire/the-focus-project/israels-new-leaders-face-hard-choices-and-the-same-threats",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-18T13:30:00+00:00"
+  },
+  {
+   "t": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/proteste-antigovernative-in-israele-arrestati-una-ventina-di-manifestanti_2606281d-bd47-470c-b23e-e39c1dc91484.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-18T03:01:18+00:00"
+  },
+  {
+   "t": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918645",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-18T11:49:16+00:00"
+  },
+  {
    "t": "L’Enciclopedia Talmudica entra nell’era digitale",
    "link": "https://www.shalom.it/israele/lenciclopedia-talmudica-entra-nellera-digitale/",
    "fonte": "Shalom",
@@ -217,11 +266,11 @@
    "data": "2026-12-16T12:21:17+00:00"
   },
   {
-   "t": "L’ex ostaggio Eli Sharabi ritrova l’amore",
-   "link": "https://moked.it/2026/12/15/lex-ostaggio-eli-sharabi-ritrova-lamore/",
+   "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",
+   "link": "https://moked.it/2026/12/16/inchiesta-sul-7-ottobre-i-candidati-alla-guida/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-15T14:51:10+00:00"
+   "data": "2026-12-16T14:51:19+00:00"
   },
   {
    "t": "Contro l’inverno demografico occidentale, Israele è una società che cresce, con fiducia nella vita",
@@ -231,32 +280,11 @@
    "data": "2026-12-14T08:00:42+00:00"
   },
   {
-   "t": "Zineb Bentahila: The Abraham Accords veteran tasked with strengthening Israel-Morocco ties",
-   "link": "https://www.ynetnews.com/article/h1dm00uaxxe",
+   "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",
+   "link": "https://www.ynetnews.com/article/syzkqi11117e",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-15T08:30:56+00:00"
-  },
-  {
-   "t": "Likud officials surprised by Shaked appointment, say she eyed leadership after Netanyahu - report",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918613",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-18T00:26:20+00:00"
-  },
-  {
-   "t": "L'Onu rinnova la missione sul Golan siriano, subbi su 'errore' Idf",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/lonu-rinnova-la-missione-sul-golan-siriano-subbi-su-errore-idf_88cae63a-292c-4eb5-83ee-8bc8bc899e6d.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-17T18:03:06+00:00"
-  },
-  {
-   "t": "Former apartment exec extradited from Israel to US pleads guilty to wire fraud",
-   "link": "https://www.jns.org/news/u-s-news/former-apartment-exec-extradited-from-israel-to-us-pleads-guilty-to-wire-fraud",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-17T19:32:45+00:00"
+   "data": "2026-12-17T22:05:03+00:00"
   },
   {
    "t": "FBI warns West Wing aides after Israeli woman charms young White House aide",
@@ -264,27 +292,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-17T14:01:05+00:00"
-  },
-  {
-   "t": "Israele-Ue, a Gerusalemme Kallas incontra Lapid",
-   "link": "https://www.shalom.it/israele/israele-ue-a-gerusalemme-kallas-incontra-lapid/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-16T08:23:12+00:00"
-  },
-  {
-   "t": "Lapid incontra Kallas e rilancia il dialogo con l’Europa",
-   "link": "https://moked.it/2026/12/15/lapid-incontra-kallas-e-rilancia-il-dialogo-con-leuropa/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-15T13:56:56+00:00"
-  },
-  {
-   "t": "Knesset repeals law weakening attorney general as new government dismantles Netanyahu’s judicial reform",
-   "link": "https://www.ynetnews.com/article/rkfzjvaemg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-15T07:35:58+00:00"
   }
  ]
 }

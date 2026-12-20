@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T22:10:08+00:00",
+ "aggiornato": "2026-12-20T00:58:14+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -70,18 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-19T20:22:28+00:00"
-  },
-  {
-   "t": "Media, tre i neonati morti di freddo a Gaza da novembre",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_9e53d1bd-fb26-42d2-8b5e-d41baa176d69.html",
+   "t": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-19T19:50:05+00:00"
+   "data": "2026-12-20T00:35:21+00:00"
+  },
+  {
+   "t": "Costruire Israele: l’architettura tra identità, memoria e futuro",
+   "link": "https://www.shalom.it/israele/costruire-israele-larchitettura-tra-identita-memoria-e-futuro/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-19T23:57:20+00:00"
+  },
+  {
+   "t": "Germany extends trust to Israel's government but expects quick action on Gaza aid, settler violence",
+   "link": "https://www.jpost.com/israel-news/article-918714",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-19T23:42:58+00:00"
   },
   {
    "t": "IDF raises alert level, boosts deployment in Judea and Samaria",
@@ -96,13 +103,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-18T19:55:50+00:00"
-  },
-  {
-   "t": "Eisenkot incontra Trump, l’Iran e il futuro di Gaza: il Caffè con Sechi",
-   "link": "https://www.shalom.it/israele/eisenkot-incontra-trump-liran-e-il-futuro-di-gaza-il-caffe-con-sechi/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-18T11:50:16+00:00"
   },
   {
    "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",
@@ -126,18 +126,25 @@
    "data": "2026-12-15T10:11:16+00:00"
   },
   {
-   "t": "Eisenkot seeks to put Yoram Cohen in charge of Israel's intelligence agencies - report",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918703",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-19T18:30:28+00:00"
-  },
-  {
    "t": "Media, tre i neonati morti di freddo a Gaza da novembre",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_54c5d1e8-fec0-4096-a5ec-051489bdade5.html",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_9e53d1bd-fb26-42d2-8b5e-d41baa176d69.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-19T19:41:49+00:00"
+   "data": "2026-12-19T19:50:05+00:00"
+  },
+  {
+   "t": "Eisenkot incontra Trump, l’Iran e il futuro di Gaza: il Caffè con Sechi",
+   "link": "https://www.shalom.it/israele/eisenkot-incontra-trump-liran-e-il-futuro-di-gaza-il-caffe-con-sechi/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-18T11:50:16+00:00"
+  },
+  {
+   "t": "Reporter's Notebook: Inside the right-wing rally against Eisenkot at Tel Aviv's Kaplan",
+   "link": "https://www.jpost.com/israel-news/article-918712",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-19T22:32:19+00:00"
   },
   {
    "t": "Undercover police arrest 12 wanted Palestinians in Samaria",
@@ -152,13 +159,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-17T16:24:22+00:00"
-  },
-  {
-   "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
-   "link": "https://www.shalom.it/israele/eisenkot-vola-da-trump-a-mar-a-lago-il-primo-incontro-tra-i-due-leader/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-17T13:56:29+00:00"
   },
   {
    "t": "Demografia e destino di un Paese",
@@ -182,18 +182,25 @@
    "data": "2026-12-15T09:12:54+00:00"
   },
   {
-   "t": "Riot police free Knesset Speaker Kahana after protesters besiege relatives' home for four hours",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-19T18:07:37+00:00"
-  },
-  {
-   "t": "'Raid di Israele a Gaza, uccisi tre membri di una famiglia con figlia 14enne'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/raid-di-israele-a-gaza-uccisi-tre-membri-di-una-famiglia-con-figlia_1a241b81-0e1e-4e14-b74f-68fb456ddf7e.html",
+   "t": "Media, tre i neonati morti di freddo a Gaza da novembre",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_54c5d1e8-fec0-4096-a5ec-051489bdade5.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-19T13:34:43+00:00"
+   "data": "2026-12-19T19:41:49+00:00"
+  },
+  {
+   "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
+   "link": "https://www.shalom.it/israele/eisenkot-vola-da-trump-a-mar-a-lago-il-primo-incontro-tra-i-due-leader/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-17T13:56:29+00:00"
+  },
+  {
+   "t": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-19T20:22:28+00:00"
   },
   {
    "t": "Trump administration to seek Mideast breakthroughs during Eisenkot visit—report",
@@ -208,13 +215,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-17T14:39:35+00:00"
-  },
-  {
-   "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
-   "link": "https://www.shalom.it/israele/sono-pronta-ayelet-shaked-nominata-la-prima-donna-direttrice-generale-del-ministero-della-difesa-israeliano/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-17T10:00:26+00:00"
   },
   {
    "t": "Eisenkot primo incontro con Trump il 22 dicembre",
@@ -238,18 +238,25 @@
    "data": "2026-12-15T08:30:56+00:00"
   },
   {
-   "t": "Liberman seeks to expand Israel's missile capabilities amid concerns over future wars with Iran",
-   "link": "https://www.jpost.com/israel-news/article-918695",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-19T16:02:31+00:00"
-  },
-  {
-   "t": "Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/hamas-accusa-eisenkot-di-palese-disprezzo-per-il-cessate-il-fuoco-a-gaza_4c7e1237-db61-4374-a503-4d6896850ceb.html",
+   "t": "'Raid di Israele a Gaza, uccisi tre membri di una famiglia con figlia 14enne'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/raid-di-israele-a-gaza-uccisi-tre-membri-di-una-famiglia-con-figlia_1a241b81-0e1e-4e14-b74f-68fb456ddf7e.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-19T11:49:30+00:00"
+   "data": "2026-12-19T13:34:43+00:00"
+  },
+  {
+   "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
+   "link": "https://www.shalom.it/israele/sono-pronta-ayelet-shaked-nominata-la-prima-donna-direttrice-generale-del-ministero-della-difesa-israeliano/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-17T10:00:26+00:00"
+  },
+  {
+   "t": "Eisenkot seeks to put Yoram Cohen in charge of Israel's intelligence agencies - report",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918703",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-19T18:30:28+00:00"
   },
   {
    "t": "Dozens of protesters assemble outside home hosting Knesset speaker",
@@ -264,13 +271,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-17T14:01:05+00:00"
-  },
-  {
-   "t": "L’Enciclopedia Talmudica entra nell’era digitale",
-   "link": "https://www.shalom.it/israele/lenciclopedia-talmudica-entra-nellera-digitale/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-16T12:21:17+00:00"
   },
   {
    "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T06:20:21+00:00",
+ "aggiornato": "2026-12-20T13:21:22+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -63,32 +63,30 @@
   },
   {
    "fonte": "JNS",
-   "ok": true,
-   "feed": "https://www.jns.org/feed/",
-   "n": 4
+   "ok": false
   }
  ],
  "notizie": [
   {
-   "t": "Disordini a Tel Aviv nelle proteste anti-Eisenkot, 45 arresti e 43 agenti feriti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+   "t": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/oltre-200mila-manifestanti-pro-hezbollah-a-beirut-continueremo_591760de-41b9-4a7a-86ef-996c410ea165.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-20T06:10:32+00:00"
+   "data": "2026-12-20T12:37:30+00:00"
   },
   {
-   "t": "The 3 issues on Trump's agenda for Eisenkot at Mar-a-Lago",
-   "link": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T06:10:26+00:00"
-  },
-  {
-   "t": "Paper shredders but no documents: What Eisenkot found upon entering Netanyahu's former offices",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725",
+   "t": "Government to extend IDF service to 36 months, overhaul haredi enlistment framework",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918760",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-20T05:43:52+00:00"
+   "data": "2026-12-20T11:46:38+00:00"
+  },
+  {
+   "t": "10 of 15 justices – Eisenkot's government will shape the Supreme Court for years to come",
+   "link": "https://www.israelhayom.com/2026/12/20/10-of-15-justices-eisenkots-government-will-shape-the-supreme-court-for-years-to-come/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-20T11:35:50+00:00"
   },
   {
    "t": "Costruire Israele: l’architettura tra identità, memoria e futuro",
@@ -96,13 +94,6 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-19T23:57:20+00:00"
-  },
-  {
-   "t": "IDF raises alert level, boosts deployment in Judea and Samaria",
-   "link": "https://www.jns.org/news/israel-news/idf-raises-alert-level-boosts-deployment-in-judea-and-samaria",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-19T19:17:24+00:00"
   },
   {
    "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",
@@ -126,25 +117,25 @@
    "data": "2026-12-18T05:52:51+00:00"
   },
   {
-   "t": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
+   "t": "Disordini a Tel Aviv, 45 arresti e 43 agenti feriti. Golan: 'Non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-arresti-e-43-agenti-feriti.-eisenkot-non-cederemo-alle_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-20T00:35:21+00:00"
+   "data": "2026-12-20T12:19:43+00:00"
   },
   {
-   "t": "Trump's Iran endgame could unlock Saudi normalization with Israel",
-   "link": "https://www.israelhayom.com/2026/12/18/trumps-iran-endgame-could-unlock-saudi-normalization-with-israel/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-18T19:55:50+00:00"
-  },
-  {
-   "t": "Foiled West Bank threat shows why Israel must keep its freedom of action in Gaza - editorial",
-   "link": "https://www.jpost.com/israel-news/article-918710",
+   "t": "Netanyahu trial resumes as prosecutors weigh judges’ recommendation to reconsider charges",
+   "link": "https://www.jpost.com/israel-news/article-918759",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-20T03:57:16+00:00"
+   "data": "2026-12-20T11:11:54+00:00"
+  },
+  {
+   "t": "The 3 issues on Trump's agenda for Eisenkot at Mar-a-Lago",
+   "link": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-20T06:10:26+00:00"
   },
   {
    "t": "Eisenkot incontra Trump, l’Iran e il futuro di Gaza: il Caffè con Sechi",
@@ -152,13 +143,6 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-18T11:50:16+00:00"
-  },
-  {
-   "t": "Undercover police arrest 12 wanted Palestinians in Samaria",
-   "link": "https://www.jns.org/news/israel-news/undercover-police-arrest-12-wanted-palestinians-in-samaria",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-19T19:11:46+00:00"
   },
   {
    "t": "Demografia e destino di un Paese",
@@ -182,25 +166,25 @@
    "data": "2026-12-18T02:56:47+00:00"
   },
   {
-   "t": "Media, tre i neonati morti di freddo a Gaza da novembre",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_9e53d1bd-fb26-42d2-8b5e-d41baa176d69.html",
+   "t": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/golan-non-permetteremo-lintifada-di-netanyahu-e-della-banda-di-fascisti_540ec87a-826e-4129-9fc2-8c7be8699fd3.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-19T19:50:05+00:00"
+   "data": "2026-12-20T09:37:53+00:00"
   },
   {
-   "t": "Israel foils Hamas plot for October 7-style attack in Judea and Samaria",
-   "link": "https://www.israelhayom.com/2026/12/17/israel-foils-hamas-plot-for-october-7-style-attack-in-judea-and-samaria/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-17T16:24:22+00:00"
-  },
-  {
-   "t": "Great-grandson of Ukrainian Righteous Among the Nations couple faces deportation from Israel",
-   "link": "https://www.jpost.com/israel-news/article-918721",
+   "t": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-20T03:26:38+00:00"
+   "data": "2026-12-20T10:24:08+00:00"
+  },
+  {
+   "t": "Tel Aviv protests descend into chaos as rioters set fires, injure 43 police officers",
+   "link": "https://www.israelhayom.com/2026/12/20/tel-aviv-protests-descend-into-chaos-as-rioters-set-fires-injure-43-police-officers/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-20T06:10:13+00:00"
   },
   {
    "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
@@ -208,13 +192,6 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-17T13:56:29+00:00"
-  },
-  {
-   "t": "Trump administration to seek Mideast breakthroughs during Eisenkot visit—report",
-   "link": "https://www.jns.org/news/israel-news/trump-administration-to-seek-mideast-breakthroughs-during-eisenkot-visit-report",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-19T19:07:34+00:00"
   },
   {
    "t": "Eisenkot primo incontro con Trump il 22 dicembre",
@@ -238,25 +215,25 @@
    "data": "2026-12-17T23:52:43+00:00"
   },
   {
-   "t": "Media, tre i neonati morti di freddo a Gaza da novembre",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_54c5d1e8-fec0-4096-a5ec-051489bdade5.html",
+   "t": "Media Israele, operazione ieri in Cisgiordania ha sventato un 'attacco complesso'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-israele-operazione-ieri-in-cisgiordania-ha-sventato-un-attacco-complesso_5a34b29d-9024-4be9-822a-7af9dea93bfe.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-19T19:41:49+00:00"
+   "data": "2026-12-20T08:45:04+00:00"
   },
   {
-   "t": "Israel set to launch sweeping crackdown on Jewish nationalist violence",
-   "link": "https://www.israelhayom.com/2026/12/17/israel-set-to-launch-sweeping-crackdown-on-jewish-nationalist-violence/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-17T14:39:35+00:00"
-  },
-  {
-   "t": "Jerusalem mayor calls violence against Arabs 'un-Jewish,' orders schools to hold discussions",
-   "link": "https://www.jpost.com/israel-news/article-918716",
+   "t": "Netanyahu trying to spark 'intifada' through anti-government protests, Minister Golan says",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918746",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-20T02:40:18+00:00"
+   "data": "2026-12-20T08:45:20+00:00"
+  },
+  {
+   "t": "'The treatment saved my life'",
+   "link": "https://www.israelhayom.com/2026/12/20/online-psychiatric-care-israel-taliaz/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-20T06:00:04+00:00"
   },
   {
    "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
@@ -264,13 +241,6 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-17T10:00:26+00:00"
-  },
-  {
-   "t": "Dozens of protesters assemble outside home hosting Knesset speaker",
-   "link": "https://www.jns.org/news/israel-news/dozens-of-protesters-assemble-outside-home-hosting-knesset-speaker",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-19T19:01:52+00:00"
   },
   {
    "t": "Commissione d’inchiesta sul 7 ottobre, i candidati alla guida",

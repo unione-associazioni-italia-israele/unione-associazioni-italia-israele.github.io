@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T02:05:18+00:00",
+ "aggiornato": "2026-12-21T08:54:54+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -59,7 +59,7 @@
    "fonte": "Israel Hayom",
    "ok": true,
    "feed": "https://www.israelhayom.com/feed/",
-   "n": 4
+   "n": 3
   },
   {
    "fonte": "JNS",
@@ -70,18 +70,32 @@
  ],
  "notizie": [
   {
-   "t": "Movement for Quality Government urges incitement probe into Netanyahu over riots",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918827",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-21T01:10:45+00:00"
-  },
-  {
-   "t": "Right-wing organizers slam Golan over reports he seeks to deploy Shin Bet",
-   "link": "https://www.jns.org/news/israel-news/right-wing-organizers-slam-golan-over-reports-he-seeks-to-deploy-shin-bet",
+   "t": "Israeli DM Liberman: Gaza won't return to being a 'terror hotbed'",
+   "link": "https://www.jns.org/news/israel-news/israeli-dm-liberman-gaza-wont-return-to-being-a-terror-hotbed",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-20T20:06:57+00:00"
+   "data": "2026-12-21T08:48:28+00:00"
+  },
+  {
+   "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-scontri-a-tel-aviv-contro-il-governo-eisenkot-43-agenti-feriti-e-45-arresti-netanyahu-rilancia-la-protesta/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-21T08:27:29+00:00"
+  },
+  {
+   "t": "Israel's new transportation minister vows to get rail network back on track",
+   "link": "https://www.israelhayom.com/2026/12/21/israels-new-transportation-minister-vows-to-get-rail-network-back-on-track/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-21T08:23:39+00:00"
+  },
+  {
+   "t": "Explosive manufacturing compound, bulletproof vehicle, weapons seized in northern Israel raids",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918839",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-21T08:01:17+00:00"
   },
   {
    "t": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
@@ -89,13 +103,6 @@
    "fonte": "ANSA",
    "lingua": "it",
    "data": "2026-12-20T19:50:29+00:00"
-  },
-  {
-   "t": "Mossad chief will not join Eisenkot for Trump summit",
-   "link": "https://www.israelhayom.com/2026/12/20/mossad-chief-will-not-join-eisenkot-for-trump-summit/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T16:48:01+00:00"
   },
   {
    "t": "Costruire Israele: l’architettura tra identità, memoria e futuro",
@@ -112,13 +119,6 @@
    "data": "2026-12-18T10:33:42+00:00"
   },
   {
-   "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/dalle-rive-del-lago-di-tiberiade-alla-stazione-spaziale-internazionale-la-storia-di-ohalo-23-000-anni-di-agricoltura/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-18T10:03:25+00:00"
-  },
-  {
    "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
    "link": "https://www.ynetnews.com/article/hj009dhfzqe",
    "fonte": "Ynetnews",
@@ -126,18 +126,32 @@
    "data": "2026-12-18T05:52:51+00:00"
   },
   {
-   "t": "Wave of data breaches hits Israel, raising fears of widespread scams using stolen information",
-   "link": "https://www.jpost.com/israel-news/article-918825",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-21T00:25:26+00:00"
-  },
-  {
-   "t": "Israeli security forces rush to Samaria after arson attack, clashes",
-   "link": "https://www.jns.org/news/israel-news/israeli-security-forces-rush-to-samaria-after-arson-attack-clashes",
+   "t": "Israel Police arrests three after protest outside home of public security minister",
+   "link": "https://www.jns.org/news/israel-news/israel-police-arrests-three-after-protest-outside-home-of-public-security-minister",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-20T20:04:09+00:00"
+   "data": "2026-12-21T08:45:31+00:00"
+  },
+  {
+   "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/dalle-rive-del-lago-di-tiberiade-alla-stazione-spaziale-internazionale-la-storia-di-ohalo-23-000-anni-di-agricoltura/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-18T10:03:25+00:00"
+  },
+  {
+   "t": "Mossad chief will not join Eisenkot for Trump summit",
+   "link": "https://www.israelhayom.com/2026/12/20/mossad-chief-will-not-join-eisenkot-for-trump-summit/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-20T16:48:01+00:00"
+  },
+  {
+   "t": "Netanyahu's PMO handover to Eisenkot echoes his troubled transition to Bennett - analysis",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918836",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-21T07:54:27+00:00"
   },
   {
    "t": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
@@ -145,13 +159,6 @@
    "fonte": "ANSA",
    "lingua": "it",
    "data": "2026-12-20T12:37:30+00:00"
-  },
-  {
-   "t": "10 of 15 justices – Eisenkot's government will shape the Supreme Court for years to come",
-   "link": "https://www.israelhayom.com/2026/12/20/10-of-15-justices-eisenkots-government-will-shape-the-supreme-court-for-years-to-come/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T11:35:50+00:00"
   },
   {
    "t": "Eisenkot incontra Trump, l’Iran e il futuro di Gaza: il Caffè con Sechi",
@@ -168,13 +175,6 @@
    "data": "2026-12-18T10:33:39+00:00"
   },
   {
-   "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-ha-un-nuovo-governo-tra-promesse-elettorali-mancate-e-volonta-di-salvare-il-paese/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-16T10:10:24+00:00"
-  },
-  {
    "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
    "link": "https://www.ynetnews.com/article/r1kungf117l",
    "fonte": "Ynetnews",
@@ -182,18 +182,32 @@
    "data": "2026-12-18T02:56:47+00:00"
   },
   {
-   "t": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
-   "link": "https://www.jpost.com/israel-news/article-918822",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-20T22:00:39+00:00"
-  },
-  {
-   "t": "Eisenkot's new military secretary takes up post",
-   "link": "https://www.jns.org/news/israel-news/eisenkots-new-military-secretary-takes-up-post",
+   "t": "Eisenkot to meet Trump Tuesday as Katz urges Iran strike",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-to-meet-trump-tuesday-as-katz-urges-iran-strike",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-20T19:56:53+00:00"
+   "data": "2026-12-21T08:40:29+00:00"
+  },
+  {
+   "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-ha-un-nuovo-governo-tra-promesse-elettorali-mancate-e-volonta-di-salvare-il-paese/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-16T10:10:24+00:00"
+  },
+  {
+   "t": "10 of 15 justices – Eisenkot's government will shape the Supreme Court for years to come",
+   "link": "https://www.israelhayom.com/2026/12/20/10-of-15-justices-eisenkots-government-will-shape-the-supreme-court-for-years-to-come/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-20T11:35:50+00:00"
+  },
+  {
+   "t": "Will reservist groups protest Eisenkot’s haredi draft bill like they did Netanyahu’s? - analysis",
+   "link": "https://www.jpost.com/israel-news/article-918835",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-21T06:28:39+00:00"
   },
   {
    "t": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
@@ -201,13 +215,6 @@
    "fonte": "ANSA",
    "lingua": "it",
    "data": "2026-12-20T09:37:53+00:00"
-  },
-  {
-   "t": "The 3 issues on Trump's agenda for Eisenkot at Mar-a-Lago",
-   "link": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T06:10:26+00:00"
   },
   {
    "t": "Eisenkot vola da Trump: a Mar-a-Lago il primo incontro tra i due leader",
@@ -224,13 +231,6 @@
    "data": "2026-12-17T13:15:02+00:00"
   },
   {
-   "t": "Israele, via libera alla commissione d’inchiesta sul 7 ottobre: dopo oltre tre anni si apre la strada alla ricerca delle responsabilità",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-via-libera-alla-commissione-dinchiesta-sul-7-ottobre-dopo-oltre-tre-anni-si-apre-la-strada-alla-ricerca-delle-responsabilita/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-14T17:38:48+00:00"
-  },
-  {
    "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
    "link": "https://www.ynetnews.com/article/bjk9fefbme",
    "fonte": "Ynetnews",
@@ -238,18 +238,25 @@
    "data": "2026-12-17T23:52:43+00:00"
   },
   {
-   "t": "Liberman gives Hamas three-month deadline to disarm before IDF intervenes",
-   "link": "https://www.jpost.com/israel-news/article-918819",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-20T19:58:09+00:00"
-  },
-  {
-   "t": "Former defense minister Katz: Iran strike canceled on day Eisenkot government sworn in",
-   "link": "https://www.jns.org/news/israel-news/former-defense-minister-katz-iran-strike-canceled-on-day-eisenkot-government-sworn-in",
+   "t": "39 Israeli Air Force cadets to receive wings after wartime training",
+   "link": "https://www.jns.org/news/israel-news/39-israeli-air-force-cadets-to-receive-wings-after-wartime-training",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-20T18:37:52+00:00"
+   "data": "2026-12-21T08:10:30+00:00"
+  },
+  {
+   "t": "Israele, via libera alla commissione d’inchiesta sul 7 ottobre: dopo oltre tre anni si apre la strada alla ricerca delle responsabilità",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-via-libera-alla-commissione-dinchiesta-sul-7-ottobre-dopo-oltre-tre-anni-si-apre-la-strada-alla-ricerca-delle-responsabilita/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-14T17:38:48+00:00"
+  },
+  {
+   "t": "Government cancels NIS 299 million cut to North, Gaza border community rehabilitation",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918830",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-21T03:20:34+00:00"
   },
   {
    "t": "Media Israele, operazione ieri in Cisgiordania ha sventato un 'attacco complesso'",
@@ -257,13 +264,6 @@
    "fonte": "ANSA",
    "lingua": "it",
    "data": "2026-12-20T08:45:04+00:00"
-  },
-  {
-   "t": "Tel Aviv protests descend into chaos as rioters set fires, injure 43 police officers",
-   "link": "https://www.israelhayom.com/2026/12/20/tel-aviv-protests-descend-into-chaos-as-rioters-set-fires-injure-43-police-officers/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T06:10:13+00:00"
   },
   {
    "t": "“Sono pronta”: Ayelet Shaked nominata la prima donna direttrice generale del Ministero della Difesa israeliano",
@@ -278,13 +278,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-16T14:51:19+00:00"
-  },
-  {
-   "t": "Contro l’inverno demografico occidentale, Israele è una società che cresce, con fiducia nella vita",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/contro-linverno-demografico-occidentale-israele-e-una-societa-che-cresce-con-fiducia-nella-vita/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-14T08:00:42+00:00"
   },
   {
    "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",

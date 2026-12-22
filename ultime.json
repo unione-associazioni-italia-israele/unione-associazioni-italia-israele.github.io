@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T01:26:28+00:00",
+ "aggiornato": "2026-12-22T08:54:42+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -49,7 +49,7 @@
    "fonte": "Ynetnews",
    "ok": true,
    "feed": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
-   "n": 4
+   "n": 2
   },
   {
    "fonte": "i24NEWS",
@@ -59,7 +59,7 @@
    "fonte": "Israel Hayom",
    "ok": true,
    "feed": "https://www.israelhayom.com/feed/",
-   "n": 1
+   "n": 4
   },
   {
    "fonte": "JNS",
@@ -70,25 +70,32 @@
  ],
  "notizie": [
   {
+   "t": "Will Israel’s new government change its approach towards Gaza?",
+   "link": "https://www.jns.org/jns-tv/the-quad/will-israels-new-government-change-its-approach-towards-gaza",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T08:46:26+00:00"
+  },
+  {
+   "t": "Ra'am says Eisenkot gov't to restore NIS 500m. in Arab sector funding cut by Netanyahu admin.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918970",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-22T08:13:53+00:00"
+  },
+  {
+   "t": "The 8 issues that could define the Trump-Eisenkot relationship",
+   "link": "https://www.israelhayom.com/2026/12/22/the-8-issues-that-could-define-the-trump-eisenkot-relationship/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-22T07:31:58+00:00"
+  },
+  {
    "t": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-22T00:19:57+00:00"
-  },
-  {
-   "t": "Herzog urges Eisenkot, Netanyahu to condemn violence, racism amid protests",
-   "link": "https://www.jpost.com/israel-news/article-918935",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-21T23:19:46+00:00"
-  },
-  {
-   "t": "IDF killed three terrorists in Gaza over the weekend",
-   "link": "https://www.jns.org/news/israel-news/idf-killed-three-terrorists-in-gaza-over-the-weekend",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T20:05:37+00:00"
+   "data": "2026-12-22T01:48:40+00:00"
   },
   {
    "t": "Una donna israeliana dona un rene a una bambina palestinese",
@@ -112,18 +119,32 @@
    "data": "2026-12-21T13:21:24+00:00"
   },
   {
-   "t": "Israel's new transportation minister vows to get rail network back on track",
-   "link": "https://www.israelhayom.com/2026/12/21/israels-new-transportation-minister-vows-to-get-rail-network-back-on-track/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-21T09:30:39+00:00"
-  },
-  {
-   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
-   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
+   "t": "Eisenkot’s first survival test: Pass Israel’s state budget or face new elections",
+   "link": "https://www.ynetnews.com/article/h1joxqrlxl",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-18T05:52:51+00:00"
+   "data": "2026-12-15T10:11:16+00:00"
+  },
+  {
+   "t": "Is Israel’s new government paving the way for a Palestinian state?",
+   "link": "https://www.jns.org/jns-tv/judeacation/is-israels-new-government-paving-the-way-for-a-palestinian-state",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T08:32:51+00:00"
+  },
+  {
+   "t": "IDF chief backs continued security zones across all fronts ahead of first Eisenkot-Trump meeting",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918969",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-22T08:13:37+00:00"
+  },
+  {
+   "t": "Eisenkot departs on diplomatic visit to US, 'We will strengthen Israel's security'",
+   "link": "https://www.israelhayom.com/2026/12/22/eisenkot-trump-meeting-iran-us-visit/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-22T05:00:21+00:00"
   },
   {
    "t": "Autorità Gaza, salito a 8 il bilancio di morti in raid israeliani di oggi",
@@ -131,20 +152,6 @@
    "fonte": "ANSA",
    "lingua": "it",
    "data": "2026-12-21T11:09:07+00:00"
-  },
-  {
-   "t": "Israeli Tata Electronics employee dies during hike in western India",
-   "link": "https://www.jpost.com/israel-news/article-918932",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-21T22:23:57+00:00"
-  },
-  {
-   "t": "King of Morocco sends personal message to Eisenkot",
-   "link": "https://www.jns.org/news/israel-news/king-of-morocco-sends-personal-message-to-eisenkot",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T19:51:02+00:00"
   },
   {
    "t": "Scoperto in una grotta del deserto della Giudea un lime conservato per 750 anni",
@@ -168,11 +175,32 @@
    "data": "2026-12-21T11:33:50+00:00"
   },
   {
-   "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
-   "link": "https://www.ynetnews.com/article/r1kungf117l",
+   "t": "Jerusalem tower fire: Investigators probe suspected arson after flammable material found",
+   "link": "https://www.ynetnews.com/article/hk2dmyceml",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-18T02:56:47+00:00"
+   "data": "2026-12-15T09:12:54+00:00"
+  },
+  {
+   "t": "En route to meet Trump, Eisenkot noncommittal on Liberman’s three-month deadline for Hamas disarmament",
+   "link": "https://www.jns.org/news/israel-news/en-route-to-meet-trump-eisenkot-noncommittal-on-libermans-three-month-deadline-for-hamas-disarmament",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T08:23:25+00:00"
+  },
+  {
+   "t": "Ukraine eyes renewed ties with Israel under Eisenkot, seeks first Zelensky visit since 2020",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918967",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-22T07:31:52+00:00"
+  },
+  {
+   "t": "US approves $12 billion sale of missile-warning satellites to Saudi Arabia",
+   "link": "https://www.israelhayom.com/2026/12/22/us-approves-12-billion-missile-warning-satellites-saudi-arabia/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-22T03:30:58+00:00"
   },
   {
    "t": "Barrot entra brevemente a Gaza, 'sollevato blocco imposto dal governo Netanyahu'",
@@ -180,20 +208,6 @@
    "fonte": "ANSA",
    "lingua": "it",
    "data": "2026-12-21T09:27:49+00:00"
-  },
-  {
-   "t": "Four arrested in Jerusalem riots as police urge parents to keep minors away from protests",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918931",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-21T21:38:04+00:00"
-  },
-  {
-   "t": "Israel will act to ensure Hamas disarmament if it does not lay down arms, Eisenkot tells Board of Peace",
-   "link": "https://www.jns.org/news/israel-news/israel-will-act-to-ensure-hamas-disarmament-if-it-does-not-lay-down-arms-eisenkot-tells-board-of-peace",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T19:22:14+00:00"
   },
   {
    "t": "Cisgiordania, smantellata una rete di Hamas",
@@ -217,25 +231,25 @@
    "data": "2026-12-18T10:33:42+00:00"
   },
   {
-   "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
-   "link": "https://www.ynetnews.com/article/bjk9fefbme",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-17T23:52:43+00:00"
-  },
-  {
-   "t": "Zamir opposed Netanyahu order to attack Iran solo, supported attack with US, sources say",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918922",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-21T19:56:10+00:00"
-  },
-  {
-   "t": "After Eisenkot meeting, Board of Peace's Mladenov stresses need for Gaza demilitarization",
-   "link": "https://www.jns.org/news/israel-news/after-eisenkot-meeting-board-of-peaces-mladenov-stresses-need-for-gaza-demilitarization",
+   "t": "Retrieved documents reveal how Qatar helped Hamas survive its deepest crisis: Report",
+   "link": "https://www.jns.org/news/israel-news/retrieved-documents-reveal-how-qatar-helped-hamas-survive-its-deepest-crisis-report",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-21T19:09:51+00:00"
+   "data": "2026-12-22T08:16:37+00:00"
+  },
+  {
+   "t": "Moroccan Islamists demand severing ties with Israel after historic ambassadorial appointment",
+   "link": "https://www.jpost.com/israel-news/article-918962",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-22T07:02:05+00:00"
+  },
+  {
+   "t": "Israel's new transportation minister vows to get rail network back on track",
+   "link": "https://www.israelhayom.com/2026/12/21/israels-new-transportation-minister-vows-to-get-rail-network-back-on-track/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-21T09:30:39+00:00"
   },
   {
    "t": "Dalla Galilea allo spazio: Ohalo, un nome antico per la coltivazione del futuro",
@@ -257,13 +271,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-18T10:33:39+00:00"
-  },
-  {
-   "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",
-   "link": "https://www.ynetnews.com/article/syzkqi11117e",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-17T22:05:03+00:00"
   }
  ]
 }

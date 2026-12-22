@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T16:47:15+00:00",
+ "aggiornato": "2026-12-22T21:58:16+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 1
+   "n": 2
   },
   {
    "fonte": "The Times of Israel",
@@ -70,25 +70,32 @@
  ],
  "notizie": [
   {
-   "t": "Lapid speaks with Belgian FM who called for sanctions against Israel",
-   "link": "https://www.jns.org/news/israel-news/lapid-speaks-with-belgian-fm-who-called-for-sanctions-against-israel",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T16:37:59+00:00"
-  },
-  {
-   "t": "What is the crux of Netanyahu, Eisenkot battle about war with Iran? - analysis",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919035",
+   "t": "Israeli defense officials weigh Syria compromise as Trump urges Eisenkot on deal",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919056",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-22T16:06:40+00:00"
+   "data": "2026-12-22T20:51:56+00:00"
   },
   {
-   "t": "Israeli security officials fear what Iran may learn from political dispute",
-   "link": "https://www.israelhayom.com/2026/12/22/israeli-security-officials-fear-what-iran-may-learn-from-political-dispute/",
+   "t": "El-Sayed says it honors Holocaust victims to accuse Israel of ‘genocide’",
+   "link": "https://www.jns.org/news/u-s-news/el-sayed-says-it-honors-holocaust-victims-to-accuse-israel-of-genocide",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T19:24:29+00:00"
+  },
+  {
+   "t": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-22T19:05:57+00:00"
+  },
+  {
+   "t": "The 8 issues that could define the Trump-Eisenkot relationship",
+   "link": "https://www.israelhayom.com/2026/12/22/the-8-issues-that-could-define-the-trump-eisenkot-relationship/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-22T15:35:28+00:00"
+   "data": "2026-12-22T17:40:58+00:00"
   },
   {
    "t": "Il gas israeliano apre nuovi scenari di cooperazione regionale",
@@ -98,11 +105,11 @@
    "data": "2026-12-22T10:44:45+00:00"
   },
   {
-   "t": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-22T01:48:40+00:00"
+   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
+   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T08:24:19+00:00"
   },
   {
    "t": "Haifa, un festival per quattro tradizioni: quando la cultura diventa uno spazio condiviso",
@@ -119,32 +126,32 @@
    "data": "2026-12-21T13:21:24+00:00"
   },
   {
-   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
-   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-18T05:52:51+00:00"
-  },
-  {
-   "t": "Netanyahu aide to JNS: Ex-PM conditioned Gaza police on Hamas disarming",
-   "link": "https://www.jns.org/news/israel-news/netanyahu-aide-to-jns-ex-pm-conditioned-gaza-police-on-hamas-disarming",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T16:22:14+00:00"
-  },
-  {
-   "t": "Eight detained as security forces evacuate illegal West Bank outpost in Area A",
-   "link": "https://www.jpost.com/israel-news/article-919028",
+   "t": "Hapoel Jerusalem earns 20th win of season as HaEmek stuns Maccabi Tel Aviv in double overtime",
+   "link": "https://www.jpost.com/israel-news/sports/article-919063",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-22T15:15:35+00:00"
+   "data": "2026-12-22T20:48:25+00:00"
+  },
+  {
+   "t": "Eisenkot to give Trump sculpture honoring son slain in Gaza",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-to-give-trump-sculpture-honoring-son-slain-in-gaza",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T18:48:33+00:00"
+  },
+  {
+   "t": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-22T01:48:40+00:00"
   },
   {
    "t": "With Hezbollah weakened, Israel has an opening with Lebanon's Shiites",
    "link": "https://www.israelhayom.com/2026/12/22/with-hezbollah-weakened-israel-has-an-opening-with-lebanons-shiites/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-22T11:20:04+00:00"
+   "data": "2026-12-22T17:39:04+00:00"
   },
   {
    "t": "Una donna israeliana dona un rene a una bambina palestinese",
@@ -152,6 +159,13 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-21T15:18:24+00:00"
+  },
+  {
+   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
+   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T08:21:03+00:00"
   },
   {
    "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
@@ -168,32 +182,25 @@
    "data": "2026-12-21T11:33:50+00:00"
   },
   {
-   "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
-   "link": "https://www.ynetnews.com/article/r1kungf117l",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-18T02:56:47+00:00"
-  },
-  {
-   "t": "Israel eases Jerusalem access for Palestinian Christians ahead of Christmas",
-   "link": "https://www.jns.org/news/israel-news/israel-eases-jerusalem-access-for-palestinian-christians-ahead-of-christmas",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T15:41:02+00:00"
-  },
-  {
-   "t": "More than half of Israelis were scam targets in past year, with over a quarter losing money - poll",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919009",
+   "t": "Police disperse protesters trying to block roads near Jerusalem's Chords Bridge",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919061",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-22T14:45:54+00:00"
+   "data": "2026-12-22T20:36:31+00:00"
   },
   {
-   "t": "The Western Galilee Winter Festival: 'Little pieces of peace'",
-   "link": "https://www.israelhayom.com/2026/12/22/western-galilee-winter-festival-small-businesses/",
+   "t": "Netanyahu accuses Eisenkot of Gaza concessions, reiterates 'red lines'",
+   "link": "https://www.jns.org/news/israel-news/netanyahu-accuses-eisenkot-of-gaza-concessions-reiterates-red-lines",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T18:43:48+00:00"
+  },
+  {
+   "t": "Israeli security officials fear what Iran may learn from political dispute",
+   "link": "https://www.israelhayom.com/2026/12/22/israeli-security-officials-fear-what-iran-may-learn-from-political-dispute/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-22T09:40:31+00:00"
+   "data": "2026-12-22T17:15:28+00:00"
   },
   {
    "t": "Scoperto in una grotta del deserto della Giudea un lime conservato per 750 anni",
@@ -201,6 +208,13 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-21T12:29:49+00:00"
+  },
+  {
+   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
+   "link": "https://www.ynetnews.com/article/hjriskdzxg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T05:25:31+00:00"
   },
   {
    "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
@@ -217,32 +231,25 @@
    "data": "2026-12-18T10:33:42+00:00"
   },
   {
-   "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
-   "link": "https://www.ynetnews.com/article/bjk9fefbme",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-17T23:52:43+00:00"
-  },
-  {
-   "t": "Israel no longer ‘state of the Jews,’ says Palestinian National Council member",
-   "link": "https://www.jns.org/news/israel-news/israel-no-longer-state-of-the-jews-says-palestinian-national-council-member",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T15:37:51+00:00"
-  },
-  {
-   "t": "Liberman orders IDF to prepare for failure of Hamas disarmament efforts in Gaza",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919022",
+   "t": "Arab Israeli bus driver injured in Haifa stone attack amid wave of racist unrest",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919060",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-22T13:48:05+00:00"
+   "data": "2026-12-22T20:30:32+00:00"
   },
   {
-   "t": "The 8 issues that could define the Trump-Eisenkot relationship",
-   "link": "https://www.israelhayom.com/2026/12/22/the-8-issues-that-could-define-the-trump-eisenkot-relationship/",
+   "t": "Welcome to Israel in the Newspeak era",
+   "link": "https://www.jns.org/opinion/column/yisrael-medad/welcome-to-israel-in-the-newspeak-era",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T18:31:33+00:00"
+  },
+  {
+   "t": "Iran, Gaza and the battle for Trump's ear",
+   "link": "https://www.israelhayom.com/2026/12/22/iran-gaza-and-the-battle-for-trumps-ear/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-22T07:31:58+00:00"
+   "data": "2026-12-22T17:07:38+00:00"
   },
   {
    "t": "Cisgiordania, smantellata una rete di Hamas",
@@ -250,6 +257,13 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-21T12:29:01+00:00"
+  },
+  {
+   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
+   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T04:55:01+00:00"
   },
   {
    "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
@@ -264,13 +278,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-18T10:33:39+00:00"
-  },
-  {
-   "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",
-   "link": "https://www.ynetnews.com/article/syzkqi11117e",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-17T22:05:03+00:00"
   }
  ]
 }

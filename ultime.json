@@ -1,9 +1,11 @@
 {
- "aggiornato": "2026-12-21T19:01:42+00:00",
+ "aggiornato": "2026-12-22T01:26:28+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
-   "ok": false
+   "ok": true,
+   "feed": "https://moked.it/category/israele/feed/",
+   "n": 4
   },
   {
    "fonte": "Shalom",
@@ -57,7 +59,7 @@
    "fonte": "Israel Hayom",
    "ok": true,
    "feed": "https://www.israelhayom.com/feed/",
-   "n": 3
+   "n": 1
   },
   {
    "fonte": "JNS",
@@ -68,18 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Herzog meets with Nepal’s FM, expresses ‘deep regret’ over Syria strike",
-   "link": "https://www.jns.org/news/israel-news/herzog-meets-with-nepals-fm-expresses-deep-regret-over-syria-strike",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T18:49:10+00:00"
+   "t": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-22T00:19:57+00:00"
   },
   {
-   "t": "PM’s office hopes Netanyahu will not sabotage Eisenkot’s visit to US, meeting with Trump",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918917",
+   "t": "Herzog urges Eisenkot, Netanyahu to condemn violence, racism amid protests",
+   "link": "https://www.jpost.com/israel-news/article-918935",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-21T18:39:18+00:00"
+   "data": "2026-12-21T23:19:46+00:00"
+  },
+  {
+   "t": "IDF killed three terrorists in Gaza over the weekend",
+   "link": "https://www.jns.org/news/israel-news/idf-killed-three-terrorists-in-gaza-over-the-weekend",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-21T20:05:37+00:00"
   },
   {
    "t": "Una donna israeliana dona un rene a una bambina palestinese",
@@ -96,11 +105,11 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Autorità Gaza, salito a 8 il bilancio di morti in raid israeliani di oggi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/21/autorita-gaza-salito-a-8-il-bilancio-di-morti-in-raid-israeliani-di-oggi_b1c043df-7a8f-4779-81db-b239a864ae30.html",
-   "fonte": "ANSA",
+   "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
+   "link": "https://moked.it/2026/12/21/la-visita-del-ministro-degli-esteri-francese-tra-aperture-e-polemiche/",
+   "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-21T11:09:07+00:00"
+   "data": "2026-12-21T13:21:24+00:00"
   },
   {
    "t": "Israel's new transportation minister vows to get rail network back on track",
@@ -110,25 +119,32 @@
    "data": "2026-12-21T09:30:39+00:00"
   },
   {
-   "t": "Eisenkot’s first survival test: Pass Israel’s state budget or face new elections",
-   "link": "https://www.ynetnews.com/article/h1joxqrlxl",
+   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
+   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-15T10:11:16+00:00"
+   "data": "2026-12-18T05:52:51+00:00"
   },
   {
-   "t": "Israel breaks ground on court complex for Oct. 7 massacre trials",
-   "link": "https://www.jns.org/news/israel-news/israel-breaks-ground-on-court-complex-for-oct-7-massacre-trials",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T18:35:49+00:00"
+   "t": "Autorità Gaza, salito a 8 il bilancio di morti in raid israeliani di oggi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/21/autorita-gaza-salito-a-8-il-bilancio-di-morti-in-raid-israeliani-di-oggi_b1c043df-7a8f-4779-81db-b239a864ae30.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-21T11:09:07+00:00"
   },
   {
-   "t": "Israeli doctors announce nationwide strike over racism, violence against Arab doctors",
-   "link": "https://www.jpost.com/israel-news/article-918904",
+   "t": "Israeli Tata Electronics employee dies during hike in western India",
+   "link": "https://www.jpost.com/israel-news/article-918932",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-21T17:16:56+00:00"
+   "data": "2026-12-21T22:23:57+00:00"
+  },
+  {
+   "t": "King of Morocco sends personal message to Eisenkot",
+   "link": "https://www.jns.org/news/israel-news/king-of-morocco-sends-personal-message-to-eisenkot",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-21T19:51:02+00:00"
   },
   {
    "t": "Scoperto in una grotta del deserto della Giudea un lime conservato per 750 anni",
@@ -145,6 +161,20 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
+   "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
+   "link": "https://moked.it/2026/12/21/la-voce-delle-universita-tuteliamo-i-cittadini-arabi/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-21T11:33:50+00:00"
+  },
+  {
+   "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
+   "link": "https://www.ynetnews.com/article/r1kungf117l",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-18T02:56:47+00:00"
+  },
+  {
    "t": "Barrot entra brevemente a Gaza, 'sollevato blocco imposto dal governo Netanyahu'",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-blocco-imposto-dal-governo-netanyahu_fe9b6366-2119-4207-9598-7e8be0196695.html",
    "fonte": "ANSA",
@@ -152,32 +182,18 @@
    "data": "2026-12-21T09:27:49+00:00"
   },
   {
-   "t": "Mossad chief will not join Eisenkot for Trump summit",
-   "link": "https://www.israelhayom.com/2026/12/20/mossad-chief-will-not-join-eisenkot-for-trump-summit/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T16:48:01+00:00"
-  },
-  {
-   "t": "Jerusalem tower fire: Investigators probe suspected arson after flammable material found",
-   "link": "https://www.ynetnews.com/article/hk2dmyceml",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-15T09:12:54+00:00"
-  },
-  {
-   "t": "Palestinian Authority should have been brought down 'long ago,' Smotrich tells JNS",
-   "link": "https://www.jns.org/news/israel-news/palestinian-authority-should-have-been-brought-down-long-ago-smotrich-tells-jns",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T18:21:00+00:00"
-  },
-  {
-   "t": "Morocco's king hails Eisenkot as Israel's first PM of Moroccan Jewish heritage in personal letter",
-   "link": "https://www.jpost.com/israel-news/article-918906",
+   "t": "Four arrested in Jerusalem riots as police urge parents to keep minors away from protests",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918931",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-21T17:15:03+00:00"
+   "data": "2026-12-21T21:38:04+00:00"
+  },
+  {
+   "t": "Israel will act to ensure Hamas disarmament if it does not lay down arms, Eisenkot tells Board of Peace",
+   "link": "https://www.jns.org/news/israel-news/israel-will-act-to-ensure-hamas-disarmament-if-it-does-not-lay-down-arms-eisenkot-tells-board-of-peace",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-21T19:22:14+00:00"
   },
   {
    "t": "Cisgiordania, smantellata una rete di Hamas",
@@ -194,39 +210,32 @@
    "data": "2026-12-18T10:03:25+00:00"
   },
   {
-   "t": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
-   "fonte": "ANSA",
+   "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",
+   "link": "https://moked.it/2026/12/18/eisenkot-e-lapid-ad-abu-dhabi-a-mar-a-lago-prossima-fermata-kiev/",
+   "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-21T09:27:21+00:00"
+   "data": "2026-12-18T10:33:42+00:00"
   },
   {
-   "t": "10 of 15 justices – Eisenkot's government will shape the Supreme Court for years to come",
-   "link": "https://www.israelhayom.com/2026/12/20/10-of-15-justices-eisenkots-government-will-shape-the-supreme-court-for-years-to-come/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-20T11:35:50+00:00"
-  },
-  {
-   "t": "Zineb Bentahila: The Abraham Accords veteran tasked with strengthening Israel-Morocco ties",
-   "link": "https://www.ynetnews.com/article/h1dm00uaxxe",
+   "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
+   "link": "https://www.ynetnews.com/article/bjk9fefbme",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-15T08:30:56+00:00"
+   "data": "2026-12-17T23:52:43+00:00"
   },
   {
-   "t": "Yashar denies claim that Eisenkot called off Iran strikes",
-   "link": "https://www.jns.org/news/israel-news/yashar-denies-claim-that-eisenkot-called-off-iran-strikes",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-21T18:08:40+00:00"
-  },
-  {
-   "t": "Senior Israeli UN official Yahav Lichner steps down after 12 years",
-   "link": "https://www.jpost.com/israel-news/article-918910",
+   "t": "Zamir opposed Netanyahu order to attack Iran solo, supported attack with US, sources say",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918922",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-21T17:05:03+00:00"
+   "data": "2026-12-21T19:56:10+00:00"
+  },
+  {
+   "t": "After Eisenkot meeting, Board of Peace's Mladenov stresses need for Gaza demilitarization",
+   "link": "https://www.jns.org/news/israel-news/after-eisenkot-meeting-board-of-peaces-mladenov-stresses-need-for-gaza-demilitarization",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-21T19:09:51+00:00"
   },
   {
    "t": "Dalla Galilea allo spazio: Ohalo, un nome antico per la coltivazione del futuro",
@@ -243,11 +252,18 @@
    "data": "2026-12-16T10:10:24+00:00"
   },
   {
-   "t": "Knesset repeals law weakening attorney general as new government dismantles Netanyahu’s judicial reform",
-   "link": "https://www.ynetnews.com/article/rkfzjvaemg",
+   "t": "Demografia e destino di un Paese",
+   "link": "https://moked.it/2026/12/18/demografia-e-destino-di-un-paese/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-18T10:33:39+00:00"
+  },
+  {
+   "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",
+   "link": "https://www.ynetnews.com/article/syzkqi11117e",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-15T07:35:58+00:00"
+   "data": "2026-12-17T22:05:03+00:00"
   }
  ]
 }

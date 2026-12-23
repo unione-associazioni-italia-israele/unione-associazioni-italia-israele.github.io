@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T10:00:00+00:00",
+ "aggiornato": "2026-12-23T17:18:15+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -17,7 +17,7 @@
    "fonte": "Mosaico",
    "ok": true,
    "feed": "https://www.mosaico-cem.it/category/attualita/israele/feed/",
-   "n": 4
+   "n": 3
   },
   {
    "fonte": "Informazione Corretta",
@@ -70,18 +70,39 @@
  ],
  "notizie": [
   {
-   "t": "Israel’s national trade union shuts down bus routes in Haifa neighborhood after Druze driver attacked",
-   "link": "https://www.jns.org/news/israel-news/israels-national-trade-union-shuts-down-bus-routes-in-haifa-neighborhood-after-druze-driver-attacked",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-23T09:51:59+00:00"
-  },
-  {
-   "t": "Trump-Eisenkot meeting opens new chapter for US-Israel ties on Gaza, Syria - analysis",
-   "link": "https://www.jpost.com/israel-news/article-919103",
+   "t": "Hind Rajab Foundation targets Israeli tourist in Argentina over IDF service in Lebanon",
+   "link": "https://www.jpost.com/israel-news/article-919170",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T09:35:40+00:00"
+   "data": "2026-12-23T17:01:13+00:00"
+  },
+  {
+   "t": "Israeli-Russian pleads guilty to money laundering for stealing $2.89 million in virtual currency",
+   "link": "https://www.jns.org/news/u-s-news/israeli-russian-pleads-guilty-to-money-laundering-for-stealing-2-89-million-in-virtual-currency",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-23T16:00:52+00:00"
+  },
+  {
+   "t": "Why Israel must keep regime change in Iran as a long-term goal",
+   "link": "https://www.israelhayom.com/2026/12/23/iran-regime-change-eisenkot-long-term-goal/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-23T15:25:35+00:00"
+  },
+  {
+   "t": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T14:19:28+00:00"
+  },
+  {
+   "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
+   "link": "https://www.shalom.it/italia/lambasciatore-haiat-a-la-stampa-la-pace-e-possibile-ma-serve-fiducia/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T12:45:38+00:00"
   },
   {
    "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
@@ -89,27 +110,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-23T09:07:31+00:00"
-  },
-  {
-   "t": "Eisenkot clears Trump's first hurdle, but the minefield lies ahead",
-   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-florida-summit-iran-gaza-syria/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-23T08:50:48+00:00"
-  },
-  {
-   "t": "Il primo incontro fra Trump e Eisenkot",
-   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T08:31:32+00:00"
-  },
-  {
-   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_bdc04baa-8a25-4bcd-b7e4-06eabcfbf551.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-23T00:07:11+00:00"
   },
   {
    "t": "How three years of war rewrote the rulebook for IDF combat engineers",
@@ -126,18 +126,39 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Israel facilitates departure of 127 Gazans via Kerem Shalom Crossing",
-   "link": "https://www.jns.org/news/israel-news/israel-facilitates-departure-of-127-gazans-via-kerem-shalom-crossing",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-23T09:35:04+00:00"
-  },
-  {
-   "t": "Eighteen arrested as police uncover suspected multimillion-shekel Jerusalem tax scam",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919096",
+   "t": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
+   "link": "https://www.jpost.com/israel-news/article-919167",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T09:27:05+00:00"
+   "data": "2026-12-23T16:30:43+00:00"
+  },
+  {
+   "t": "Knesset backs Tibi for health committee chair despite security concerns",
+   "link": "https://www.jns.org/news/israel-news/knesset-backs-tibi-for-health-committee-chair-despite-security-concern",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-23T14:22:31+00:00"
+  },
+  {
+   "t": "The Palestinian terrorist's guide: Why have authorities let site remain online?",
+   "link": "https://www.israelhayom.com/2026/12/23/darb-media-palestinian-terror-site-shin-bet-online/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-23T13:29:43+00:00"
+  },
+  {
+   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_bdc04baa-8a25-4bcd-b7e4-06eabcfbf551.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T00:07:11+00:00"
+  },
+  {
+   "t": "Il primo incontro fra Trump e Eisenkot",
+   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T08:31:32+00:00"
   },
   {
    "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
@@ -145,27 +166,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-21T13:21:24+00:00"
-  },
-  {
-   "t": "With Hezbollah weakened, Israel has an opening with Lebanon's Shiites",
-   "link": "https://www.israelhayom.com/2026/12/23/with-hezbollah-weakened-israel-has-an-opening-with-lebanons-shiites/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-23T03:39:04+00:00"
-  },
-  {
-   "t": "Il gas israeliano apre nuovi scenari di cooperazione regionale",
-   "link": "https://www.shalom.it/israele/il-gas-israeliano-apre-nuovi-scenari-di-cooperazione-regionale/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-22T10:44:45+00:00"
-  },
-  {
-   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_8113a040-5de3-401f-9dc5-c67be56a33cc.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-23T00:06:58+00:00"
   },
   {
    "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
@@ -182,18 +182,39 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Likud MK: Israel ‘de facto no longer a Jewish state’ under Eisenkot government",
-   "link": "https://www.jns.org/news/israel-news/likud-mk-israel-de-facto-no-longer-a-jewish-state-under-eisenkot-government",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-23T09:30:12+00:00"
-  },
-  {
-   "t": "Israel warns Lebanon it would act 'forcefully' if Hezbollah crosses 'red lines' - report",
-   "link": "https://www.jpost.com/israel-news/article-919091",
+   "t": "Herzog speaks at IAF pilot training graduation, praises record-breaking number of female graduates",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919156",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T08:30:28+00:00"
+   "data": "2026-12-23T16:22:15+00:00"
+  },
+  {
+   "t": "Israeli Air Force strikes Hezbollah weapons production site in Lebanon",
+   "link": "https://www.jns.org/news/israel-news/israeli-air-force-strikes-hezbollah-weapons-production-site-in-lebanon",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-23T14:03:53+00:00"
+  },
+  {
+   "t": "Iran fallout: Netanyahu's ill-conceived move puts his judgement in question",
+   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-meeting-netanyahu-iran-strike-directive/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-23T10:53:54+00:00"
+  },
+  {
+   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_8113a040-5de3-401f-9dc5-c67be56a33cc.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T00:06:58+00:00"
+  },
+  {
+   "t": "Il gas israeliano apre nuovi scenari di cooperazione regionale",
+   "link": "https://www.shalom.it/israele/il-gas-israeliano-apre-nuovi-scenari-di-cooperazione-regionale/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-22T10:44:45+00:00"
   },
   {
    "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
@@ -201,27 +222,6 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-21T11:33:50+00:00"
-  },
-  {
-   "t": "Trump says Israel no longer needs US military aid after Eisenkot meeting at Mar-a-Lago",
-   "link": "https://www.israelhayom.com/2026/12/23/trump-eisenkot-meeting-israel-us-military-aid/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-22T23:24:55+00:00"
-  },
-  {
-   "t": "Una donna israeliana dona un rene a una bambina palestinese",
-   "link": "https://www.shalom.it/israele/una-donna-israeliana-dona-un-rene-a-una-bambina-palestinese/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-21T15:18:24+00:00"
-  },
-  {
-   "t": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-22T22:18:10+00:00"
   },
   {
    "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
@@ -238,18 +238,39 @@
    "data": "2026-12-18T10:03:25+00:00"
   },
   {
-   "t": "Argentina, Israel explore expanded cybersecurity and technology cooperation",
-   "link": "https://www.jns.org/news/israel-news/argentina-israel-explore-expanded-cybersecurity-and-technology-cooperation",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-23T09:10:52+00:00"
-  },
-  {
-   "t": "Eisenkot sought a fresh start with Trump, but Netanyahu's shadow loomed over Mar-a-Lago - analysis",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919094",
+   "t": "From puppyhood to partnership: How Israel trains its guide and service dogs",
+   "link": "https://www.jpost.com/israel-news/article-919160",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T08:27:22+00:00"
+   "data": "2026-12-23T15:20:58+00:00"
+  },
+  {
+   "t": "Undercover Israeli forces arrest five terror suspects in Samaria",
+   "link": "https://www.jns.org/news/israel-news/undercover-israeli-forces-arrest-five-terror-suspects-in-samaria",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-23T13:37:41+00:00"
+  },
+  {
+   "t": "A young olah trades Pittsburgh for national service in Yeruham",
+   "link": "https://www.israelhayom.com/2026/12/23/pittsburgh-olah-makes-aliyah-yeruham-service/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-23T05:15:33+00:00"
+  },
+  {
+   "t": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-22T22:18:10+00:00"
+  },
+  {
+   "t": "Una donna israeliana dona un rene a una bambina palestinese",
+   "link": "https://www.shalom.it/israele/una-donna-israeliana-dona-un-rene-a-una-bambina-palestinese/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-21T15:18:24+00:00"
   },
   {
    "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",
@@ -259,39 +280,11 @@
    "data": "2026-12-18T10:33:42+00:00"
   },
   {
-   "t": "The 8 issues that could define the Trump-Eisenkot relationship",
-   "link": "https://www.israelhayom.com/2026/12/22/the-8-issues-that-could-define-the-trump-eisenkot-relationship/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-22T20:40:58+00:00"
-  },
-  {
-   "t": "Scoperto in una grotta del deserto della Giudea un lime conservato per 750 anni",
-   "link": "https://www.shalom.it/israele/scoperto-in-una-grotta-del-deserto-della-giudea-un-lime-conservato-per-750-anni/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-21T12:29:49+00:00"
-  },
-  {
-   "t": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-22T19:05:57+00:00"
-  },
-  {
    "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
    "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
    "fonte": "Ynetnews",
    "lingua": "en",
    "data": "2026-12-22T04:55:01+00:00"
-  },
-  {
-   "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-ha-un-nuovo-governo-tra-promesse-elettorali-mancate-e-volonta-di-salvare-il-paese/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-16T10:10:24+00:00"
   }
  ]
 }

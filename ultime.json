@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T17:18:15+00:00",
+ "aggiornato": "2026-12-23T22:57:07+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 4
+   "n": 3
   },
   {
    "fonte": "The Times of Israel",
@@ -70,25 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Hind Rajab Foundation targets Israeli tourist in Argentina over IDF service in Lebanon",
-   "link": "https://www.jpost.com/israel-news/article-919170",
+   "t": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
+   "link": "https://www.jpost.com/israel-news/article-919191",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T17:01:13+00:00"
+   "data": "2026-12-23T22:07:01+00:00"
   },
   {
-   "t": "Israeli-Russian pleads guilty to money laundering for stealing $2.89 million in virtual currency",
-   "link": "https://www.jns.org/news/u-s-news/israeli-russian-pleads-guilty-to-money-laundering-for-stealing-2-89-million-in-virtual-currency",
+   "t": "The map that Washington and Israel share",
+   "link": "https://www.jns.org/opinion/yigal-dilmoni/the-map-that-washington-and-israel-share",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-23T16:00:52+00:00"
+   "data": "2026-12-23T19:28:28+00:00"
   },
   {
-   "t": "Why Israel must keep regime change in Iran as a long-term goal",
-   "link": "https://www.israelhayom.com/2026/12/23/iran-regime-change-eisenkot-long-term-goal/",
+   "t": "Eisenkot clears Trump's first hurdle, but the minefield lies ahead",
+   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-florida-summit-iran-gaza-syria/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T15:25:35+00:00"
+   "data": "2026-12-23T18:50:48+00:00"
   },
   {
    "t": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
@@ -126,25 +126,25 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
-   "link": "https://www.jpost.com/israel-news/article-919167",
+   "t": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
+   "link": "https://www.jpost.com/israel-news/article-919180",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T16:30:43+00:00"
+   "data": "2026-12-23T20:38:01+00:00"
   },
   {
-   "t": "Knesset backs Tibi for health committee chair despite security concerns",
-   "link": "https://www.jns.org/news/israel-news/knesset-backs-tibi-for-health-committee-chair-despite-security-concern",
+   "t": "IDF chief: Air Force graduates may 'soon' carry out 'decisive' missions",
+   "link": "https://www.jns.org/news/israel-news/idf-chief-air-force-graduates-may-soon-carry-out-decisive-missions",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-23T14:22:31+00:00"
+   "data": "2026-12-23T18:58:28+00:00"
   },
   {
-   "t": "The Palestinian terrorist's guide: Why have authorities let site remain online?",
-   "link": "https://www.israelhayom.com/2026/12/23/darb-media-palestinian-terror-site-shin-bet-online/",
+   "t": "Why Israel must keep regime change in Iran as a long-term goal",
+   "link": "https://www.israelhayom.com/2026/12/23/iran-regime-change-eisenkot-long-term-goal/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T13:29:43+00:00"
+   "data": "2026-12-23T15:25:35+00:00"
   },
   {
    "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
@@ -182,25 +182,25 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Herzog speaks at IAF pilot training graduation, praises record-breaking number of female graduates",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919156",
+   "t": "Sense of solidarity between Israelis returned to pre-Oct. 7 levels in 2026, IDI report finds",
+   "link": "https://www.jpost.com/israel-news/article-919171",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T16:22:15+00:00"
+   "data": "2026-12-23T20:08:23+00:00"
   },
   {
-   "t": "Israeli Air Force strikes Hezbollah weapons production site in Lebanon",
-   "link": "https://www.jns.org/news/israel-news/israeli-air-force-strikes-hezbollah-weapons-production-site-in-lebanon",
+   "t": "Eisenkot: Not in Israel's interest to make Turkey an enemy",
+   "link": "https://www.jns.org/news/israel-news/eisenkot-not-in-israels-interest-to-make-turkey-an-enemy",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-23T14:03:53+00:00"
+   "data": "2026-12-23T18:56:49+00:00"
   },
   {
-   "t": "Iran fallout: Netanyahu's ill-conceived move puts his judgement in question",
-   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-meeting-netanyahu-iran-strike-directive/",
+   "t": "The Palestinian terrorist's guide: Why have authorities let site remain online?",
+   "link": "https://www.israelhayom.com/2026/12/23/darb-media-palestinian-terror-site-shin-bet-online/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T10:53:54+00:00"
+   "data": "2026-12-23T13:29:43+00:00"
   },
   {
    "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
@@ -238,32 +238,25 @@
    "data": "2026-12-18T10:03:25+00:00"
   },
   {
-   "t": "From puppyhood to partnership: How Israel trains its guide and service dogs",
-   "link": "https://www.jpost.com/israel-news/article-919160",
+   "t": "Israeli bus drivers threaten strike, demand greater protection amid surge in racist attacks",
+   "link": "https://www.jpost.com/israel-news/article-919178",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T15:20:58+00:00"
+   "data": "2026-12-23T19:02:53+00:00"
   },
   {
-   "t": "Undercover Israeli forces arrest five terror suspects in Samaria",
-   "link": "https://www.jns.org/news/israel-news/undercover-israeli-forces-arrest-five-terror-suspects-in-samaria",
+   "t": "Trump downplays Turkish threat to Israel with Erdoğan assurances, expert says",
+   "link": "https://www.jns.org/news/u-s-news/trump-downplays-turkish-threat-to-israel-with-erdogan-assurances-expert-says",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-23T13:37:41+00:00"
+   "data": "2026-12-23T17:48:12+00:00"
   },
   {
-   "t": "A young olah trades Pittsburgh for national service in Yeruham",
-   "link": "https://www.israelhayom.com/2026/12/23/pittsburgh-olah-makes-aliyah-yeruham-service/",
+   "t": "Iran fallout: Netanyahu's ill-conceived move puts his judgement in question",
+   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-meeting-netanyahu-iran-strike-directive/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T05:15:33+00:00"
-  },
-  {
-   "t": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-22T22:18:10+00:00"
+   "data": "2026-12-23T10:53:54+00:00"
   },
   {
    "t": "Una donna israeliana dona un rene a una bambina palestinese",

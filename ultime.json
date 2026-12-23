@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T21:58:16+00:00",
+ "aggiornato": "2026-12-23T02:20:55+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 2
+   "n": 4
   },
   {
    "fonte": "The Times of Israel",
@@ -70,25 +70,25 @@
  ],
  "notizie": [
   {
+   "t": "Will Eisenkot’s government change Western attitudes toward Israel?",
+   "link": "https://www.jns.org/opinion/joseph-puder/will-eisenkots-government-change-western-attitudes-toward-israel",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-23T02:00:00+00:00"
+  },
+  {
+   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_bdc04baa-8a25-4bcd-b7e4-06eabcfbf551.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T00:07:11+00:00"
+  },
+  {
    "t": "Israeli defense officials weigh Syria compromise as Trump urges Eisenkot on deal",
    "link": "https://www.jpost.com/israel-news/defense-news/article-919056",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
    "data": "2026-12-22T20:51:56+00:00"
-  },
-  {
-   "t": "El-Sayed says it honors Holocaust victims to accuse Israel of ‘genocide’",
-   "link": "https://www.jns.org/news/u-s-news/el-sayed-says-it-honors-holocaust-victims-to-accuse-israel-of-genocide",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T19:24:29+00:00"
-  },
-  {
-   "t": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-22T19:05:57+00:00"
   },
   {
    "t": "The 8 issues that could define the Trump-Eisenkot relationship",
@@ -105,13 +105,6 @@
    "data": "2026-12-22T10:44:45+00:00"
   },
   {
-   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
-   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T08:24:19+00:00"
-  },
-  {
    "t": "Haifa, un festival per quattro tradizioni: quando la cultura diventa uno spazio condiviso",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/haifa-un-festival-per-quattro-tradizioni-quando-la-cultura-diventa-uno-spazio-condiviso/",
    "fonte": "Mosaico",
@@ -126,25 +119,32 @@
    "data": "2026-12-21T13:21:24+00:00"
   },
   {
+   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
+   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-18T05:52:51+00:00"
+  },
+  {
+   "t": "‘We have no immediate plan’ on Iran, Trump says after meeting with Eisenkot",
+   "link": "https://www.jns.org/news/u-s-news/looks-like-a-nice-man-to-me-plenty-tough-too-trump-says-of-eisenkot-at-mar-a-lago",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T23:00:55+00:00"
+  },
+  {
+   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_8113a040-5de3-401f-9dc5-c67be56a33cc.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T00:06:58+00:00"
+  },
+  {
    "t": "Hapoel Jerusalem earns 20th win of season as HaEmek stuns Maccabi Tel Aviv in double overtime",
    "link": "https://www.jpost.com/israel-news/sports/article-919063",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
    "data": "2026-12-22T20:48:25+00:00"
-  },
-  {
-   "t": "Eisenkot to give Trump sculpture honoring son slain in Gaza",
-   "link": "https://www.jns.org/news/israel-news/eisenkot-to-give-trump-sculpture-honoring-son-slain-in-gaza",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T18:48:33+00:00"
-  },
-  {
-   "t": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-22T01:48:40+00:00"
   },
   {
    "t": "With Hezbollah weakened, Israel has an opening with Lebanon's Shiites",
@@ -161,13 +161,6 @@
    "data": "2026-12-21T15:18:24+00:00"
   },
   {
-   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
-   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T08:21:03+00:00"
-  },
-  {
    "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-scontri-a-tel-aviv-contro-il-governo-eisenkot-43-agenti-feriti-e-45-arresti-netanyahu-rilancia-la-protesta/",
    "fonte": "Mosaico",
@@ -182,18 +175,32 @@
    "data": "2026-12-21T11:33:50+00:00"
   },
   {
+   "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
+   "link": "https://www.ynetnews.com/article/r1kungf117l",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-18T02:56:47+00:00"
+  },
+  {
+   "t": "At Mar-a-Lago meeting, Eisenkot must decide between ‘honeymoon’ with Dems, reigniting war with Iran, expert says",
+   "link": "https://www.jns.org/news/u-s-news/at-mar-a-lago-meeting-eisenkot-must-decide-between-honeymoon-with-dems-reigniting-war-with-iran-expert-says",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T22:03:57+00:00"
+  },
+  {
+   "t": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-22T22:18:10+00:00"
+  },
+  {
    "t": "Police disperse protesters trying to block roads near Jerusalem's Chords Bridge",
    "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919061",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
    "data": "2026-12-22T20:36:31+00:00"
-  },
-  {
-   "t": "Netanyahu accuses Eisenkot of Gaza concessions, reiterates 'red lines'",
-   "link": "https://www.jns.org/news/israel-news/netanyahu-accuses-eisenkot-of-gaza-concessions-reiterates-red-lines",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T18:43:48+00:00"
   },
   {
    "t": "Israeli security officials fear what Iran may learn from political dispute",
@@ -210,13 +217,6 @@
    "data": "2026-12-21T12:29:49+00:00"
   },
   {
-   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
-   "link": "https://www.ynetnews.com/article/hjriskdzxg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T05:25:31+00:00"
-  },
-  {
    "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/dalle-rive-del-lago-di-tiberiade-alla-stazione-spaziale-internazionale-la-storia-di-ohalo-23-000-anni-di-agricoltura/",
    "fonte": "Mosaico",
@@ -231,18 +231,32 @@
    "data": "2026-12-18T10:33:42+00:00"
   },
   {
+   "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
+   "link": "https://www.ynetnews.com/article/bjk9fefbme",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-17T23:52:43+00:00"
+  },
+  {
+   "t": "El-Sayed says it honors Holocaust victims to accuse Israel of ‘genocide’",
+   "link": "https://www.jns.org/news/u-s-news/el-sayed-says-it-honors-holocaust-victims-to-accuse-israel-of-genocide",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-22T19:24:29+00:00"
+  },
+  {
+   "t": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-22T19:05:57+00:00"
+  },
+  {
    "t": "Arab Israeli bus driver injured in Haifa stone attack amid wave of racist unrest",
    "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919060",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
    "data": "2026-12-22T20:30:32+00:00"
-  },
-  {
-   "t": "Welcome to Israel in the Newspeak era",
-   "link": "https://www.jns.org/opinion/column/yisrael-medad/welcome-to-israel-in-the-newspeak-era",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-22T18:31:33+00:00"
   },
   {
    "t": "Iran, Gaza and the battle for Trump's ear",
@@ -259,13 +273,6 @@
    "data": "2026-12-21T12:29:01+00:00"
   },
   {
-   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
-   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T04:55:01+00:00"
-  },
-  {
    "t": "Israele ha un nuovo governo: tra promesse elettorali mancate e volontà di salvare il Paese",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-ha-un-nuovo-governo-tra-promesse-elettorali-mancate-e-volonta-di-salvare-il-paese/",
    "fonte": "Mosaico",
@@ -278,6 +285,13 @@
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
    "data": "2026-12-18T10:33:39+00:00"
+  },
+  {
+   "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",
+   "link": "https://www.ynetnews.com/article/syzkqi11117e",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-17T22:05:03+00:00"
   }
  ]
 }

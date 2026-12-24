@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T22:57:07+00:00",
+ "aggiornato": "2026-12-24T03:15:42+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 3
+   "n": 2
   },
   {
    "fonte": "The Times of Israel",
@@ -70,11 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
-   "link": "https://www.jpost.com/israel-news/article-919191",
+   "t": "Israel Railways opens NIS 40 m. eastern entrance to Jerusalem's Yitzhak Navon station",
+   "link": "https://www.jpost.com/israel-news/article-919196",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T22:07:01+00:00"
+   "data": "2026-12-24T03:01:36+00:00"
+  },
+  {
+   "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_27626773-c4e6-4e1e-9c02-7ace93dd797e.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-24T02:46:16+00:00"
+  },
+  {
+   "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
+   "link": "https://www.shalom.it/innovazione/parkinson-quanto-incide-lambiente-il-technion-guida-un-progetto-internazionale/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T23:50:01+00:00"
   },
   {
    "t": "The map that Washington and Israel share",
@@ -89,20 +103,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-23T18:50:48+00:00"
-  },
-  {
-   "t": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-23T14:19:28+00:00"
-  },
-  {
-   "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
-   "link": "https://www.shalom.it/italia/lambasciatore-haiat-a-la-stampa-la-pace-e-possibile-ma-serve-fiducia/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T12:45:38+00:00"
   },
   {
    "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
@@ -126,11 +126,25 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
-   "link": "https://www.jpost.com/israel-news/article-919180",
+   "t": "Israeli company wins $60 m. NATO deal for surveillance aircraft that double as VIP transports",
+   "link": "https://www.jpost.com/israel-news/article-919201",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T20:38:01+00:00"
+   "data": "2026-12-24T02:53:57+00:00"
+  },
+  {
+   "t": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T14:19:28+00:00"
+  },
+  {
+   "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
+   "link": "https://www.shalom.it/italia/lambasciatore-haiat-a-la-stampa-la-pace-e-possibile-ma-serve-fiducia/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T12:45:38+00:00"
   },
   {
    "t": "IDF chief: Air Force graduates may 'soon' carry out 'decisive' missions",
@@ -145,20 +159,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-23T15:25:35+00:00"
-  },
-  {
-   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_bdc04baa-8a25-4bcd-b7e4-06eabcfbf551.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-23T00:07:11+00:00"
-  },
-  {
-   "t": "Il primo incontro fra Trump e Eisenkot",
-   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T08:31:32+00:00"
   },
   {
    "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
@@ -182,11 +182,18 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Sense of solidarity between Israelis returned to pre-Oct. 7 levels in 2026, IDI report finds",
-   "link": "https://www.jpost.com/israel-news/article-919171",
+   "t": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
+   "link": "https://www.jpost.com/israel-news/article-919191",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T20:08:23+00:00"
+   "data": "2026-12-23T22:07:01+00:00"
+  },
+  {
+   "t": "Il primo incontro fra Trump e Eisenkot",
+   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T08:31:32+00:00"
   },
   {
    "t": "Eisenkot: Not in Israel's interest to make Turkey an enemy",
@@ -201,20 +208,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-23T13:29:43+00:00"
-  },
-  {
-   "t": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_8113a040-5de3-401f-9dc5-c67be56a33cc.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-23T00:06:58+00:00"
-  },
-  {
-   "t": "Il gas israeliano apre nuovi scenari di cooperazione regionale",
-   "link": "https://www.shalom.it/israele/il-gas-israeliano-apre-nuovi-scenari-di-cooperazione-regionale/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-22T10:44:45+00:00"
   },
   {
    "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
@@ -238,11 +231,18 @@
    "data": "2026-12-18T10:03:25+00:00"
   },
   {
-   "t": "Israeli bus drivers threaten strike, demand greater protection amid surge in racist attacks",
-   "link": "https://www.jpost.com/israel-news/article-919178",
+   "t": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
+   "link": "https://www.jpost.com/israel-news/article-919180",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T19:02:53+00:00"
+   "data": "2026-12-23T20:38:01+00:00"
+  },
+  {
+   "t": "Il gas israeliano apre nuovi scenari di cooperazione regionale",
+   "link": "https://www.shalom.it/israele/il-gas-israeliano-apre-nuovi-scenari-di-cooperazione-regionale/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-22T10:44:45+00:00"
   },
   {
    "t": "Trump downplays Turkish threat to Israel with Erdoğan assurances, expert says",
@@ -257,13 +257,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-23T10:53:54+00:00"
-  },
-  {
-   "t": "Una donna israeliana dona un rene a una bambina palestinese",
-   "link": "https://www.shalom.it/israele/una-donna-israeliana-dona-un-rene-a-una-bambina-palestinese/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-21T15:18:24+00:00"
   },
   {
    "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",

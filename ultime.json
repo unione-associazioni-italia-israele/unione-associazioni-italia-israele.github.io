@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T03:15:42+00:00",
+ "aggiornato": "2026-12-24T10:33:47+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -17,7 +17,7 @@
    "fonte": "Mosaico",
    "ok": true,
    "feed": "https://www.mosaico-cem.it/category/attualita/israele/feed/",
-   "n": 3
+   "n": 4
   },
   {
    "fonte": "Informazione Corretta",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 2
+   "n": 3
   },
   {
    "fonte": "The Times of Israel",
@@ -70,39 +70,74 @@
  ],
  "notizie": [
   {
-   "t": "Israel Railways opens NIS 40 m. eastern entrance to Jerusalem's Yitzhak Navon station",
-   "link": "https://www.jpost.com/israel-news/article-919196",
+   "t": "'I am ashamed': IDF commander admits failure to tackle extremist settler violence in West Bank",
+   "link": "https://www.jpost.com/israel-news/article-919233",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-24T03:01:36+00:00"
+   "data": "2026-12-24T10:17:57+00:00"
+  },
+  {
+   "t": "Hamas battalion commander's book details rebuilding before October 7",
+   "link": "https://www.israelhayom.com/2026/12/24/hamas-beit-hanoun-terror-commander-book-october-7/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-24T10:00:24+00:00"
+  },
+  {
+   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
+   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-24T09:46:50+00:00"
+  },
+  {
+   "t": "Crosetto incontra Lieberman a Tel Aviv: sicurezza e cooperazione al centro del colloquio",
+   "link": "https://www.shalom.it/israele/crosetto-incontra-lieberman-a-tel-aviv-sicurezza-e-cooperazione-al-centro-del-colloquio/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-24T09:16:57+00:00"
+  },
+  {
+   "t": "OpenAI courts Israeli tech companies in a crowded AI market",
+   "link": "https://www.jns.org/feature/openai-courts-israeli-tech-companies-in-a-crowded-ai-market",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-24T09:07:59+00:00"
+  },
+  {
+   "t": "I più letti nel 2026. Urla mai sentite prima: il rapporto shock sulle violenze del 7 ottobre. «Si passavano le donne di mano in mano»",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/urla-mai-sentite-prima-il-rapporto-shock-sulle-violenze-del-7-ottobre-si-passavano-le-donne-di-mano-in-mano-2/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-24T08:00:00+00:00"
   },
   {
    "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_27626773-c4e6-4e1e-9c02-7ace93dd797e.html",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-24T02:46:16+00:00"
+   "data": "2026-12-24T07:58:57+00:00"
   },
   {
-   "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
-   "link": "https://www.shalom.it/innovazione/parkinson-quanto-incide-lambiente-il-technion-guida-un-progetto-internazionale/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T23:50:01+00:00"
-  },
-  {
-   "t": "The map that Washington and Israel share",
-   "link": "https://www.jns.org/opinion/yigal-dilmoni/the-map-that-washington-and-israel-share",
-   "fonte": "JNS",
+   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
+   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
+   "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-23T19:28:28+00:00"
+   "data": "2026-12-18T05:52:51+00:00"
   },
   {
-   "t": "Eisenkot clears Trump's first hurdle, but the minefield lies ahead",
-   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-florida-summit-iran-gaza-syria/",
+   "t": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-24T10:13:41+00:00"
+  },
+  {
+   "t": "Why Israel postponed its strike on Iran",
+   "link": "https://www.israelhayom.com/2026/12/24/why-israel-postponed-its-strike-on-iran/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T18:50:48+00:00"
+   "data": "2026-12-24T07:11:03+00:00"
   },
   {
    "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
@@ -112,11 +147,18 @@
    "data": "2026-12-23T09:07:31+00:00"
   },
   {
-   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
-   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
-   "fonte": "Ynetnews",
+   "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
+   "link": "https://www.shalom.it/innovazione/parkinson-quanto-incide-lambiente-il-technion-guida-un-progetto-internazionale/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T23:50:01+00:00"
+  },
+  {
+   "t": "Damascus sees opportunity for understandings with Eisenkot government, Syrian official says",
+   "link": "https://www.jns.org/news/israel-news/damascus-sees-opportunity-for-understandings-with-eisenkot-government-syrian-official-says",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-22T08:24:19+00:00"
+   "data": "2026-12-24T09:03:41+00:00"
   },
   {
    "t": "Haifa, un festival per quattro tradizioni: quando la cultura diventa uno spazio condiviso",
@@ -126,39 +168,32 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Israeli company wins $60 m. NATO deal for surveillance aircraft that double as VIP transports",
-   "link": "https://www.jpost.com/israel-news/article-919201",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-24T02:53:57+00:00"
-  },
-  {
-   "t": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
+   "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_27626773-c4e6-4e1e-9c02-7ace93dd797e.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-23T14:19:28+00:00"
+   "data": "2026-12-24T02:46:16+00:00"
   },
   {
-   "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
-   "link": "https://www.shalom.it/italia/lambasciatore-haiat-a-la-stampa-la-pace-e-possibile-ma-serve-fiducia/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T12:45:38+00:00"
-  },
-  {
-   "t": "IDF chief: Air Force graduates may 'soon' carry out 'decisive' missions",
-   "link": "https://www.jns.org/news/israel-news/idf-chief-air-force-graduates-may-soon-carry-out-decisive-missions",
-   "fonte": "JNS",
+   "t": "Five women earn Israeli Air Force wings as female graduation rate doubles that of men",
+   "link": "https://www.ynetnews.com/article/r1kungf117l",
+   "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-23T18:58:28+00:00"
+   "data": "2026-12-18T02:56:47+00:00"
   },
   {
-   "t": "Why Israel must keep regime change in Iran as a long-term goal",
-   "link": "https://www.israelhayom.com/2026/12/23/iran-regime-change-eisenkot-long-term-goal/",
+   "t": "IDF bolsters security around Bethlehem as Christmas tourism shows signs of recovery",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919226",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-24T09:08:46+00:00"
+  },
+  {
+   "t": "Netanyahu's legacy is now in his own hands",
+   "link": "https://www.israelhayom.com/2026/12/24/netanyahus-legacy-is-now-in-his-own-hands/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T15:25:35+00:00"
+   "data": "2026-12-24T06:35:06+00:00"
   },
   {
    "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
@@ -168,11 +203,18 @@
    "data": "2026-12-21T13:21:24+00:00"
   },
   {
-   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
-   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
-   "fonte": "Ynetnews",
+   "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
+   "link": "https://www.shalom.it/italia/lambasciatore-haiat-a-la-stampa-la-pace-e-possibile-ma-serve-fiducia/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T12:45:38+00:00"
+  },
+  {
+   "t": "EU urged to defund play featuring Hezbollah supporters",
+   "link": "https://www.jns.org/news/world/eu-urged-to-defund-play-featuring-hezbollah-supporters",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-22T08:21:03+00:00"
+   "data": "2026-12-24T09:03:12+00:00"
   },
   {
    "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
@@ -182,32 +224,32 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
-   "link": "https://www.jpost.com/israel-news/article-919191",
+   "t": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-23T14:19:28+00:00"
+  },
+  {
+   "t": "Nepal’s foreign minister to visit Israel as anger mounts over killing of UN peacekeepers",
+   "link": "https://www.ynetnews.com/article/bjk9fefbme",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-17T23:52:43+00:00"
+  },
+  {
+   "t": "Israel's health, welfare systems under growing strain as doctors leave, poverty persists",
+   "link": "https://www.jpost.com/israel-news/article-919221",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-23T22:07:01+00:00"
+   "data": "2026-12-24T08:52:57+00:00"
   },
   {
-   "t": "Il primo incontro fra Trump e Eisenkot",
-   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T08:31:32+00:00"
-  },
-  {
-   "t": "Eisenkot: Not in Israel's interest to make Turkey an enemy",
-   "link": "https://www.jns.org/news/israel-news/eisenkot-not-in-israels-interest-to-make-turkey-an-enemy",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-23T18:56:49+00:00"
-  },
-  {
-   "t": "The Palestinian terrorist's guide: Why have authorities let site remain online?",
-   "link": "https://www.israelhayom.com/2026/12/23/darb-media-palestinian-terror-site-shin-bet-online/",
+   "t": "The Israeli Right must confront the racism in its protests",
+   "link": "https://www.israelhayom.com/2026/12/24/the-israeli-right-must-confront-the-racism-in-its-protests/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-23T13:29:43+00:00"
+   "data": "2026-12-24T05:15:49+00:00"
   },
   {
    "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
@@ -217,11 +259,18 @@
    "data": "2026-12-21T11:33:50+00:00"
   },
   {
-   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
-   "link": "https://www.ynetnews.com/article/hjriskdzxg",
-   "fonte": "Ynetnews",
+   "t": "Il primo incontro fra Trump e Eisenkot",
+   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T08:31:32+00:00"
+  },
+  {
+   "t": "Following stormy vote, Ahmad Tibi appointed first-ever Arab head of Knesset Health Committee",
+   "link": "https://www.jns.org/news/israel-news/following-stormy-vote-ahmed-tibi-appointed-first-ever-arab-head-of-knesset-health-committee",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-22T05:25:31+00:00"
+   "data": "2026-12-24T08:19:34+00:00"
   },
   {
    "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
@@ -231,46 +280,11 @@
    "data": "2026-12-18T10:03:25+00:00"
   },
   {
-   "t": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
-   "link": "https://www.jpost.com/israel-news/article-919180",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-23T20:38:01+00:00"
-  },
-  {
-   "t": "Il gas israeliano apre nuovi scenari di cooperazione regionale",
-   "link": "https://www.shalom.it/israele/il-gas-israeliano-apre-nuovi-scenari-di-cooperazione-regionale/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-22T10:44:45+00:00"
-  },
-  {
-   "t": "Trump downplays Turkish threat to Israel with Erdoğan assurances, expert says",
-   "link": "https://www.jns.org/news/u-s-news/trump-downplays-turkish-threat-to-israel-with-erdogan-assurances-expert-says",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-23T17:48:12+00:00"
-  },
-  {
-   "t": "Iran fallout: Netanyahu's ill-conceived move puts his judgement in question",
-   "link": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-meeting-netanyahu-iran-strike-directive/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-23T10:53:54+00:00"
-  },
-  {
-   "t": "Eisenkot e Lapid ad Abu Dhabi a Mar-a-Lago, prossima fermata Kiev?",
-   "link": "https://moked.it/2026/12/18/eisenkot-e-lapid-ad-abu-dhabi-a-mar-a-lago-prossima-fermata-kiev/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-18T10:33:42+00:00"
-  },
-  {
-   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
-   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
+   "t": "Four hours of rioting in Jerusalem as right-wing protesters attack journalists, target bus with Arab driver",
+   "link": "https://www.ynetnews.com/article/syzkqi11117e",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-22T04:55:01+00:00"
+   "data": "2026-12-17T22:05:03+00:00"
   }
  ]
 }

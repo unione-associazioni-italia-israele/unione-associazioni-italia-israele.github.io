@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T10:33:29+00:00",
+ "aggiornato": "2026-12-25T17:46:22+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 3
+   "n": 4
   },
   {
    "fonte": "The Times of Israel",
@@ -70,39 +70,39 @@
  ],
  "notizie": [
   {
-   "t": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-25T10:31:12+00:00"
-  },
-  {
-   "t": "Former Mossad chief: Netanyahu’s wartime decisions ‘saved Israel’",
-   "link": "https://www.jns.org/news/israel-news/former-mossad-chief-netanyahus-wartime-decisions-saved-israel",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T10:01:46+00:00"
-  },
-  {
-   "t": "Hamas hostage Tamir Nimrodi was likely killed in airstrike, IDF inquiry finds",
-   "link": "https://www.israelhayom.com/2026/12/25/tamir-nimrodi-killed-idf-strike-inquiry/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-25T09:08:49+00:00"
-  },
-  {
-   "t": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html",
+   "t": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_4db3e3ca-0864-4881-910e-0480b67e3ffd.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-25T07:24:52+00:00"
+   "data": "2026-12-25T16:17:20+00:00"
   },
   {
-   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
-   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
+   "t": "Eisenkot: You can't put out a fire with one hand and fuel it with the other",
+   "link": "https://www.israelhayom.com/2026/12/25/eisenkot-urges-protesters-prevent-violence-reinstates-opposition-briefings/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-25T15:19:23+00:00"
+  },
+  {
+   "t": "Palo Alto’s Israeli roll-up: The race to control the AI security stack",
+   "link": "https://www.jns.org/opinion/eliezer-avraham/palo-altos-israeli-roll-up-the-race-to-control-the-ai-security-stack",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-25T15:00:00+00:00"
+  },
+  {
+   "t": "Matan Kahana is trying to bridge Israel's divides - and repair ties with US Democrats",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919310",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-25T13:52:44+00:00"
+  },
+  {
+   "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
+   "link": "https://moked.it/2026/12/25/maria-mayer-modena-una-vita-per-la-cultura-ebraica/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-24T09:46:50+00:00"
+   "data": "2026-12-25T11:53:06+00:00"
   },
   {
    "t": "Crosetto incontra Lieberman a Tel Aviv: sicurezza e cooperazione al centro del colloquio",
@@ -126,39 +126,39 @@
    "data": "2026-12-22T08:24:19+00:00"
   },
   {
-   "t": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
-   "link": "https://www.jpost.com/israel-news/article-919350",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-25T09:09:09+00:00"
-  },
-  {
-   "t": "Hezbollah suspends anti-government protests for Christmas",
-   "link": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T09:54:02+00:00"
-  },
-  {
-   "t": "Eisenkot's first political test revives the ghosts of the disengagement plan",
-   "link": "https://www.israelhayom.com/2026/12/24/eisenkots-first-political-test-revives-the-ghosts-of-the-disengagement-plan/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-24T20:22:48+00:00"
-  },
-  {
-   "t": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_c9a5f591-a80d-4a90-93b1-6e8e4c96d2e9.html",
+   "t": "Idf, 'demoliti 5 tunnel di Hezbollah nella zona cuscinetto nel sud del Libano'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-demoliti-5-tunnel-di-hezbollah-nella-zona-cuscinetto-nel-sud-del_ee749f3e-237b-416d-9975-b93193e6ff5b.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-25T04:22:43+00:00"
+   "data": "2026-12-25T12:48:17+00:00"
   },
   {
-   "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
-   "link": "https://moked.it/2026/12/23/eisenkot-da-trump-intesa-su-iran-confronto-aperto-su-siria-e-aiuti-militari/",
+   "t": "Iran takes center stage at Eisenkot-Netanyahu meeting",
+   "link": "https://www.israelhayom.com/2026/12/25/eisenkot-netanyahu-security-briefing-iran/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-25T11:08:36+00:00"
+  },
+  {
+   "t": "Three mobile medical clinics enter Gaza in coordinated aid initiative",
+   "link": "https://www.jns.org/news/israel-news/three-mobile-medical-clinics-enter-gaza-in-coordinated-aid-initiative",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-25T14:04:54+00:00"
+  },
+  {
+   "t": "Shin Bet arrests West Bank resident suspected of attempting to harm 'symbol of government'",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919359",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-25T13:50:49+00:00"
+  },
+  {
+   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
+   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-23T09:07:31+00:00"
+   "data": "2026-12-24T09:46:50+00:00"
   },
   {
    "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
@@ -182,39 +182,39 @@
    "data": "2026-12-22T08:21:03+00:00"
   },
   {
-   "t": "Israel Police arrest senior PA official over posts allegedly praising Dizengoff shooter",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919349",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-25T09:04:26+00:00"
-  },
-  {
-   "t": "Israel’s Christmas greeting sparks backlash over ‘Oy to the World’ pun",
-   "link": "https://www.jns.org/news/israel-news/israels-christmas-greeting-sparks-backlash-over-oy-to-the-world-pun",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T09:17:04+00:00"
-  },
-  {
-   "t": "Israel, Syria set to revive talks under US mediation",
-   "link": "https://www.israelhayom.com/2026/12/24/israel-syria-set-to-revive-talks-under-us-mediation/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-24T20:11:56+00:00"
-  },
-  {
-   "t": "Netanyahu, 'non smetteremo di protestare ma senza violenza'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/netanyahu-non-smetteremo-di-protestare-ma-senza-violenza_199b8d23-2395-44a7-b9aa-6bbe18494664.html",
+   "t": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-24T16:44:50+00:00"
+   "data": "2026-12-25T07:24:52+00:00"
   },
   {
-   "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
-   "link": "https://moked.it/2026/12/21/la-visita-del-ministro-degli-esteri-francese-tra-aperture-e-polemiche/",
+   "t": "Hamas hostage Tamir Nimrodi was likely killed in airstrike, IDF inquiry finds",
+   "link": "https://www.israelhayom.com/2026/12/25/tamir-nimrodi-killed-idf-strike-inquiry/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-25T09:08:49+00:00"
+  },
+  {
+   "t": "Katz accuses Eisenkot of thwarting planned US-Israeli attack on Iran",
+   "link": "https://www.jns.org/news/israel-news/katz-accuses-eisenkot-of-thwarting-planned-us-israeli-attack-on-iran",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-25T13:50:43+00:00"
+  },
+  {
+   "t": "Police arrest two people, including suspect in attack on Israel Electric Corporation employees",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919358",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-25T13:45:16+00:00"
+  },
+  {
+   "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
+   "link": "https://moked.it/2026/12/23/eisenkot-da-trump-intesa-su-iran-confronto-aperto-su-siria-e-aiuti-militari/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-21T13:21:24+00:00"
+   "data": "2026-12-23T09:07:31+00:00"
   },
   {
    "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
@@ -238,32 +238,39 @@
    "data": "2026-12-22T05:25:31+00:00"
   },
   {
-   "t": "Shin Bet chief continues push for mandatory electronic ankle cuffs on extremist West Bank settlers",
-   "link": "https://www.jpost.com/israel-news/article-919340",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-25T06:41:44+00:00"
+   "t": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_c9a5f591-a80d-4a90-93b1-6e8e4c96d2e9.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-25T04:22:43+00:00"
   },
   {
-   "t": "IDF, Shin Bet kill three Hamas terrorists in central Gaza",
-   "link": "https://www.jns.org/news/israel-news/idf-shin-bet-kill-three-hamas-terrorists-in-central-gaza",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T09:10:41+00:00"
-  },
-  {
-   "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
-   "link": "https://www.israelhayom.com/2026/12/24/who-is-hannah-eisenkot-the-wife-of-israels-new-pm/",
+   "t": "Eisenkot's first political test revives the ghosts of the disengagement plan",
+   "link": "https://www.israelhayom.com/2026/12/24/eisenkots-first-political-test-revives-the-ghosts-of-the-disengagement-plan/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-24T14:00:47+00:00"
+   "data": "2026-12-24T20:22:48+00:00"
   },
   {
-   "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
-   "link": "https://moked.it/2026/12/21/la-voce-delle-universita-tuteliamo-i-cittadini-arabi/",
+   "t": "IDF destroys Hamas weapons production sites, arms depot in Gaza",
+   "link": "https://www.jns.org/news/israel-news/idf-destroys-hamas-weapons-production-sites-arms-depot-in-gaza",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-25T13:09:18+00:00"
+  },
+  {
+   "t": "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919356",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-25T13:08:05+00:00"
+  },
+  {
+   "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
+   "link": "https://moked.it/2026/12/21/la-visita-del-ministro-degli-esteri-francese-tra-aperture-e-polemiche/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-21T11:33:50+00:00"
+   "data": "2026-12-21T13:21:24+00:00"
   },
   {
    "t": "Il primo incontro fra Trump e Eisenkot",

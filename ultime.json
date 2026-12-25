@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T22:55:28+00:00",
+ "aggiornato": "2026-12-25T03:07:33+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -49,7 +49,7 @@
    "fonte": "Ynetnews",
    "ok": true,
    "feed": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
-   "n": 4
+   "n": 1
   },
   {
    "fonte": "i24NEWS",
@@ -70,6 +70,13 @@
  ],
  "notizie": [
   {
+   "t": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
+   "link": "https://www.jpost.com/israel-news/article-919337",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-25T00:18:56+00:00"
+  },
+  {
    "t": "Eisenkot, Lapid talk separately with Schumer, thank him for 'longstanding support for Israel'",
    "link": "https://www.jns.org/news/u-s-news/eisenkot-lapid-talk-separately-with-schumer-thank-him-for-longstanding-support-for-israel",
    "fonte": "JNS",
@@ -82,13 +89,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-24T20:22:48+00:00"
-  },
-  {
-   "t": "All five Israeli hoops teams in European play notch wins",
-   "link": "https://www.jpost.com/israel-news/culture/article-919330",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-24T19:54:35+00:00"
   },
   {
    "t": "Netanyahu, 'non smetteremo di protestare ma senza violenza'",
@@ -119,11 +119,18 @@
    "data": "2026-12-24T08:00:00+00:00"
   },
   {
-   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
-   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
+   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
+   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-22T08:24:19+00:00"
+   "data": "2026-12-18T05:52:51+00:00"
+  },
+  {
+   "t": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
+   "link": "https://www.jpost.com/israel-news/article-919333",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-24T23:01:37+00:00"
   },
   {
    "t": "Jeffries, Eisenkot discuss Gaza, Hamas in first phone call",
@@ -138,13 +145,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-24T20:11:56+00:00"
-  },
-  {
-   "t": "Eisenkot, Jeffries discuss dismantling Hamas, ending settler violence in first talks",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-24T19:46:59+00:00"
   },
   {
    "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
@@ -175,11 +175,11 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
-   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
-   "fonte": "Ynetnews",
+   "t": "All five Israeli hoops teams in European play notch wins",
+   "link": "https://www.jpost.com/israel-news/culture/article-919330",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-22T08:21:03+00:00"
+   "data": "2026-12-24T19:54:35+00:00"
   },
   {
    "t": "Is this the end for Netanyahu, and can Eisenkot last?",
@@ -194,13 +194,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-24T14:00:47+00:00"
-  },
-  {
-   "t": "Some 140,000 Christian tourists expected in Israel for Christmas, Tourism Ministry says",
-   "link": "https://www.jpost.com/israel-news/article-919314",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-24T19:05:16+00:00"
   },
   {
    "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
@@ -231,11 +224,11 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
-   "link": "https://www.ynetnews.com/article/hjriskdzxg",
-   "fonte": "Ynetnews",
+   "t": "Eisenkot, Jeffries discuss dismantling Hamas, ending settler violence in first talks",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-22T05:25:31+00:00"
+   "data": "2026-12-24T19:46:59+00:00"
   },
   {
    "t": "Israel’s existential struggle",
@@ -250,13 +243,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-24T13:45:11+00:00"
-  },
-  {
-   "t": "In Christmas message, Herzog pledges to 'protect and defend' Israel's Christian communities",
-   "link": "https://www.jpost.com/israel-news/article-919312",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-24T19:01:02+00:00"
   },
   {
    "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
@@ -278,13 +264,6 @@
    "fonte": "Mosaico",
    "lingua": "it",
    "data": "2026-12-18T10:03:25+00:00"
-  },
-  {
-   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
-   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T04:55:01+00:00"
   }
  ]
 }

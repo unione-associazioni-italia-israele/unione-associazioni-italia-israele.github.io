@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T03:07:33+00:00",
+ "aggiornato": "2026-12-25T10:33:29+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -17,7 +17,7 @@
    "fonte": "Mosaico",
    "ok": true,
    "feed": "https://www.mosaico-cem.it/category/attualita/israele/feed/",
-   "n": 4
+   "n": 3
   },
   {
    "fonte": "Informazione Corretta",
@@ -49,7 +49,7 @@
    "fonte": "Ynetnews",
    "ok": true,
    "feed": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
-   "n": 1
+   "n": 4
   },
   {
    "fonte": "i24NEWS",
@@ -70,32 +70,32 @@
  ],
  "notizie": [
   {
-   "t": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
-   "link": "https://www.jpost.com/israel-news/article-919337",
+   "t": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-25T00:18:56+00:00"
+   "data": "2026-12-25T10:31:12+00:00"
   },
   {
-   "t": "Eisenkot, Lapid talk separately with Schumer, thank him for 'longstanding support for Israel'",
-   "link": "https://www.jns.org/news/u-s-news/eisenkot-lapid-talk-separately-with-schumer-thank-him-for-longstanding-support-for-israel",
+   "t": "Former Mossad chief: Netanyahu’s wartime decisions ‘saved Israel’",
+   "link": "https://www.jns.org/news/israel-news/former-mossad-chief-netanyahus-wartime-decisions-saved-israel",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-24T22:11:56+00:00"
+   "data": "2026-12-25T10:01:46+00:00"
   },
   {
-   "t": "Eisenkot's first political test revives the ghosts of the disengagement plan",
-   "link": "https://www.israelhayom.com/2026/12/24/eisenkots-first-political-test-revives-the-ghosts-of-the-disengagement-plan/",
+   "t": "Hamas hostage Tamir Nimrodi was likely killed in airstrike, IDF inquiry finds",
+   "link": "https://www.israelhayom.com/2026/12/25/tamir-nimrodi-killed-idf-strike-inquiry/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-24T20:22:48+00:00"
+   "data": "2026-12-25T09:08:49+00:00"
   },
   {
-   "t": "Netanyahu, 'non smetteremo di protestare ma senza violenza'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/netanyahu-non-smetteremo-di-protestare-ma-senza-violenza_199b8d23-2395-44a7-b9aa-6bbe18494664.html",
+   "t": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-24T16:44:50+00:00"
+   "data": "2026-12-25T07:24:52+00:00"
   },
   {
    "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
@@ -119,39 +119,39 @@
    "data": "2026-12-24T08:00:00+00:00"
   },
   {
-   "t": "Israel tests rocket propulsion system, sparking alarm as trail spotted in Cyprus and Lebanon",
-   "link": "https://www.ynetnews.com/article/hj009dhfzqe",
+   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
+   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-18T05:52:51+00:00"
+   "data": "2026-12-22T08:24:19+00:00"
   },
   {
-   "t": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
-   "link": "https://www.jpost.com/israel-news/article-919333",
+   "t": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
+   "link": "https://www.jpost.com/israel-news/article-919350",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-24T23:01:37+00:00"
+   "data": "2026-12-25T09:09:09+00:00"
   },
   {
-   "t": "Jeffries, Eisenkot discuss Gaza, Hamas in first phone call",
-   "link": "https://www.jns.org/news/u-s-news/jeffries-eisenkot-discuss-gaza-hamas-in-first-phone-call",
+   "t": "Hezbollah suspends anti-government protests for Christmas",
+   "link": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-24T21:46:50+00:00"
+   "data": "2026-12-25T09:54:02+00:00"
   },
   {
-   "t": "Israel, Syria set to revive talks under US mediation",
-   "link": "https://www.israelhayom.com/2026/12/24/israel-syria-set-to-revive-talks-under-us-mediation/",
+   "t": "Eisenkot's first political test revives the ghosts of the disengagement plan",
+   "link": "https://www.israelhayom.com/2026/12/24/eisenkots-first-political-test-revives-the-ghosts-of-the-disengagement-plan/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-24T20:11:56+00:00"
+   "data": "2026-12-24T20:22:48+00:00"
   },
   {
-   "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
+   "t": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_c9a5f591-a80d-4a90-93b1-6e8e4c96d2e9.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-24T07:58:57+00:00"
+   "data": "2026-12-25T04:22:43+00:00"
   },
   {
    "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
@@ -175,32 +175,39 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "All five Israeli hoops teams in European play notch wins",
-   "link": "https://www.jpost.com/israel-news/culture/article-919330",
+   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
+   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T08:21:03+00:00"
+  },
+  {
+   "t": "Israel Police arrest senior PA official over posts allegedly praising Dizengoff shooter",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919349",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-24T19:54:35+00:00"
+   "data": "2026-12-25T09:04:26+00:00"
   },
   {
-   "t": "Is this the end for Netanyahu, and can Eisenkot last?",
-   "link": "https://www.jns.org/jns-tv/think-twice/is-this-the-end-for-netanyahu-and-can-eisenkot-last",
+   "t": "Israel’s Christmas greeting sparks backlash over ‘Oy to the World’ pun",
+   "link": "https://www.jns.org/news/israel-news/israels-christmas-greeting-sparks-backlash-over-oy-to-the-world-pun",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-24T21:00:00+00:00"
+   "data": "2026-12-25T09:17:04+00:00"
   },
   {
-   "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
-   "link": "https://www.israelhayom.com/2026/12/24/who-is-hannah-eisenkot-the-wife-of-israels-new-pm/",
+   "t": "Israel, Syria set to revive talks under US mediation",
+   "link": "https://www.israelhayom.com/2026/12/24/israel-syria-set-to-revive-talks-under-us-mediation/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-24T14:00:47+00:00"
+   "data": "2026-12-24T20:11:56+00:00"
   },
   {
-   "t": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_27626773-c4e6-4e1e-9c02-7ace93dd797e.html",
+   "t": "Netanyahu, 'non smetteremo di protestare ma senza violenza'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/netanyahu-non-smetteremo-di-protestare-ma-senza-violenza_199b8d23-2395-44a7-b9aa-6bbe18494664.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-24T02:46:16+00:00"
+   "data": "2026-12-24T16:44:50+00:00"
   },
   {
    "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
@@ -224,25 +231,32 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Eisenkot, Jeffries discuss dismantling Hamas, ending settler violence in first talks",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
+   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
+   "link": "https://www.ynetnews.com/article/hjriskdzxg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T05:25:31+00:00"
+  },
+  {
+   "t": "Shin Bet chief continues push for mandatory electronic ankle cuffs on extremist West Bank settlers",
+   "link": "https://www.jpost.com/israel-news/article-919340",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-24T19:46:59+00:00"
+   "data": "2026-12-25T06:41:44+00:00"
   },
   {
-   "t": "Israel’s existential struggle",
-   "link": "https://www.jns.org/opinion/column/melanie-phillips/israels-existential-struggle",
+   "t": "IDF, Shin Bet kill three Hamas terrorists in central Gaza",
+   "link": "https://www.jns.org/news/israel-news/idf-shin-bet-kill-three-hamas-terrorists-in-central-gaza",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-24T20:30:00+00:00"
+   "data": "2026-12-25T09:10:41+00:00"
   },
   {
-   "t": "Israel has no place in the world 'Putin's brain' wants to build",
-   "link": "https://www.israelhayom.com/2026/12/24/israel-has-no-place-in-the-world-putins-brain-wants-to-build/",
+   "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
+   "link": "https://www.israelhayom.com/2026/12/24/who-is-hannah-eisenkot-the-wife-of-israels-new-pm/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-24T13:45:11+00:00"
+   "data": "2026-12-24T14:00:47+00:00"
   },
   {
    "t": "La voce delle università: «Tuteliamo i cittadini arabi»",
@@ -259,11 +273,11 @@
    "data": "2026-12-23T08:31:32+00:00"
   },
   {
-   "t": "Dalle rive del lago di Tiberiade alla Stazione spaziale internazionale: la storia di Ohalo, 23.000 anni di agricoltura",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/dalle-rive-del-lago-di-tiberiade-alla-stazione-spaziale-internazionale-la-storia-di-ohalo-23-000-anni-di-agricoltura/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-18T10:03:25+00:00"
+   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
+   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-22T04:55:01+00:00"
   }
  ]
 }

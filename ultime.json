@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T09:59:14+00:00",
+ "aggiornato": "2026-12-26T16:26:52+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 3
+   "n": 4
   },
   {
    "fonte": "The Times of Israel",
@@ -70,18 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919394",
-   "fonte": "The Jerusalem Post",
+   "t": "Hezbollah resumes anti-government protests in Lebanon after 48-hour Christmas truce",
+   "link": "https://www.jns.org/news/world/hezbollah-resumes-anti-government-protests-in-lebanon-after-48-hour-christmas-truce",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-26T09:50:25+00:00"
+   "data": "2026-12-26T16:20:15+00:00"
   },
   {
-   "t": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "t": "Taxi driver assaulted with tear gas in Haifa as violent attacks against Arab Israelis continue",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919405",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-26T15:26:31+00:00"
+  },
+  {
+   "t": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-26T08:30:25+00:00"
+   "data": "2026-12-26T14:44:59+00:00"
   },
   {
    "t": "Israel has no place in the world 'Putin's brain' wants to build",
@@ -89,13 +96,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-25T21:45:11+00:00"
-  },
-  {
-   "t": "Before making demands of Israel’s new government, ask who’s blocking the drains",
-   "link": "https://www.jns.org/opinion/rabbi-steven-burg/before-making-demands-of-israels-new-government-ask-whos-blocking-the-drains",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T18:00:16+00:00"
   },
   {
    "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
@@ -126,18 +126,25 @@
    "data": "2026-12-24T08:00:00+00:00"
   },
   {
-   "t": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919392",
-   "fonte": "The Jerusalem Post",
+   "t": "IDF intercepts balloons headed for Gaza from Egypt",
+   "link": "https://www.jns.org/news/israel-news/idf-intercepts-balloons-headed-for-gaza-from-egypt",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-26T07:51:31+00:00"
+   "data": "2026-12-26T15:34:09+00:00"
   },
   {
-   "t": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_4db3e3ca-0864-4881-910e-0480b67e3ffd.html",
+   "t": "Ashdod’s beachfront hotel boom remains stalled 70 years after the city’s founding",
+   "link": "https://www.jpost.com/israel-news/article-919407",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-26T15:19:45+00:00"
+  },
+  {
+   "t": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_f02aeab0-b933-4150-bccd-cca6abccb6fd.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-25T16:17:20+00:00"
+   "data": "2026-12-26T14:41:16+00:00"
   },
   {
    "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
@@ -145,13 +152,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-25T20:00:47+00:00"
-  },
-  {
-   "t": "Palo Alto’s Israeli roll-up: The race to control the AI security stack",
-   "link": "https://www.jns.org/opinion/eliezer-avraham/palo-altos-israeli-roll-up-the-race-to-control-the-ai-security-stack",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T15:00:00+00:00"
   },
   {
    "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
@@ -182,18 +182,25 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919390",
-   "fonte": "The Jerusalem Post",
+   "t": "Israel sets April 15 date for Hamas disarmament, with IDF prepared to act",
+   "link": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act",
+   "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-26T07:44:09+00:00"
+   "data": "2026-12-26T15:15:23+00:00"
   },
   {
-   "t": "Idf, 'demoliti 5 tunnel di Hezbollah nella zona cuscinetto nel sud del Libano'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-demoliti-5-tunnel-di-hezbollah-nella-zona-cuscinetto-nel-sud-del_ee749f3e-237b-416d-9975-b93193e6ff5b.html",
+   "t": "'Just a Hand on a Knee': Israeli singer Elit Tod turns trauma into catchy pop",
+   "link": "https://www.jpost.com/israel-news/culture/article-919406",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-26T15:07:12+00:00"
+  },
+  {
+   "t": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-25T12:48:17+00:00"
+   "data": "2026-12-26T08:30:25+00:00"
   },
   {
    "t": "Argentina's Milei faces backlash from Iran, Hamas over pro-Israel remarks",
@@ -201,13 +208,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-25T19:07:38+00:00"
-  },
-  {
-   "t": "Three mobile medical clinics enter Gaza in coordinated aid initiative",
-   "link": "https://www.jns.org/news/israel-news/three-mobile-medical-clinics-enter-gaza-in-coordinated-aid-initiative",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T14:04:54+00:00"
   },
   {
    "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
@@ -238,11 +238,25 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
+   "t": "IDSF survey: Reservists warn territorial withdrawals could erode trust in government",
+   "link": "https://www.jns.org/news/israel-news/idsf-survey-reservists-warn-territorial-withdrawals-could-erode-trust-in-government",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-26T14:00:00+00:00"
+  },
+  {
+   "t": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919396",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-26T06:25:46+00:00"
+   "data": "2026-12-26T11:08:18+00:00"
+  },
+  {
+   "t": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_4db3e3ca-0864-4881-910e-0480b67e3ffd.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-25T16:17:20+00:00"
   },
   {
    "t": "Eisenkot: You can't put out a fire with one hand and fuel it with the other",
@@ -250,13 +264,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-25T15:19:23+00:00"
-  },
-  {
-   "t": "Katz accuses Eisenkot of thwarting planned US-Israeli attack on Iran",
-   "link": "https://www.jns.org/news/israel-news/katz-accuses-eisenkot-of-thwarting-planned-us-israeli-attack-on-iran",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-25T13:50:43+00:00"
   },
   {
    "t": "La visita del ministro degli esteri francese tra aperture e polemiche",

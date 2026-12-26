@@ -1,11 +1,9 @@
 {
- "aggiornato": "2026-12-25T22:55:40+00:00",
+ "aggiornato": "2026-12-26T03:02:32+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
-   "ok": true,
-   "feed": "https://moked.it/category/israele/feed/",
-   "n": 4
+   "ok": false
   },
   {
    "fonte": "Shalom",
@@ -98,13 +96,6 @@
    "data": "2026-12-25T18:00:16+00:00"
   },
   {
-   "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
-   "link": "https://moked.it/2026/12/25/maria-mayer-modena-una-vita-per-la-cultura-ebraica/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-25T11:53:06+00:00"
-  },
-  {
    "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
    "link": "https://www.ynetnews.com/article/hyjxqts11ml",
    "fonte": "Ynetnews",
@@ -152,13 +143,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-25T15:00:00+00:00"
-  },
-  {
-   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
-   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-24T09:46:50+00:00"
   },
   {
    "t": "The Hamas mole who fooled Israel and is now back in Gaza",
@@ -210,13 +194,6 @@
    "data": "2026-12-25T14:04:54+00:00"
   },
   {
-   "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
-   "link": "https://moked.it/2026/12/23/eisenkot-da-trump-intesa-su-iran-confronto-aperto-su-siria-e-aiuti-militari/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-23T09:07:31+00:00"
-  },
-  {
    "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
    "link": "https://www.ynetnews.com/article/sy0gqvizqg",
    "fonte": "Ynetnews",
@@ -264,13 +241,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-25T13:50:43+00:00"
-  },
-  {
-   "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
-   "link": "https://moked.it/2026/12/21/la-visita-del-ministro-degli-esteri-francese-tra-aperture-e-polemiche/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-21T13:21:24+00:00"
   },
   {
    "t": "Netanyahu versus his own signature: the Gaza deal revealed",

@@ -1,9 +1,11 @@
 {
- "aggiornato": "2026-12-26T03:02:32+00:00",
+ "aggiornato": "2026-12-26T09:59:14+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
-   "ok": false
+   "ok": true,
+   "feed": "https://moked.it/category/israele/feed/",
+   "n": 4
   },
   {
    "fonte": "Shalom",
@@ -31,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 4
+   "n": 3
   },
   {
    "fonte": "The Times of Israel",
@@ -68,6 +70,20 @@
  ],
  "notizie": [
   {
+   "t": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919394",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-26T09:50:25+00:00"
+  },
+  {
+   "t": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-26T08:30:25+00:00"
+  },
+  {
    "t": "Israel has no place in the world 'Putin's brain' wants to build",
    "link": "https://www.israelhayom.com/2026/12/25/israel-has-no-place-in-the-world-putins-brain-wants-to-build/",
    "fonte": "Israel Hayom",
@@ -75,25 +91,18 @@
    "data": "2026-12-25T21:45:11+00:00"
   },
   {
-   "t": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-25T20:25:48+00:00"
-  },
-  {
-   "t": "More than three decades after Rwanda’s genocide, Israeli initiative gives survivor a new home",
-   "link": "https://www.jpost.com/israel-news/article-919376",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-25T20:12:26+00:00"
-  },
-  {
    "t": "Before making demands of Israel’s new government, ask who’s blocking the drains",
    "link": "https://www.jns.org/opinion/rabbi-steven-burg/before-making-demands-of-israels-new-government-ask-whos-blocking-the-drains",
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-25T18:00:16+00:00"
+  },
+  {
+   "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
+   "link": "https://moked.it/2026/12/25/maria-mayer-modena-una-vita-per-la-cultura-ebraica/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-25T11:53:06+00:00"
   },
   {
    "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
@@ -117,11 +126,11 @@
    "data": "2026-12-24T08:00:00+00:00"
   },
   {
-   "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
-   "link": "https://www.israelhayom.com/2026/12/25/who-is-hannah-eisenkot-the-wife-of-israels-new-pm/",
-   "fonte": "Israel Hayom",
+   "t": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919392",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-25T20:00:47+00:00"
+   "data": "2026-12-26T07:51:31+00:00"
   },
   {
    "t": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
@@ -131,11 +140,11 @@
    "data": "2026-12-25T16:17:20+00:00"
   },
   {
-   "t": "Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report",
-   "link": "https://www.jpost.com/israel-news/article-919374",
-   "fonte": "The Jerusalem Post",
+   "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
+   "link": "https://www.israelhayom.com/2026/12/25/who-is-hannah-eisenkot-the-wife-of-israels-new-pm/",
+   "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-25T20:01:37+00:00"
+   "data": "2026-12-25T20:00:47+00:00"
   },
   {
    "t": "Palo Alto’s Israeli roll-up: The race to control the AI security stack",
@@ -143,6 +152,13 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-25T15:00:00+00:00"
+  },
+  {
+   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
+   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-24T09:46:50+00:00"
   },
   {
    "t": "The Hamas mole who fooled Israel and is now back in Gaza",
@@ -166,11 +182,11 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Argentina's Milei faces backlash from Iran, Hamas over pro-Israel remarks",
-   "link": "https://www.israelhayom.com/2026/12/25/argentinas-milei-faces-backlash-from-iran-hamas-over-pro-israel-remarks/",
-   "fonte": "Israel Hayom",
+   "t": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919390",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-25T19:07:38+00:00"
+   "data": "2026-12-26T07:44:09+00:00"
   },
   {
    "t": "Idf, 'demoliti 5 tunnel di Hezbollah nella zona cuscinetto nel sud del Libano'",
@@ -180,11 +196,11 @@
    "data": "2026-12-25T12:48:17+00:00"
   },
   {
-   "t": "IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919373",
-   "fonte": "The Jerusalem Post",
+   "t": "Argentina's Milei faces backlash from Iran, Hamas over pro-Israel remarks",
+   "link": "https://www.israelhayom.com/2026/12/25/argentinas-milei-faces-backlash-from-iran-hamas-over-pro-israel-remarks/",
+   "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-25T19:28:31+00:00"
+   "data": "2026-12-25T19:07:38+00:00"
   },
   {
    "t": "Three mobile medical clinics enter Gaza in coordinated aid initiative",
@@ -192,6 +208,13 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-25T14:04:54+00:00"
+  },
+  {
+   "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
+   "link": "https://moked.it/2026/12/23/eisenkot-da-trump-intesa-su-iran-confronto-aperto-su-siria-e-aiuti-militari/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-23T09:07:31+00:00"
   },
   {
    "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
@@ -215,6 +238,13 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
+   "t": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-26T06:25:46+00:00"
+  },
+  {
    "t": "Eisenkot: You can't put out a fire with one hand and fuel it with the other",
    "link": "https://www.israelhayom.com/2026/12/25/eisenkot-urges-protesters-prevent-violence-reinstates-opposition-briefings/",
    "fonte": "Israel Hayom",
@@ -222,25 +252,18 @@
    "data": "2026-12-25T15:19:23+00:00"
   },
   {
-   "t": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-25T07:24:52+00:00"
-  },
-  {
-   "t": "Over 70% of Israelis fear violent clashes between gov't supporters, opponents - poll",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919372",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-25T19:27:10+00:00"
-  },
-  {
    "t": "Katz accuses Eisenkot of thwarting planned US-Israeli attack on Iran",
    "link": "https://www.jns.org/news/israel-news/katz-accuses-eisenkot-of-thwarting-planned-us-israeli-attack-on-iran",
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-25T13:50:43+00:00"
+  },
+  {
+   "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
+   "link": "https://moked.it/2026/12/21/la-visita-del-ministro-degli-esteri-francese-tra-aperture-e-polemiche/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-21T13:21:24+00:00"
   },
   {
    "t": "Netanyahu versus his own signature: the Gaza deal revealed",

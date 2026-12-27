@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T00:49:48+00:00",
+ "aggiornato": "2026-12-27T07:15:46+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -70,7 +70,133 @@
  ],
  "notizie": [
   {
-   "t": "IDF says it struck Hezbollah chief-of-staff, killed Hamas head of Judea and Samaria military wing",
+   "t": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-27T07:02:57+00:00"
+  },
+  {
+   "t": "Hezbollah chief of staff killed in IDF strike, terror group confirms",
+   "link": "https://www.israelhayom.com/2026/12/27/hezbollah-chief-of-staff-abu-issa-killed-idf-strike-beirut/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-27T07:00:43+00:00"
+  },
+  {
+   "t": "Hezbollah confirms slaying of its chief of staff, Bilal Abu Issa",
+   "link": "https://www.jns.org/news/israel-news/hezbollah-confirms-slaying-of-its-chief-of-staff-bilal-abu-issa",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-27T06:49:50+00:00"
+  },
+  {
+   "t": "IDF strike near Beirut puts Eisenkot's freedom of military action to the test - analysis",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919434",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-27T06:03:16+00:00"
+  },
+  {
+   "t": "Israele ha ucciso Bilal Abu Issa, il capo militare di Hezbollah, e due importanti esponenti di Hamas a Gaza",
+   "link": "https://www.shalom.it/israele/israele-ha-ucciso-bilal-abu-issa-il-capo-militare-di-hezbollah-e-due-importanti-esponenti-di-hamas-a-gaza/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-27T05:31:05+00:00"
+  },
+  {
+   "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
+   "link": "https://moked.it/2026/12/25/maria-mayer-modena-una-vita-per-la-cultura-ebraica/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-25T11:53:06+00:00"
+  },
+  {
+   "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
+   "link": "https://www.ynetnews.com/article/hyjxqts11ml",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-25T06:31:07+00:00"
+  },
+  {
+   "t": "I più letti nel 2026. Urla mai sentite prima: il rapporto shock sulle violenze del 7 ottobre. «Si passavano le donne di mano in mano»",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/urla-mai-sentite-prima-il-rapporto-shock-sulle-violenze-del-7-ottobre-si-passavano-le-donne-di-mano-in-mano-2/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-24T08:00:00+00:00"
+  },
+  {
+   "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-26T23:21:31+00:00"
+  },
+  {
+   "t": "A deal with Syria that leaves its claim to the Golan Heights intact will hurt Israel",
+   "link": "https://www.israelhayom.com/2026/12/27/a-deal-with-syria-that-leaves-its-claim-to-the-golan-heights-intact-will-hurt-israel/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-27T06:58:40+00:00"
+  },
+  {
+   "t": "We can argue about Israel’s future without giving up on one another",
+   "link": "https://www.jns.org/opinion/robert-singer/we-can-argue-about-israels-future-without-giving-up-on-one-another",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-27T04:00:00+00:00"
+  },
+  {
+   "t": "New prime minister, old policy? How the world views Eisenkot's strike on Hezbollah's chief of staff",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919431",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-27T05:39:53+00:00"
+  },
+  {
+   "t": "Crosetto incontra Lieberman a Tel Aviv: sicurezza e cooperazione al centro del colloquio",
+   "link": "https://www.shalom.it/israele/crosetto-incontra-lieberman-a-tel-aviv-sicurezza-e-cooperazione-al-centro-del-colloquio/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-24T09:16:57+00:00"
+  },
+  {
+   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
+   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-24T09:46:50+00:00"
+  },
+  {
+   "t": "The Hamas mole who fooled Israel and is now back in Gaza",
+   "link": "https://www.ynetnews.com/article/hksyztizxg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-25T06:09:44+00:00"
+  },
+  {
+   "t": "Haifa, un festival per quattro tradizioni: quando la cultura diventa uno spazio condiviso",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/haifa-un-festival-per-quattro-tradizioni-quando-la-cultura-diventa-uno-spazio-condiviso/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-21T13:45:19+00:00"
+  },
+  {
+   "t": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-26T22:20:19+00:00"
+  },
+  {
+   "t": "Night of riots in Tel Aviv leaves nearly 100 arrested, 123 injured",
+   "link": "https://www.israelhayom.com/2026/12/27/night-of-riots-in-tel-aviv-leaves-nearly-100-arrested-123-injured/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-27T05:01:53+00:00"
+  },
+  {
+   "t": "IDF says it struck Hezbollah chief of staff, killed Hamas head of Judea and Samaria military wing",
    "link": "https://www.jns.org/news/israel-news/idf-says-it-struck-hezbollah-chief-of-staff-killed-hamas-head-of-judea-and-samaria-military-wing",
    "fonte": "JNS",
    "lingua": "en",
@@ -84,11 +210,39 @@
    "data": "2026-12-26T23:57:54+00:00"
   },
   {
-   "t": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
+   "link": "https://www.shalom.it/innovazione/parkinson-quanto-incide-lambiente-il-technion-guida-un-progetto-internazionale/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2026-12-23T23:50:01+00:00"
+  },
+  {
+   "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
+   "link": "https://moked.it/2026/12/23/eisenkot-da-trump-intesa-su-iran-confronto-aperto-su-siria-e-aiuti-militari/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-23T09:07:31+00:00"
+  },
+  {
+   "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
+   "link": "https://www.ynetnews.com/article/sy0gqvizqg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-25T04:03:13+00:00"
+  },
+  {
+   "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
+   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-scontri-a-tel-aviv-contro-il-governo-eisenkot-43-agenti-feriti-e-45-arresti-netanyahu-rilancia-la-protesta/",
+   "fonte": "Mosaico",
+   "lingua": "it",
+   "data": "2026-12-21T08:27:29+00:00"
+  },
+  {
+   "t": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-26T23:27:31+00:00"
+   "data": "2026-12-26T21:50:19+00:00"
   },
   {
    "t": "Israel believes Hezbollah's chief of staff eliminated in strike",
@@ -96,34 +250,6 @@
    "fonte": "Israel Hayom",
    "lingua": "en",
    "data": "2026-12-26T20:52:51+00:00"
-  },
-  {
-   "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
-   "link": "https://moked.it/2026/12/25/maria-mayer-modena-una-vita-per-la-cultura-ebraica/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-25T11:53:06+00:00"
-  },
-  {
-   "t": "Crosetto incontra Lieberman a Tel Aviv: sicurezza e cooperazione al centro del colloquio",
-   "link": "https://www.shalom.it/israele/crosetto-incontra-lieberman-a-tel-aviv-sicurezza-e-cooperazione-al-centro-del-colloquio/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-24T09:16:57+00:00"
-  },
-  {
-   "t": "I più letti nel 2026. Urla mai sentite prima: il rapporto shock sulle violenze del 7 ottobre. «Si passavano le donne di mano in mano»",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/urla-mai-sentite-prima-il-rapporto-shock-sulle-violenze-del-7-ottobre-si-passavano-le-donne-di-mano-in-mano-2/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-24T08:00:00+00:00"
-  },
-  {
-   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
-   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T08:24:19+00:00"
   },
   {
    "t": "Attack on rabbi of Western Wall 'will be dealt with firmly, to fullest extent of law,' Eisenkot says",
@@ -140,130 +266,11 @@
    "data": "2026-12-26T20:21:01+00:00"
   },
   {
-   "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-26T23:21:31+00:00"
-  },
-  {
-   "t": "Turkey tightens security around Hamas leader over elimination fears",
-   "link": "https://www.israelhayom.com/2026/12/26/turkey-tightens-security-around-hamas-leader-over-elimination-fears/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-26T20:45:00+00:00"
-  },
-  {
-   "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
-   "link": "https://moked.it/2026/12/24/crosetto-incontra-lieberman-segnali-che-lasciano-sperare/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-24T09:46:50+00:00"
-  },
-  {
-   "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
-   "link": "https://www.shalom.it/innovazione/parkinson-quanto-incide-lambiente-il-technion-guida-un-progetto-internazionale/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T23:50:01+00:00"
-  },
-  {
-   "t": "Haifa, un festival per quattro tradizioni: quando la cultura diventa uno spazio condiviso",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/haifa-un-festival-per-quattro-tradizioni-quando-la-cultura-diventa-uno-spazio-condiviso/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-21T13:45:19+00:00"
-  },
-  {
-   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
-   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T08:21:03+00:00"
-  },
-  {
-   "t": "IDF, Shin Bet targets senior Hamas terrorist in Gaza",
-   "link": "https://www.jns.org/news/israel-news/idf-shin-bet-targets-senior-hamas-terrorist-in-gaza",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-26T19:04:33+00:00"
-  },
-  {
-   "t": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919420",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-26T20:07:25+00:00"
-  },
-  {
-   "t": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-26T22:20:19+00:00"
-  },
-  {
-   "t": "Israel has no place in the world 'Putin's brain' wants to build",
-   "link": "https://www.israelhayom.com/2026/12/25/israel-has-no-place-in-the-world-putins-brain-wants-to-build/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-25T21:45:11+00:00"
-  },
-  {
-   "t": "Eisenkot da Trump, intesa su Iran, confronto su Siria e aiuti militari",
-   "link": "https://moked.it/2026/12/23/eisenkot-da-trump-intesa-su-iran-confronto-aperto-su-siria-e-aiuti-militari/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-23T09:07:31+00:00"
-  },
-  {
    "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
    "link": "https://www.shalom.it/italia/lambasciatore-haiat-a-la-stampa-la-pace-e-possibile-ma-serve-fiducia/",
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-23T12:45:38+00:00"
-  },
-  {
-   "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-scontri-a-tel-aviv-contro-il-governo-eisenkot-43-agenti-feriti-e-45-arresti-netanyahu-rilancia-la-protesta/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-21T08:27:29+00:00"
-  },
-  {
-   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
-   "link": "https://www.ynetnews.com/article/hjriskdzxg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-22T05:25:31+00:00"
-  },
-  {
-   "t": "Former Defense Minister Gallant: Eisenkot government sponsoring Islamic Movement Negev grab",
-   "link": "https://www.jns.org/news/israel-news/former-defense-minister-gallant-eisenkot-government-sponsoring-islamic-movement-negev-grab",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-26T18:46:33+00:00"
-  },
-  {
-   "t": "IDF kills senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919418",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2026-12-26T18:57:34+00:00"
-  },
-  {
-   "t": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-26T21:50:19+00:00"
-  },
-  {
-   "t": "Who is Hannah Eisenkot, the US-born wife of Israel's new PM?",
-   "link": "https://www.israelhayom.com/2026/12/25/who-is-hannah-eisenkot-the-wife-of-israels-new-pm/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-25T20:00:47+00:00"
   },
   {
    "t": "La visita del ministro degli esteri francese tra aperture e polemiche",
@@ -273,18 +280,11 @@
    "data": "2026-12-21T13:21:24+00:00"
   },
   {
-   "t": "Il primo incontro fra Trump e Eisenkot",
-   "link": "https://www.shalom.it/israele/il-primo-incontro-fra-trump-e-eisenkot/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-23T08:31:32+00:00"
-  },
-  {
-   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
-   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
+   "t": "Netanyahu versus his own signature: the Gaza deal revealed",
+   "link": "https://www.ynetnews.com/article/s1bgdhib7g",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-22T04:55:01+00:00"
+   "data": "2026-12-25T01:38:52+00:00"
   }
  ]
 }

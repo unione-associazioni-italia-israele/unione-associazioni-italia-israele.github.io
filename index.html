@@ -17,8 +17,8 @@ h1,h2,h3{margin:0 0 .45em;font-weight:700;letter-spacing:-.035em;line-height:1.0
 h1{font-size:clamp(42px,7.2vw,96px);font-weight:800}
 h2{font-size:clamp(32px,4.4vw,58px)}
 h3{font-size:22px;letter-spacing:-.02em;line-height:1.15}
-p{margin:0 0 1em;max-width:62ch}
-.w{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+p{margin:0 0 1em;max-width:52ch}
+.w{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
 .band{padding-block:clamp(56px,8vw,120px)}
 .mute{color:var(--mute)}
 .small{font-size:14px;color:var(--mute)}
@@ -57,7 +57,7 @@ nav.menu a[aria-current]{color:#fff;background:#ffffff12}
 .barra .bt{min-height:42px;padding:0 18px;font-size:14.5px}
 #apri{display:none}
 nav.menu a.mob{display:none}
-@media(max-width:1120px){nav.menu{display:none;position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}nav.menu a{padding:13px 14px;font-size:16px}#apri{display:inline-flex}}
+@media(max-width:1120px){nav.menu{display:none;position:absolute;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}nav.menu a{padding:13px 14px;font-size:16px}#apri{display:inline-flex}}
 @media(max-width:600px){.barra .bt.gh:not(#apri),.marchio span{display:none}nav.menu a.mob{display:flex}}
 
 section[data-v]{display:none}section[data-v].vista{display:block}
@@ -242,7 +242,7 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .cs-az a,.cs-az button{font:600 13.5px var(--f);padding:8px 14px;border:1px solid var(--line2);border-radius:999px;background:none;color:inherit;text-decoration:none;cursor:pointer}
 .cs-az a:hover,.cs-az button:hover{background:#ffffff10}
 .cs-az .so{border-color:#3d7bff;color:#cfe0ff}
-.cs-corpo p{color:#c6cde3;font-size:15.5px;line-height:1.65;max-width:72ch}
+.cs-corpo p{color:#c6cde3;font-size:15.5px;line-height:1.65;max-width:52ch}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
 .kit figure{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--p1)}
 .kit .lg{height:190px;display:flex;align-items:center;justify-content:center;gap:14px;background:#070a14}
@@ -363,6 +363,7 @@ a.ev:hover{border-color:#ff5a6a99;transform:translateY(-2px)}
 .mini .nav2 a{text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:500;font-size:14.5px;color:#f3dfe3}
 .mini .nav2 a:hover{background:#ffffff14}
 .mini .nav2 a:first-child{font-weight:700;font-size:18px;margin-right:auto;padding-left:0;color:#fff}
+@media(min-width:601px){.mini .nav2{padding-left:152px}}
 .mini h1{font-size:clamp(56px,11vw,150px);letter-spacing:-.06em;line-height:.9}
 .mar{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
 .mar .pre{font-size:clamp(18px,2vw,26px);color:#f3dfe3;margin:22px 0 6px}
@@ -518,7 +519,7 @@ th{font-size:13px;color:var(--mute);font-weight:500}
   nav.menu .ind.on{opacity:1}
 }
 @media(max-width:1440px){.marchio span{display:none}}
-@media(max-width:1240px){nav.menu{display:none;position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}#apri{display:inline-flex}nav.menu a{padding:12px 14px;font-size:16px}nav.menu a[aria-current]{background:linear-gradient(180deg,#3d7bff40,#3d7bff18);box-shadow:inset 0 0 0 1px #9cbcff55}nav.menu .ind{display:none}nav.menu.su{background:#0a0f1e;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(max-width:1240px){nav.menu{display:none;position:absolute;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);top:84px;background:#0a0f1ef2;backdrop-filter:blur(18px);flex-direction:column;padding:10px;border:1px solid var(--line);border-radius:18px}nav.menu.su{display:flex}#apri{display:inline-flex}nav.menu a{padding:12px 14px;font-size:16px}nav.menu a[aria-current]{background:linear-gradient(180deg,#3d7bff40,#3d7bff18);box-shadow:inset 0 0 0 1px #9cbcff55}nav.menu .ind{display:none}nav.menu.su{background:#0a0f1e;backdrop-filter:none;-webkit-backdrop-filter:none}}
 @media (prefers-reduced-motion:reduce){.rr>span,nav.menu .ind{transition:none}}
 
 /* pagina d'ingresso */
@@ -599,6 +600,54 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
   .ult-nastro .it{font-size:13.5px;padding:0 22px}
   .sch-ev a,.sala-tab button{padding:7px 12px;font-size:13.5px}
 }
+/* pagina Contatti */
+.recapiti{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rec{position:relative;display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,var(--p2),var(--p1));transition:border-color .25s,box-shadow .25s,transform .25s}
+.rec:hover{border-color:#9cbcff66;transform:translateY(-2px)}
+.rec.su{border-color:#9cbcff80;box-shadow:0 0 34px -8px #3d7bff99,inset 0 0 40px -18px #3d7bff}
+.rec::after{content:"";position:absolute;left:24px;right:24px;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,#fff,transparent);box-shadow:0 0 14px 2px #3d7bff;opacity:0;transform:scaleX(.3);transition:opacity .3s,transform .4s}
+.rec.su::after{opacity:1;transform:none}
+.rec-i{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;border:1px solid #9cbcff40;background:#3d7bff1f;color:var(--blu2);margin-bottom:22px}
+.rec-i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rec h2{font-size:22px;letter-spacing:-.02em;line-height:1.15;margin:0 0 8px}
+.rec button{all:unset;cursor:pointer}.rec button::before{content:"";position:absolute;inset:0;border-radius:22px}
+.rec button:focus-visible::before{outline:2px solid var(--blu2);outline-offset:3px}
+.rec p{color:#b8c2de;font-size:15px;line-height:1.5;margin:0 0 20px}
+.rec a{position:relative;margin-top:auto;align-self:flex-start;color:var(--blu2);font-weight:500;font-size:15.5px;text-decoration:none;padding:4px 0}.rec a:hover{text-decoration:underline;text-underline-offset:4px}
+.scrivi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto 1fr;column-gap:clamp(28px,5vw,72px);padding-block:clamp(48px,6vw,88px);scroll-margin-top:20px}
+.scrivi h2{font-size:clamp(30px,3.4vw,46px)}
+.scrivi .contatti{margin-top:12px}.scrivi .contatti dl div{grid-template-columns:110px minmax(0,1fr)}
+.scrivi .contatti a{text-decoration-color:#9cbcff66;text-underline-offset:4px}
+.scrivi-s{align-self:end;padding-top:36px}.scrivi-s h3{margin-bottom:6px}
+.segui-r a{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:color .2s}
+.segui-r a:last-child{border:0;padding-bottom:0}
+.segui-r a:hover{color:var(--blu2)}
+.segui-r svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;flex:none}
+.segui-r span{flex:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px}.segui-r b{font-weight:600}.segui-r small{color:var(--mute);font-size:14.5px}
+.capo-c{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:20px;padding-block:clamp(10px,1.5vw,24px) clamp(20px,2vw,32px)}
+.capo-c h1{font-size:clamp(44px,6.4vw,92px)}.capo-c p{margin-bottom:0;max-width:44ch}
+#reteC{display:block;width:100%;height:clamp(420px,42vw,580px)}
+#formCont{grid-column:2;grid-row:1/3;position:relative;border-color:transparent;background:radial-gradient(90% 60% at 80% 0%,#3d7bff2e,transparent 70%) padding-box,linear-gradient(var(--p1),var(--p1)) padding-box,linear-gradient(200deg,#9cbcff,#3d7bff66 30%,#ffffff14 65%,#3d7bff55) border-box;box-shadow:0 30px 90px -40px #3d7bffcc;display:flex;flex-direction:column;gap:18px}
+#formCont .bt{align-self:flex-start}
+.coppia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cresce{flex:1;display:flex;flex-direction:column}.cresce textarea{flex:1;min-height:150px;resize:vertical}
+.verso{display:flex;gap:14px;align-items:baseline;max-width:none;margin:0;padding-bottom:16px;border-bottom:1px solid var(--line);color:var(--mute)}
+.verso b{color:#fff;font-size:18px;font-weight:600}
+.consenso{display:flex;gap:12px;align-items:flex-start;margin:0;color:#c6cde3;font-weight:400;font-size:15px;line-height:1.45;cursor:pointer}
+.consenso input{appearance:none;-webkit-appearance:none;width:24px;height:24px;min-height:0;padding:0;flex:none;margin:0;border-radius:7px;background:#ffffff0d center/16px no-repeat;cursor:pointer}
+.consenso input:checked{border-color:var(--blu);background-color:var(--blu);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+#cArg{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239cbcff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}
+.inf{margin:8px 0 0 34px;font-size:14px;color:var(--mute)}.inf summary{cursor:pointer;padding:4px 0;color:var(--blu2)}.inf p{margin:6px 0 0}
+.err{color:#ff9dab;font-size:13.5px}.err:not(:empty){display:block;margin-top:6px}
+#formCont [aria-invalid=true]{border-color:var(--acc)}
+.vicina{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;padding:clamp(22px,3vw,38px);border:1px solid #3d7bff55;border-radius:24px;background:radial-gradient(60% 140% at 100% 0%,#3d7bff40,transparent 65%),var(--p1)}
+.vicina h2{font-size:clamp(24px,2.5vw,34px);margin:0 0 8px}.vicina p{margin:0;color:#b8c2de}
+main:has([data-v="contatti"].vista)~footer .segui{display:none}
+@media(max-width:1000px){.recapiti{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.scrivi{grid-template-columns:minmax(0,1fr);grid-template-rows:none}#formCont{grid-column:1;grid-row:auto;margin-top:26px;order:1}.scrivi-s{order:2}.capo-c{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:26px}#reteC{height:clamp(290px,60vw,460px)}}
+@media(max-width:600px){.recapiti{gap:10px}.rec{padding:14px;border-radius:16px}.rec-i{width:38px;height:38px;border-radius:11px;margin-bottom:12px}.rec-i svg{width:20px;height:20px}.rec h2{font-size:17px}.rec p{font-size:13.5px;margin-bottom:10px}.rec a{font-size:13.5px}.rec::after{left:14px;right:14px}.coppia{grid-template-columns:minmax(0,1fr);gap:14px}.scrivi .contatti dl div{gap:2px}.vicina .bt{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.rec,.rec::after{transition:none}.rec:hover{transform:none}}
+@media(min-width:901px){.tappe,.organi{grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <link rel="preload" href="mappa.json" as="fetch" crossorigin>
@@ -898,32 +947,43 @@ footer .coda .soc{display:flex;gap:14px;font:600 11px "Geist Mono",ui-monospace,
 
 <!-- CONTATTI -->
 <section data-v="contatti">
-  <div class="w capo"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Contatti</h1><p>I recapiti dell'Unione. Per le associazioni del territorio, usa la mappa: ogni scheda ha i propri recapiti.</p></div>
-  <div class="w due" style="padding-bottom:40px;align-items:stretch">
-    <div class="pan contatti" style="display:flex;flex-direction:column">
-      <dl>
-        <div><dt>Sede legale</dt><dd>Via Bonaini 10, 57126 Livorno (LI)</dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:info@uaii.it">info@uaii.it</a></dd></div>
+  <div class="w capo capo-c"><div class="capo-t"><span class="chip"><i></i>Contatti</span><h1 style="margin-top:20px">Parla con <span class="grad">l'Unione.</span></h1><p>Una domanda, una proposta, un'iniziativa da costruire insieme: scegli a chi scrivere e ti rispondiamo di persona.</p></div>
+    <canvas id="reteC" role="img" aria-label="L'Italia disegnata a punti di luce: le città delle associazioni sono collegate alla sede dell'Unione, a Livorno"></canvas></div>
+  <div class="w">
+    <div class="recapiti" role="group" aria-label="A chi vuoi scrivere">
+      <article class="rec su"><div class="rec-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></div><h2><button type="button" data-arg="Informazioni" aria-pressed="true">Informazioni</button></h2><p>Domande, proposte di collaborazione, iniziative nazionali.</p><a href="mailto:info@uaii.it">info@uaii.it</a></article>
+      <article class="rec"><div class="rec-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.8 7.8L6.2 15.7M13.2 7.8l4.6 7.9M7.5 18h9"/></svg></div><h2><button type="button" data-arg="Affiliazioni" aria-pressed="false">Affiliazioni</button></h2><p>Per le associazioni: adesione all'Unione, quote, documenti.</p><a href="mailto:segreteria@uaii.it">segreteria@uaii.it</a></article>
+      <article class="rec"><div class="rec-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7.5 8.5h6M7.5 12h6M7.5 15.5h4"/></svg></div><h2><button type="button" data-arg="Stampa" aria-pressed="false">Stampa</button></h2><p>Giornalisti e redazioni: interviste, comunicati, accrediti.</p><a href="mailto:stampa@uaii.it">stampa@uaii.it</a></article>
+      <article class="rec"><div class="rec-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5.5c0 4.5-3.3 8.3-8 9.5-4.7-1.2-8-5-8-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg></div><h2><button type="button" data-arg="Privacy" aria-pressed="false">Privacy</button></h2><p>Richieste sui tuoi dati personali.</p><a href="mailto:info@uaii.it">info@uaii.it</a></article>
+    </div>
+  </div>
+  <div class="w scrivi">
+    <div class="scrivi-t">
+      <h2>Mandaci un messaggio</h2>
+      <p class="mute">Arriva alla casella dell'ufficio che hai scelto. La risposta ti raggiunge all'indirizzo email che ci lasci.</p>
+      <div class="contatti"><dl>
+        <div><dt>Sede legale</dt><dd><a href="https://www.openstreetmap.org/search?query=Via%20Bonaini%2010%2C%20Livorno" target="_blank" rel="noopener">Via Bonaini 10, 57126 Livorno</a></dd></div>
         <div><dt>PEC</dt><dd><a href="mailto:uaii@recapitopec.it">uaii@recapitopec.it</a></dd></div>
-        <div><dt>Telefono</dt><dd class="dai">[telefono da inserire]</dd></div>
-      </dl>
-      <p class="small" style="margin:14px 0 0">Telefono in attesa dall'Unione.</p>
-      <div style="margin-top:auto;padding-top:28px">
-        <h3 style="margin:0 0 8px">Le associazioni sul territorio</h3>
-        <p class="small" style="margin:0 0 16px">Per iniziative locali, iscrizioni e incontri rivolgiti direttamente all'associazione della tua città.</p>
-        <a class="bt gh" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a>
+        <div><dt>Telefono</dt><dd class="dai">[da inserire]</dd></div>
+      </dl></div>
+    </div>
+    <div class="scrivi-s"><h3>Seguici</h3><div class="segui-r"></div></div>
+    <form class="pan modulo" id="formCont" novalidate>
+      <p class="verso" aria-live="polite"><span>A</span><b id="cVerso">info@uaii.it</b></p>
+      <div class="coppia">
+        <div><label for="cNome">Nome e cognome</label><input id="cNome" maxlength="100" autocomplete="name" aria-describedby="eNome"><small class="err" id="eNome"></small></div>
+        <div><label for="cMail">Email</label><input id="cMail" type="email" maxlength="150" autocomplete="email" aria-describedby="eMail"><small class="err" id="eMail"></small></div>
       </div>
-    </div>
-    <div class="pan">
-      <h3>Scrivici</h3>
-      <form class="modulo" id="formCont">
-        <div><label for="cNome">Nome e cognome</label><input id="cNome" required autocomplete="name"></div>
-        <div><label for="cMail">Email</label><input id="cMail" type="email" required autocomplete="email"></div>
-        <div><label for="cMsg">Messaggio</label><textarea id="cMsg" rows="5" required></textarea></div>
-        <button class="bt acc" style="justify-self:start">Invia <span class="fr">→</span></button>
-        <div class="esito" id="esitoCont" hidden></div>
-      </form>
-    </div>
+      <div><label for="cArg">Argomento</label><select id="cArg"><option>Informazioni</option><option>Affiliazioni</option><option>Eventi e iniziative</option><option>Stampa</option><option>Privacy</option><option>Altro</option></select></div>
+      <div class="cresce"><label for="cMsg">Messaggio</label><textarea id="cMsg" rows="6" maxlength="5000" aria-describedby="eMsg"></textarea><small class="err" id="eMsg"></small></div>
+      <div><label class="consenso" for="cOk"><input type="checkbox" id="cOk" aria-describedby="eOk"><span>Acconsento al trattamento dei miei dati per ricevere una risposta.</span></label><small class="err" id="eOk"></small>
+        <details class="inf"><summary>Come usiamo i tuoi dati</summary><p>Titolare del trattamento è l'Unione Associazioni Italia Israele APS, Via Bonaini 10, Livorno. Nome, email e messaggio servono solo a risponderti. Per vederli, correggerli o farli cancellare scrivi a info@uaii.it.</p></details></div>
+      <button class="bt blu">Invia il messaggio <span class="fr">→</span></button>
+      <div class="esito" id="esitoCont" role="status" hidden></div>
+    </form>
+  </div>
+  <div class="w" style="padding-bottom:clamp(48px,7vw,100px)">
+    <div class="vicina"><div><h2>Cerchi un'associazione vicino a te?</h2><p>Per incontri, iscrizioni e iniziative locali scrivi direttamente a quella della tua città.</p></div><a class="bt" href="#associazioni">Trova l'associazione più vicina <span class="fr">→</span></a></div>
   </div>
 </section>
 
@@ -1042,12 +1102,12 @@ const ASS=[["Torino","Piemonte","Nord",1],["Piemonte","Piemonte","Nord",1],["Ast
 const TAPPE=[["Latina","20","gen",150,62],["Grosseto","21","gen",120,48],["Parma","22","gen",180,95],["Torino","23","gen",250,131],["Savona","24","gen",120,40,"18:30","Sala Caduti di Nassirya, Palazzo Nervi, via Sormano 12"],["Alessandria","25","gen",150,104],["Asti","26","gen",120,37]];
 const EV=[["15","gen","Alessandria","Giorno della Memoria: incontro con le scuole","In presenza",0],["20","gen","7 città","Oltre il confine: il tour di Maryam","20–26 gennaio",1,"#maryam"],["6","","tappe · 2027","La legge contro l'antisemitismo in tour","Date da definire",1,"#tour-legge"],["21","gen","Online","Israele oggi: ciclo di conversazioni","Online",0],["27","gen","Roma","Giorno della Memoria: cerimonia nazionale","In presenza",1],["14","feb","Roma","Assemblea delle associazioni","Riservato",1],["14","mag","Milano","Anniversario dell'indipendenza d'Israele","In presenza",0]];
 const NOT=[["10 dic 2026","Unione","Nasce la nuova piattaforma dell'Unione","Un unico punto d'accesso per tutte le associazioni affiliate, con area riservata, eventi e donazioni."],["5 dic 2026","Alessandria","Hanukkah in città: il programma","Serate con musica, letture e accensione delle candele."],["28 nov 2026","Unione","Il calendario delle iniziative nazionali 2027","Le date principali dell'anno e le tappe del tour di Maryam."]];
-const SOC=[["Facebook",'<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2.5H7.5v4H10V21h4v-6.5h3l.5-4H14V8.6c0-.3.3-.6.6-.6z"/>'],["Instagram",'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>'],["WhatsApp",'<path d="M20.5 11.7a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.4a8.5 8.5 0 1 1 15.7-4.4z"/>'],["YouTube",'<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>'],["X",'<path d="M4 4l16 16M20 4L4 20"/>']];
+const SOC=[["Facebook",'<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2.5H7.5v4H10V21h4v-6.5h3l.5-4H14V8.6c0-.3.3-.6.6-.6z"/>'],["Instagram",'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>'],["WhatsApp",'<path d="M20.5 11.7a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.4a8.5 8.5 0 1 1 15.7-4.4z"/>'],["YouTube",'<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>'],["X",'<path transform="translate(2.4 2.4) scale(.8)" fill="currentColor" stroke="none" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>']];
 const UNI=[[0,"https://www.facebook.com/unioneassociazioniitaliaisraele"],[1,"https://www.instagram.com/uaii.unione.associaz.ita.il"],[4,"https://x.com/UAItaliaIsraele"]];
 const ic=i=>`<svg viewBox="0 0 24 24" aria-hidden="true">${SOC[i][1]}</svg>`;
 const HANDLE=["unioneassociazioniitaliaisraele","uaii.unione.associaz.ita.il","","","@UAItaliaIsraele"];
 const seguiHTML=()=>UNI.map(([i,u])=>`<a href="${u}" target="_blank" rel="noopener">${ic(i)}<span><b>${SOC[i][0]}</b><small>${HANDLE[i]}</small></span></a>`).join("");
-$$(".segui-l").forEach(e=>e.innerHTML=seguiHTML());
+$$(".segui-l,.segui-r").forEach(e=>e.innerHTML=seguiHTML());
 
 /* rete di luce: il Mediterraneo in filigrana, l'Italia e Israele a punti, collegamenti stabili percorsi da impulsi tenui */
 const cv=$("#rete"),cx=cv.getContext("2d"),eroe=$(".eroe");
@@ -1407,7 +1467,48 @@ const soDisegna=()=>{const c=COM[+$("#soSorg").value];quadro($("#soIG"),c);quadr
 $("#soSorg").addEventListener("change",soDisegna);LOGO.onload=soDisegna;document.fonts?.ready.then(soDisegna);soDisegna();
 $("#soCanali").addEventListener("click",e=>{const b=e.target.closest("[data-ct]");if(b)copia($("#soT"+b.dataset.ct).value,b)});
 $$("[data-scarica]").forEach(b=>b.addEventListener("click",()=>{const a=document.createElement("a");a.download=`uaii-${COM[+$("#soSorg").value].id}-${b.dataset.scarica=="soIG"?"instagram":"facebook"}.png`;a.href=$("#"+b.dataset.scarica).toDataURL("image/png");a.click()}));
-$("#formCont").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoCont");o.hidden=false;o.textContent="Dimostrazione: nella versione definitiva il messaggio arriva alla segreteria dell'Unione."});
+/* Contatti: la scheda scelta e l'argomento del modulo restano allineati e indicano la casella di arrivo */
+const CASELLE={Informazioni:"info@uaii.it",Affiliazioni:"segreteria@uaii.it",Stampa:"stampa@uaii.it",Privacy:"info@uaii.it"};
+const argomento=a=>{$("#cArg").value=a;$("#cVerso").textContent=CASELLE[a]||"info@uaii.it";
+  $$(".rec").forEach(r=>{const b=r.querySelector("button"),su=b.dataset.arg==a;r.classList.toggle("su",su);b.setAttribute("aria-pressed",su)})};
+$$(".rec button").forEach(b=>b.addEventListener("click",()=>{argomento(b.dataset.arg);const f=$("#formCont"),y=f.getBoundingClientRect().top+scrollY-(innerWidth>600?150:96);
+  scrollTo({top:y,behavior:RIDOTTO?"auto":"smooth"});$("#cNome").focus({preventScroll:true})}));
+$("#cArg").addEventListener("change",e=>argomento(e.target.value));
+/* Rete delle associazioni attorno alla sede: luci lente, solo dentro l'Italia */
+{const cv=$("#reteC"),cx=cv.getContext("2d"),SEDE="Livorno";let M=null,W=0,H=0,k=1,ox=0,oy=0,fondo=null,imp=[],pros=0,onda=-1e9,viva=false,visibile=false;
+const caso=(a,b)=>a+Math.random()*(b-a);
+const P=c=>[M.C[c][0]*k+ox,M.C[c][1]*k+oy],altre=ASS.map(a=>a[0]).filter(c=>c!=SEDE);
+const arco=c=>{const a=P(c),b=P(SEDE),dx=b[0]-a[0],dy=b[1]-a[1],v=dx>0?-.22:.22;return[a,[(a[0]+b[0])/2-dy*v,(a[1]+b[1])/2+dx*v],b]};
+const su=([a,c,b],t)=>{const u=1-t;return[u*u*a[0]+2*u*t*c[0]+t*t*b[0],u*u*a[1]+2*u*t*c[1]+t*t*b[1]]};
+const alone=(x,y,R,a)=>{const g=cx.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,`rgba(235,242,255,${a})`);g.addColorStop(.35,`rgba(120,165,255,${a*.45})`);g.addColorStop(1,"rgba(61,123,255,0)");cx.fillStyle=g;cx.beginPath();cx.arc(x,y,R,0,7);cx.fill()};
+const misura=()=>{const r=cv.getBoundingClientRect();if(!M||!r.width)return;const d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+  k=Math.min((W-16)/408,(H-16)/467);ox=(W-408*k)/2-307*k+(innerWidth>860?(W-408*k)/2-8:0);oy=(H-467*k)/2-21*k;
+  fondo=document.createElement("canvas");fondo.width=cv.width;fondo.height=cv.height;const f=fondo.getContext("2d");f.scale(d,d);
+  const s=P(SEDE),R=1.75*k;
+  for(let i=0;i<M.DI.length;i+=2){const x=M.DI[i]*k+ox,y=M.DI[i+1]*k+oy,v=Math.max(.32,1-Math.hypot(x-s[0],y-s[1])/(330*k));f.fillStyle=`rgba(${Math.round(90+120*v)},${Math.round(140+80*v)},255,${.35+.6*v})`;f.beginPath();f.arc(x,y,R,0,7);f.fill()}
+  cx.setTransform(d,0,0,d,0,0)};
+const disegna=now=>{cx.clearRect(0,0,W,H);const s=P(SEDE);
+  const A=Math.min(200*k,s[0],s[1]),h=cx.createRadialGradient(...s,0,...s,A);h.addColorStop(0,"rgba(61,123,255,.3)");h.addColorStop(1,"rgba(61,123,255,0)");cx.fillStyle=h;cx.beginPath();cx.arc(...s,A,0,7);cx.fill();
+  cx.drawImage(fondo,0,0,W,H);const w=Math.max(0,1-(now-onda)/1800);
+  for(const c of altre){const [a,q,b]=arco(c),g=cx.createLinearGradient(...a,...b);g.addColorStop(0,`rgba(156,188,255,${.35+.4*w})`);g.addColorStop(1,`rgba(255,255,255,${.65+.35*w})`);cx.strokeStyle=g;cx.lineWidth=1.2+w;cx.beginPath();cx.moveTo(...a);cx.quadraticCurveTo(...q,...b);cx.stroke()}
+  imp=imp.filter(p=>now-p.t<p.d);for(const p of imp){const q=Math.max(0,(now-p.t)/p.d),e=q<.5?2*q*q:1-(2-2*q)**2/2;alone(...su(arco(p.c),p.r?1-e:e),9+2*k,Math.sin(Math.PI*q))}
+  altre.forEach((c,i)=>{const [x,y]=P(c);alone(x,y,8,.35+.2*Math.sin(now/1300+i));cx.fillStyle="#fff";cx.beginPath();cx.arc(x,y,2.6,0,7);cx.fill()});
+  alone(...s,26,.75+.15*Math.sin(now/1100));cx.fillStyle="#fff";cx.beginPath();cx.arc(...s,5,0,7);cx.fill();
+  cx.strokeStyle=`rgba(156,188,255,${.55+.45*w})`;cx.lineWidth=1.5;cx.beginPath();cx.arc(...s,12+w*6,0,7);cx.stroke();
+  /* etichetta della sede, in mare a sinistra */
+  cx.font="600 15px Geist,system-ui,sans-serif";cx.textAlign="right";cx.fillStyle="#fff";cx.fillText("Livorno",s[0]-24,s[1]+24);cx.font="400 13px Geist,system-ui,sans-serif";cx.fillStyle="#b8c2de";cx.fillText("sede dell'Unione",s[0]-24,s[1]+42)};
+const giro=now=>{if(!visibile){viva=false;return}if(now>pros){imp.push({c:altre[Math.floor(Math.random()*altre.length)],t:now,d:caso(2200,3600),r:Math.random()<.5});pros=now+caso(350,900)}disegna(now);requestAnimationFrame(giro)};
+const parti=()=>{if(!M||!W)return;if(RIDOTTO)return disegna(0);if(!viva&&visibile){viva=true;requestAnimationFrame(giro)}};
+new IntersectionObserver(e=>{visibile=e[e.length-1].isIntersecting;parti()}).observe(cv);
+new ResizeObserver(()=>{misura();parti()}).observe(cv);
+fetch("mappa.json").then(r=>r.json()).then(m=>{M=m;misura();parti()}).catch(()=>{cv.hidden=true});
+$$(".rec").forEach(r=>r.addEventListener("mouseenter",()=>{if(!RIDOTTO)onda=performance.now()}))}
+const REGOLE=[["cNome","eNome",e=>e.value.trim()?"":"Scrivi il tuo nome."],["cMail","eMail",e=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e.value.trim())?"":"Controlla l'indirizzo: ci serve per risponderti."],["cMsg","eMsg",e=>e.value.trim().length>4?"":"Scrivi il messaggio."],["cOk","eOk",e=>e.checked?"":"Serve il consenso per poterti rispondere."]];
+const regola=([c,o,f])=>{const e=$("#"+c),m=f(e);$("#"+o).textContent=m;m?e.setAttribute("aria-invalid","true"):e.removeAttribute("aria-invalid");return !m};
+REGOLE.forEach(r=>$("#"+r[0]).addEventListener("input",()=>{if($("#"+r[1]).textContent)regola(r)}));
+$("#formCont").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoCont"),ko=REGOLE.filter(r=>!regola(r));o.hidden=true;
+  if(ko.length){$("#"+ko[0][0]).focus();return}
+  o.hidden=false;o.textContent="Bozza: il modulo è compilato bene, ma l'invio non è ancora collegato. Nessun messaggio è partito."});
 $("#formDati").addEventListener("submit",e=>{e.preventDefault();const o=$("#esitoDati");o.hidden=false;o.textContent="Dimostrazione: nella versione definitiva i dati vanno nel database dell'Unione."});
 
 /* menu e viste */

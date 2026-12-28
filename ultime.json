@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T23:55:30+00:00",
+ "aggiornato": "2026-12-28T06:34:07+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -70,11 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919537",
+   "t": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-28T06:23:52+00:00"
+  },
+  {
+   "t": "'The stars aligned': Israel's surge in eliminations explained",
+   "link": "https://www.israelhayom.com/2026/12/28/hezbollah-chief-of-staff-eliminations-continue-new-government/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-28T06:15:18+00:00"
+  },
+  {
+   "t": "Israel to delay Spanish ambassador's return until Sánchez leaves office, Feijóo takes power",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919547",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-27T23:36:39+00:00"
+   "data": "2026-12-28T05:58:48+00:00"
   },
   {
    "t": "Major media outlets ignore foiled ‘complex’ West Bank terror plot",
@@ -82,20 +96,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-27T23:00:00+00:00"
-  },
-  {
-   "t": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-27T19:41:39+00:00"
-  },
-  {
-   "t": "Hezbollah is cornered, that could make it more dangerous",
-   "link": "https://www.israelhayom.com/2026/12/27/hezbollah-is-cornered-that-could-make-it-more-dangerous/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-27T17:44:18+00:00"
   },
   {
    "t": "Israele ha ucciso Bilal Abu Issa, il capo militare di Hezbollah, e due importanti esponenti di Hamas a Gaza",
@@ -112,13 +112,6 @@
    "data": "2026-12-25T11:53:06+00:00"
   },
   {
-   "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
-   "link": "https://www.ynetnews.com/article/hyjxqts11ml",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-25T06:31:07+00:00"
-  },
-  {
    "t": "I più letti nel 2026. Urla mai sentite prima: il rapporto shock sulle violenze del 7 ottobre. «Si passavano le donne di mano in mano»",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/urla-mai-sentite-prima-il-rapporto-shock-sulle-violenze-del-7-ottobre-si-passavano-le-donne-di-mano-in-mano-2/",
    "fonte": "Mosaico",
@@ -126,18 +119,11 @@
    "data": "2026-12-24T08:00:00+00:00"
   },
   {
-   "t": "Modi'in Illit yeshiva students suspected in assault on Arab bus driver arrested in southern Israel",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919534",
-   "fonte": "The Jerusalem Post",
+   "t": "How three years of war rewrote the rulebook for IDF combat engineers",
+   "link": "https://www.ynetnews.com/article/hyfja5wz7l",
+   "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-27T22:57:18+00:00"
-  },
-  {
-   "t": "Diaspora affairs minister hopes to bring a million on aliyah over next decade",
-   "link": "https://www.jns.org/news/israel-news/diaspora-affairs-minister-hopes-to-bring-a-million-on-aliyah-over-next-decade",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-27T20:07:01+00:00"
+   "data": "2026-12-22T08:24:19+00:00"
   },
   {
    "t": "La piazza di Netanyahu infiamma Tel Aviv, scontri e feriti",
@@ -147,11 +133,25 @@
    "data": "2026-12-27T18:37:30+00:00"
   },
   {
-   "t": "Eisenkot taps Daniel Hagari as Israel's national spokesperson",
-   "link": "https://www.israelhayom.com/2026/12/27/eisenkot-taps-daniel-hagari-as-israels-national-spokesperson/",
+   "t": "Hezbollah is cornered, that could make it more dangerous",
+   "link": "https://www.israelhayom.com/2026/12/27/hezbollah-is-cornered-that-could-make-it-more-dangerous/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-27T17:21:16+00:00"
+   "data": "2026-12-27T17:44:18+00:00"
+  },
+  {
+   "t": "Fleetwood Mac tribute show to celebrate 50 years since the release of ‘Rumours’ in Israel",
+   "link": "https://www.jpost.com/israel-news/culture/article-919544",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-28T03:28:10+00:00"
+  },
+  {
+   "t": "Diaspora affairs minister hopes to bring a million on aliyah over next decade",
+   "link": "https://www.jns.org/news/israel-news/diaspora-affairs-minister-hopes-to-bring-a-million-on-aliyah-over-next-decade",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-27T20:07:01+00:00"
   },
   {
    "t": "Crosetto incontra Lieberman a Tel Aviv: sicurezza e cooperazione al centro del colloquio",
@@ -168,13 +168,6 @@
    "data": "2026-12-24T09:46:50+00:00"
   },
   {
-   "t": "The Hamas mole who fooled Israel and is now back in Gaza",
-   "link": "https://www.ynetnews.com/article/hksyztizxg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-25T06:09:44+00:00"
-  },
-  {
    "t": "Haifa, un festival per quattro tradizioni: quando la cultura diventa uno spazio condiviso",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/haifa-un-festival-per-quattro-tradizioni-quando-la-cultura-diventa-uno-spazio-condiviso/",
    "fonte": "Mosaico",
@@ -182,18 +175,11 @@
    "data": "2026-12-21T13:45:19+00:00"
   },
   {
-   "t": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
-   "fonte": "The Jerusalem Post",
+   "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
+   "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
+   "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-27T22:47:44+00:00"
-  },
-  {
-   "t": "IDF reservist indicted, allegedly made money on Polymarket betting on Iran war",
-   "link": "https://www.jns.org/news/israel-news/idf-reservist-indicted-allegedly-made-money-on-polymarket-betting-on-iran-war",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-27T19:39:08+00:00"
+   "data": "2026-12-22T08:21:03+00:00"
   },
   {
    "t": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
@@ -203,11 +189,25 @@
    "data": "2026-12-27T18:12:36+00:00"
   },
   {
-   "t": "Hezbollah faces four options after Israel eliminated its chief of staff",
-   "link": "https://www.israelhayom.com/2026/12/27/hezbollah-faces-four-options-after-israel-eliminated-its-chief-of-staff/",
+   "t": "Eisenkot taps Daniel Hagari as Israel's national spokesperson",
+   "link": "https://www.israelhayom.com/2026/12/27/eisenkot-taps-daniel-hagari-as-israels-national-spokesperson/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-27T14:10:03+00:00"
+   "data": "2026-12-27T17:21:16+00:00"
+  },
+  {
+   "t": "Jerusalem Cinematheque to celebrate cinema great Alfred Hitchcock throughout 2027",
+   "link": "https://www.jpost.com/israel-news/culture/article-919543",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-28T02:59:46+00:00"
+  },
+  {
+   "t": "IDF reservist indicted, allegedly made money on Polymarket betting on Iran war",
+   "link": "https://www.jns.org/news/israel-news/idf-reservist-indicted-allegedly-made-money-on-polymarket-betting-on-iran-war",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-27T19:39:08+00:00"
   },
   {
    "t": "Parkinson, quanto incide l’ambiente? Il Technion guida un progetto internazionale",
@@ -224,13 +224,6 @@
    "data": "2026-12-23T09:07:31+00:00"
   },
   {
-   "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
-   "link": "https://www.ynetnews.com/article/sy0gqvizqg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-25T04:03:13+00:00"
-  },
-  {
    "t": "Israele, scontri a Tel Aviv contro il governo Eisenkot: 43 agenti feriti e 45 arresti. Netanyahu rilancia la protesta",
    "link": "https://www.mosaico-cem.it/attualita-e-news/israele/israele-scontri-a-tel-aviv-contro-il-governo-eisenkot-43-agenti-feriti-e-45-arresti-netanyahu-rilancia-la-protesta/",
    "fonte": "Mosaico",
@@ -238,18 +231,11 @@
    "data": "2026-12-21T08:27:29+00:00"
   },
   {
-   "t": "Forer, Golan launch legislative blitz against organized crime, seek expanded police powers",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529",
-   "fonte": "The Jerusalem Post",
+   "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
+   "link": "https://www.ynetnews.com/article/hjriskdzxg",
+   "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-27T20:52:07+00:00"
-  },
-  {
-   "t": "Samaria: IDF soldiers shoot terrorist who threw firebomb",
-   "link": "https://www.jns.org/news/israel-news/samaria-idf-soldiers-shoot-terrorist-who-threw-firebomb",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-27T19:10:21+00:00"
+   "data": "2026-12-22T05:25:31+00:00"
   },
   {
    "t": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
@@ -259,11 +245,25 @@
    "data": "2026-12-27T10:23:52+00:00"
   },
   {
-   "t": "Bank of Israel Governor Amir Yaron announces resignation",
-   "link": "https://www.israelhayom.com/2026/12/27/bank-of-israel-governor-amir-yaron-announces-resignation-after-eight-years/",
+   "t": "Hezbollah faces four options after Israel eliminated its chief of staff",
+   "link": "https://www.israelhayom.com/2026/12/27/hezbollah-faces-four-options-after-israel-eliminated-its-chief-of-staff/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-27T13:06:31+00:00"
+   "data": "2026-12-27T14:10:03+00:00"
+  },
+  {
+   "t": "Eisenkot seen as more unifying leader than Netanyahu, Annual Social Tension Index reveals - poll",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2026-12-28T02:04:29+00:00"
+  },
+  {
+   "t": "Samaria: IDF soldiers shoot terrorist who threw firebomb",
+   "link": "https://www.jns.org/news/israel-news/samaria-idf-soldiers-shoot-terrorist-who-threw-firebomb",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-27T19:10:21+00:00"
   },
   {
    "t": "L’ambasciatore Haiat a “La Stampa”: «La pace è possibile, ma serve fiducia»",
@@ -280,11 +280,11 @@
    "data": "2026-12-21T13:21:24+00:00"
   },
   {
-   "t": "Netanyahu versus his own signature: the Gaza deal revealed",
-   "link": "https://www.ynetnews.com/article/s1bgdhib7g",
+   "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",
+   "link": "https://www.ynetnews.com/article/bk1k9vwzqg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T01:38:52+00:00"
+   "data": "2026-12-22T04:55:01+00:00"
   }
  ]
 }

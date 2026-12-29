@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T17:49:45+00:00",
+ "aggiornato": "2026-12-29T01:54:56+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 3
+   "n": 1
   },
   {
    "fonte": "The Times of Israel",
@@ -70,18 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Abraham Accords proved their value during war with Iran, Danon tells JNS",
-   "link": "https://www.jns.org/news/world/abraham-accords-proved-their-value-during-war-with-iran-danon-tells-jns",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-28T17:45:15+00:00"
-  },
-  {
-   "t": "Moroccan surgeon-general visits Israel to increase cooperation with IDF Medical Corps",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919600",
+   "t": "Karhi proposes nationwide pork ban to strengthen Israel’s Jewish identity",
+   "link": "https://www.jpost.com/israel-news/article-919631",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-28T16:40:50+00:00"
+   "data": "2026-12-28T22:12:42+00:00"
+  },
+  {
+   "t": "Israel halts $6.75 million Argentine beef shipment after rabbi found dead reportedly with note saying meat unkosher",
+   "link": "https://www.jns.org/news/israel-news/israel-halts-6-75-million-argentine-beef-shipment-after-rabbi-found-dead-reportedly-with-note-saying-meat-unkosher",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-28T20:55:15+00:00"
+  },
+  {
+   "t": "IDF bets on a million drones and thousands of robots to transform warfare",
+   "link": "https://www.israelhayom.com/2026/12/28/idf-bets-on-a-million-drones-and-thousands-of-robots-to-transform-warfare/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-28T20:14:33+00:00"
   },
   {
    "t": "La “israelizzazione” dell’Italia, ultima versione del complotto",
@@ -96,13 +103,6 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-28T11:13:12+00:00"
-  },
-  {
-   "t": "Government official estimates Shin Bet to take on right-wing protests",
-   "link": "https://www.israelhayom.com/2026/12/28/shin-bet-to-enter-right-wing-protests-government-source-says/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-28T09:32:46+00:00"
   },
   {
    "t": "Israele, 255 fermati in tre settimane di proteste contro governo Eisenkot",
@@ -126,18 +126,25 @@
    "data": "2026-12-22T08:24:19+00:00"
   },
   {
-   "t": "Wake-up call: PA admits that 70% of Palestinian police are terrorists",
-   "link": "https://www.jns.org/analysis/wake-up-call-pa-admits-that-70-of-palestinian-police-are-terrorists",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-28T16:46:54+00:00"
-  },
-  {
-   "t": "IDF names first female corps head, new Defense Min. military secretary, CO Judea Samaria Division",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919591",
+   "t": "Fatal car accidents decreased in 2026 due to Iran war, Israel Police to use AI traffic cams",
+   "link": "https://www.jpost.com/israel-news/article-919627",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-28T16:00:18+00:00"
+   "data": "2026-12-28T20:43:24+00:00"
+  },
+  {
+   "t": "Israeli security forces investigate underground excavation beneath home in Samaria village",
+   "link": "https://www.jns.org/news/israel-news/israeli-security-forces-investigate-underground-excavation-beneath-home-in-samaria-village",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-28T20:05:54+00:00"
+  },
+  {
+   "t": "Hezbollah investigating possible Mossad involvement in Dahiyeh explosion",
+   "link": "https://www.israelhayom.com/2026/12/28/hezbollah-investigating-possible-mossad-involvement-in-dahiyeh-explosion/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-28T19:53:22+00:00"
   },
   {
    "t": "Nuove linee guida per la diplomazia",
@@ -154,20 +161,6 @@
    "data": "2026-12-28T08:26:32+00:00"
   },
   {
-   "t": "Knesset bill would impose nationwide pork ban, ending bacon imports in Israel",
-   "link": "https://www.israelhayom.com/2026/12/28/israel-pork-ban-bill-karhi-pindrus/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-28T06:45:07+00:00"
-  },
-  {
-   "t": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-28T06:23:52+00:00"
-  },
-  {
    "t": "‘I'm Jewish, leave us alone’: Jerusalem rioters target Arab taxi driver",
    "link": "https://www.ynetnews.com/article/rjxvmhd11xe",
    "fonte": "Ynetnews",
@@ -175,18 +168,25 @@
    "data": "2026-12-22T08:21:03+00:00"
   },
   {
-   "t": "Netanyahu accuses government of taking ‘first steps toward dictatorship’",
-   "link": "https://www.jns.org/news/israel-news/netanyahu-accuses-government-of-taking-first-steps-toward-dictatorship",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-28T14:06:00+00:00"
-  },
-  {
-   "t": "Former Mossad chief Barnea was 'deeply entangled' in Qatargate, Caspit accuses, inviting lawsuit",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919593",
+   "t": "Attorney-General decides to indict MK Tally Gotliv again for outing senior Shin Bet employee",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-28T15:36:10+00:00"
+   "data": "2026-12-28T20:23:24+00:00"
+  },
+  {
+   "t": "Israeli FM Lapid holds calls with foreign ministers of Colombia, Switzerland, Portugal",
+   "link": "https://www.jns.org/news/israel-news/israeli-fm-lapid-holds-calls-with-foreign-ministers-of-colombia-switzerland-portugal",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-28T19:58:42+00:00"
+  },
+  {
+   "t": "Government official estimates Shin Bet to take on right-wing protests",
+   "link": "https://www.israelhayom.com/2026/12/28/shin-bet-to-enter-right-wing-protests-government-source-says/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-28T09:32:46+00:00"
   },
   {
    "t": "Maria Luisa Mayer Modena, una vita per la cultura ebraica",
@@ -203,20 +203,6 @@
    "data": "2026-12-27T05:31:05+00:00"
   },
   {
-   "t": "'The stars aligned': Israel's surge in eliminations explained",
-   "link": "https://www.israelhayom.com/2026/12/28/hezbollah-chief-of-staff-eliminations-continue-new-government/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-28T06:15:18+00:00"
-  },
-  {
-   "t": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_812e7df2-2b99-4e1b-b997-9c0e2134c3b9.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-27T18:12:36+00:00"
-  },
-  {
    "t": "Six years after normalization, Israel and Morocco move to deepen diplomatic ties",
    "link": "https://www.ynetnews.com/article/hjriskdzxg",
    "fonte": "Ynetnews",
@@ -224,18 +210,25 @@
    "data": "2026-12-22T05:25:31+00:00"
   },
   {
-   "t": "Teachers fleeing US public schools over Jew-hatred feel like they’re making ‘aliyah’ to yeshivahs",
-   "link": "https://www.jns.org/feature/teachers-fleeing-us-public-schools-over-jew-hatred-feel-like-theyre-making-aliyah-to-yeshivahs",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2026-12-28T14:00:00+00:00"
-  },
-  {
-   "t": "IDF disperses West Bank altercation between settlers, Palestinians over allegedly stolen sheep",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919596",
+   "t": "Eisenkot warns domestic divisions are Israel's greatest vulnerability as Iran threat looms",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919620",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-28T15:31:42+00:00"
+   "data": "2026-12-28T18:35:30+00:00"
+  },
+  {
+   "t": "Proud of relationships forged with right-wing parties abroad, former Israeli FM Sa'ar says",
+   "link": "https://www.jns.org/news/israel-news/proud-of-relationships-forged-with-right-wing-parties-abroad-former-israeli-fm-saar-says",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2026-12-28T19:54:13+00:00"
+  },
+  {
+   "t": "Knesset bill would impose nationwide pork ban, ending bacon imports in Israel",
+   "link": "https://www.israelhayom.com/2026/12/28/israel-pork-ban-bill-karhi-pindrus/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-28T06:45:07+00:00"
   },
   {
    "t": "Crosetto incontra Lieberman: «Segnali che lasciano sperare»",
@@ -250,13 +243,6 @@
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-24T09:16:57+00:00"
-  },
-  {
-   "t": "Hezbollah is cornered, that could make it more dangerous",
-   "link": "https://www.israelhayom.com/2026/12/28/hezbollah-is-cornered-that-could-make-it-more-dangerous/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-28T04:44:18+00:00"
   },
   {
    "t": "‘We are on our way to a million’: New settler leader outlines his vision for the West Bank",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T23:39:21+00:00",
+ "aggiornato": "2026-12-30T06:28:06+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -70,11 +70,18 @@
  ],
  "notizie": [
   {
-   "t": "Vehicle theft declines in 2026, while Jerusalem region sees leap in share of incidents",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919757",
+   "t": "How Israeli intelligence pointed to Iran-Cuba threat on Trump",
+   "link": "https://www.israelhayom.com/2026/12/30/israeli-intelligence-iran-drones-cuba-trump/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-30T06:20:30+00:00"
+  },
+  {
+   "t": "Expired Israeli passport? Dual citizens can now travel on foreign passports through 2027",
+   "link": "https://www.jpost.com/israel-news/article-919763",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-29T23:25:46+00:00"
+   "data": "2026-12-30T01:40:40+00:00"
   },
   {
    "t": "Texas comptroller demands refund of state’s Israel Bonds investment",
@@ -82,13 +89,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-29T22:18:25+00:00"
-  },
-  {
-   "t": "The collateral benefit of eliminating Hezbollah's chief of staff",
-   "link": "https://www.israelhayom.com/2026/12/29/the-collateral-benefit-of-eliminating-hezbollahs-chief-of-staff/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-29T18:33:48+00:00"
   },
   {
    "t": "Israele, per la prima volta una donna alla guida dell’artiglieria dell’IDF",
@@ -105,11 +105,11 @@
    "data": "2026-12-29T14:07:04+00:00"
   },
   {
-   "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
-   "link": "https://www.ynetnews.com/article/hyjxqts11ml",
+   "t": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
+   "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T06:31:07+00:00"
+   "data": "2026-12-29T07:45:52+00:00"
   },
   {
    "t": "I più letti nel 2026. Urla mai sentite prima: il rapporto shock sulle violenze del 7 ottobre. «Si passavano le donne di mano in mano»",
@@ -119,11 +119,18 @@
    "data": "2026-12-24T08:00:00+00:00"
   },
   {
-   "t": "Israeli intelligence told Trump that Cuba received drones from Iran which could be used against US",
-   "link": "https://www.jpost.com/israel-news/article-919751",
+   "t": "The collateral benefit of eliminating Hezbollah's chief of staff",
+   "link": "https://www.israelhayom.com/2026/12/29/the-collateral-benefit-of-eliminating-hezbollahs-chief-of-staff/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-29T18:33:48+00:00"
+  },
+  {
+   "t": "Israel Police shut down penthouse allegedly used by Bakri organized crime group",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919756",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-29T21:58:00+00:00"
+   "data": "2026-12-29T23:42:27+00:00"
   },
   {
    "t": "Israel’s coming civic challenge",
@@ -131,13 +138,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-29T22:00:00+00:00"
-  },
-  {
-   "t": "IDF readiness level 'lower than it was on Oct. 7 eve' amid defense budget shortfall, defense officials say",
-   "link": "https://www.israelhayom.com/2026/12/29/israel-defense-budget-2027-continuing-budget-supplier-payments/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-29T14:17:51+00:00"
   },
   {
    "t": "Israele: ecco i nomi più diffusi per i bambini nel 2026",
@@ -154,18 +154,25 @@
    "data": "2026-12-29T08:57:35+00:00"
   },
   {
-   "t": "The Hamas mole who fooled Israel and is now back in Gaza",
-   "link": "https://www.ynetnews.com/article/hksyztizxg",
+   "t": "From IDF spokesman to the voice of Israel: Daniel Hagari's three biggest challenges",
+   "link": "https://www.ynetnews.com/article/b130zixg7g",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T06:09:44+00:00"
+   "data": "2026-12-29T05:55:59+00:00"
   },
   {
-   "t": "Netanyahu refuses to vacate PM’s residence until security upgrades at private home are completed",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919750",
+   "t": "IDF readiness level 'lower than it was on Oct. 7 eve' amid defense budget shortfall, defense officials say",
+   "link": "https://www.israelhayom.com/2026/12/29/israel-defense-budget-2027-continuing-budget-supplier-payments/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-29T14:17:51+00:00"
+  },
+  {
+   "t": "Vehicle theft declines in 2026, while Jerusalem region sees leap in share of incidents",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919757",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-29T21:54:16+00:00"
+   "data": "2026-12-29T23:25:46+00:00"
   },
   {
    "t": "Democratic senators urge Eisenkot to allow medical evacuations for Gazans",
@@ -173,13 +180,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-29T20:10:25+00:00"
-  },
-  {
-   "t": "Engagement ceremony, Israeli tracking and a lover: New details on Hezbollah chief of staff's elimination",
-   "link": "https://www.israelhayom.com/2026/12/29/hezbollah-chief-of-staff-abu-issa-engagement-ceremony-israeli-tracking/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-29T13:45:19+00:00"
   },
   {
    "t": "Eurovision 2027: più ebraico, meno IA",
@@ -196,18 +196,25 @@
    "data": "2026-12-29T08:47:09+00:00"
   },
   {
-   "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
-   "link": "https://www.ynetnews.com/article/sy0gqvizqg",
+   "t": "The IDF needs more soldiers but risks losing its most experienced ones",
+   "link": "https://www.ynetnews.com/article/syf50igfqg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T04:03:13+00:00"
+   "data": "2026-12-29T03:21:42+00:00"
   },
   {
-   "t": "Haredi man stabbed in the back on Bnei Brak street, Shin Bet joins investigation - report",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-919744",
+   "t": "Engagement ceremony, Israeli tracking and a lover: New details on Hezbollah chief of staff's elimination",
+   "link": "https://www.israelhayom.com/2026/12/29/hezbollah-chief-of-staff-abu-issa-engagement-ceremony-israeli-tracking/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2026-12-29T13:45:19+00:00"
+  },
+  {
+   "t": "Israeli intelligence told Trump that Cuba received drones from Iran which could be used against US",
+   "link": "https://www.jpost.com/israel-news/article-919751",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-29T20:44:45+00:00"
+   "data": "2026-12-29T21:58:00+00:00"
   },
   {
    "t": "Israel Police probing 'all lines of inquiry' in Bnei Brak stabbing",
@@ -215,13 +222,6 @@
    "fonte": "JNS",
    "lingua": "en",
    "data": "2026-12-29T19:02:37+00:00"
-  },
-  {
-   "t": "Hezbollah used Syria's collapse to loot Assad's bases and recruit regime personnel",
-   "link": "https://www.israelhayom.com/2026/12/29/hezbollah-exploited-assad-fall-rebuild-new-york-times/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2026-12-29T08:00:42+00:00"
   },
   {
    "t": "Eisenkot nomina Daniel Hagari portavoce nazionale di Israele",
@@ -238,11 +238,11 @@
    "data": "2026-12-28T14:32:53+00:00"
   },
   {
-   "t": "Netanyahu versus his own signature: the Gaza deal revealed",
-   "link": "https://www.ynetnews.com/article/s1bgdhib7g",
+   "t": "Terrorism, settlement expansion and Jewish extremism: challenges facing IDF's new Central Command chief",
+   "link": "https://www.ynetnews.com/article/hkf9ppxfxg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T01:38:52+00:00"
+   "data": "2026-12-29T00:51:59+00:00"
   }
  ]
 }

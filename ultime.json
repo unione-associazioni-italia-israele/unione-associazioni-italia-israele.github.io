@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T02:42:45+00:00",
+ "aggiornato": "2026-12-31T10:55:48+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -17,7 +17,7 @@
    "fonte": "Mosaico",
    "ok": true,
    "feed": "https://www.mosaico-cem.it/category/attualita/israele/feed/",
-   "n": 1
+   "n": 0
   },
   {
    "fonte": "Informazione Corretta",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 0
+   "n": 1
   },
   {
    "fonte": "The Times of Israel",
@@ -70,25 +70,32 @@
  ],
  "notizie": [
   {
-   "t": "Iran and Cuba are linked, but Israel didn’t make Trump act",
-   "link": "https://www.jns.org/opinion/column/jonathan-s-tobin/iran-and-cuba-are-linked-but-israel-didnt-make-trump-act",
+   "t": "Israel upgrades Iron Dome amid Iran war tension",
+   "link": "https://www.jns.org/news/israel-news/israel-upgrades-iron-dome-amid-iran-war-tension",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-31T00:35:38+00:00"
+   "data": "2026-12-31T10:52:39+00:00"
   },
   {
-   "t": "Body of 22-year-old Israeli woman killed in ATV accident in Georgia released",
-   "link": "https://www.jpost.com/israel-news/article-919880",
+   "t": "Media, Israele testa con successo la versione potenziata di Iron Dome",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-31T10:21:31+00:00"
+  },
+  {
+   "t": "Ramat Gan, Herzliya open public bomb shelters for weekend despite unchanged IDF directives",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919929",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-30T21:54:23+00:00"
+   "data": "2026-12-31T09:43:25+00:00"
   },
   {
-   "t": "Israel on alert as Trump weighs fresh strikes on Iran",
-   "link": "https://www.israelhayom.com/2026/12/30/israel-on-alert-as-trump-weighs-fresh-strikes-on-iran/",
+   "t": "Israel fears Iran could strike first",
+   "link": "https://www.israelhayom.com/2026/12/31/israel-fears-iran-will-strike-first-diplomatic-security-cabinet/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-30T21:28:16+00:00"
+   "data": "2026-12-31T09:01:55+00:00"
   },
   {
    "t": "Presidente ucraino Zelensky presto in visita?",
@@ -105,39 +112,32 @@
    "data": "2026-12-29T14:43:12+00:00"
   },
   {
-   "t": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
-   "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
+   "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
+   "link": "https://www.ynetnews.com/article/hyjxqts11ml",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T07:45:52+00:00"
+   "data": "2026-12-25T06:31:07+00:00"
   },
   {
-   "t": "I più letti nel 2026. Urla mai sentite prima: il rapporto shock sulle violenze del 7 ottobre. «Si passavano le donne di mano in mano»",
-   "link": "https://www.mosaico-cem.it/attualita-e-news/israele/urla-mai-sentite-prima-il-rapporto-shock-sulle-violenze-del-7-ottobre-si-passavano-le-donne-di-mano-in-mano-2/",
-   "fonte": "Mosaico",
-   "lingua": "it",
-   "data": "2026-12-24T08:00:00+00:00"
-  },
-  {
-   "t": "Judge orders NYC to submit records about Mamdani axing predecessor's policies on Israel, Jew-hatred",
-   "link": "https://www.jns.org/news/u-s-news/judge-orders-nyc-to-submit-records-about-mamdani-axing-predecessors-policies-on-israel-jew-hatred",
+   "t": "Jerusalem seals hint at Hasmonean role in pottery trade",
+   "link": "https://www.jns.org/news/israel-news/jerusalem-seals-hint-at-hasmonean-role-in-pottery-trade",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-30T22:32:20+00:00"
+   "data": "2026-12-31T10:38:30+00:00"
   },
   {
-   "t": "High Court urges use of Counter-Terrorism Law to combat Jewish terrorism in West Bank",
-   "link": "https://www.jpost.com/israel-news/article-919877",
+   "t": "Israel seeks clarity on US funding for Iron Dome, David's Sling, and Arrow systems",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919923",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-30T20:15:53+00:00"
+   "data": "2026-12-31T09:25:01+00:00"
   },
   {
-   "t": "Assassinations in Tehran, explosion in Beirut: Has Israel reverted back to plausible deniability?",
-   "link": "https://www.israelhayom.com/2026/12/30/tehran-deaths-beirut-blast-israel-old-method/",
+   "t": "Israel unveils major Iron Dome upgrade amid fears of renewed war",
+   "link": "https://www.israelhayom.com/2026/12/31/israel-unveils-major-iron-dome-upgrade-amid-fears-of-renewed-war/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-30T15:44:27+00:00"
+   "data": "2026-12-31T08:55:35+00:00"
   },
   {
    "t": "Ruth Rettig-Weiss, la prima donna comandante dell’artiglieria delle Idf",
@@ -154,32 +154,32 @@
    "data": "2026-12-29T10:20:43+00:00"
   },
   {
-   "t": "From IDF spokesman to the voice of Israel: Daniel Hagari's three biggest challenges",
-   "link": "https://www.ynetnews.com/article/b130zixg7g",
+   "t": "The Hamas mole who fooled Israel and is now back in Gaza",
+   "link": "https://www.ynetnews.com/article/hksyztizxg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T05:55:59+00:00"
+   "data": "2026-12-25T06:09:44+00:00"
   },
   {
-   "t": "Democrats demand Israel release American accused by Israel of terror ties",
-   "link": "https://www.jns.org/news/u-s-news/democrats-demand-israel-release-american-accused-by-israel-of-terror-ties",
+   "t": "Iron Dome passes test that applies lessons from the war",
+   "link": "https://www.jns.org/news/israel-news/iron-dome-passes-test-that-applies-lessons-from-the-war",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-30T22:04:14+00:00"
+   "data": "2026-12-31T10:37:18+00:00"
   },
   {
-   "t": "Israel detains Palestinian-American Hatem Mohtaseb on suspicion of being member of PFLP - report",
-   "link": "https://www.jpost.com/israel-news/article-919875",
+   "t": "Advanced preparations underway for Kushner visit to Israel, sources tell 'Post'",
+   "link": "https://www.jpost.com/israel-news/article-919925",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-30T20:00:58+00:00"
+   "data": "2026-12-31T09:23:03+00:00"
   },
   {
-   "t": "Israel hits back after 'kidnapping' accusations surrounding Palestinian-American",
-   "link": "https://www.israelhayom.com/2026/12/30/israel-says-hatem-muhtasib-pflp-operative-democrats-demand-release/",
+   "t": "Between Rome and Jerusalem, the Italian filmmaker who sees Israel through a different lens",
+   "link": "https://www.israelhayom.com/2026/12/31/between-rome-and-jerusalem-the-italian-filmmaker-who-sees-israel-through-a-different-lens/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-30T14:00:53+00:00"
+   "data": "2026-12-31T08:15:35+00:00"
   },
   {
    "t": "Parlarsi prima di giudicare",
@@ -196,32 +196,32 @@
    "data": "2026-12-28T11:13:12+00:00"
   },
   {
-   "t": "The IDF needs more soldiers but risks losing its most experienced ones",
-   "link": "https://www.ynetnews.com/article/syf50igfqg",
+   "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
+   "link": "https://www.ynetnews.com/article/sy0gqvizqg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T03:21:42+00:00"
+   "data": "2026-12-25T04:03:13+00:00"
   },
   {
-   "t": "Argentine meat importer gives Eisenkot 24 hours in kosher dispute",
-   "link": "https://www.jns.org/news/israel-news/argentine-meat-importer-gives-eisenkot-24-hours-in-kosher-dispute",
+   "t": "Uruguay officials cut anti-Israel hate from antisemitism report",
+   "link": "https://www.jns.org/news/world/uruguay-officials-cut-anti-israel-hate-from-antisemitism-report",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-30T21:37:57+00:00"
+   "data": "2026-12-31T10:07:43+00:00"
   },
   {
-   "t": "IDF prepares contingency plan for Iranian chemical weapons threat, no immediate danger - report",
-   "link": "https://www.jpost.com/israel-news/article-919865",
+   "t": "ZAKA data reveals 251 people found dead alone in Israel in 2026, youngest just 23",
+   "link": "https://www.jpost.com/israel-news/culture/article-919903",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-30T18:29:22+00:00"
+   "data": "2026-12-31T07:27:56+00:00"
   },
   {
-   "t": "Ending days of silence, Iran blames Israel for assassinated lead scientist",
-   "link": "https://www.israelhayom.com/2026/12/30/tasnim-blames-israel-iran-scientist-assassination/",
+   "t": "Israel rewrites the rules in Lebanon, leaves Iran in a strategic bind",
+   "link": "https://www.israelhayom.com/2026/12/31/israel-hezbollah-strikes-iran-strategic-bind/",
    "fonte": "Israel Hayom",
    "lingua": "en",
-   "data": "2026-12-30T11:58:31+00:00"
+   "data": "2026-12-31T07:06:07+00:00"
   },
   {
    "t": "Il Roma Club Gerusalemme in visita da Herzog",
@@ -238,11 +238,11 @@
    "data": "2026-12-28T08:26:32+00:00"
   },
   {
-   "t": "Terrorism, settlement expansion and Jewish extremism: challenges facing IDF's new Central Command chief",
-   "link": "https://www.ynetnews.com/article/hkf9ppxfxg",
+   "t": "Netanyahu versus his own signature: the Gaza deal revealed",
+   "link": "https://www.ynetnews.com/article/s1bgdhib7g",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T00:51:59+00:00"
+   "data": "2026-12-25T01:38:52+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T08:20:25+00:00",
+ "aggiornato": "2027-01-01T17:25:24+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 2
+   "n": 4
   },
   {
    "fonte": "The Times of Israel",
@@ -70,25 +70,39 @@
  ],
  "notizie": [
   {
-   "t": "Israel’s population reaches 10.37 million as 2027 begins",
-   "link": "https://www.jns.org/news/israel-news/israels-population-reaches-10-37-million-as-2027-begins",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2027-01-01T08:00:23+00:00"
-  },
-  {
-   "t": "Media: 'Almeno 10 morti in raid israeliani su Gaza dall'alba di oggi'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-10-morti-in-raid-israeliani-su-gaza-dallalba-di-oggi_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+   "t": "Manifestazioni Hezbollah in Libano, oltre 20 militari feriti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/manifestazioni-hezbollah-in-libano-oltre-20-militari-feriti_7fe5fc35-ea34-458b-a506-e0864326ba2c.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2027-01-01T07:16:08+00:00"
+   "data": "2027-01-01T17:06:48+00:00"
   },
   {
-   "t": "A Bishop’s New Year’s blessing for Israel",
-   "link": "https://www.jpost.com/israel-news/culture/article-919920",
+   "t": "Looking beyond tourist tensions, Thailand's ambassador sees untapped potential in Israel ties",
+   "link": "https://www.jpost.com/israel-news/article-919981",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-01T05:41:05+00:00"
+   "data": "2027-01-01T16:53:27+00:00"
+  },
+  {
+   "t": "Jerusalem to fine drivers for unnecessary honking starting Sunday",
+   "link": "https://www.jns.org/news/israel-news/jerusalem-to-fine-drivers-for-unnecessary-honking-starting-sunday",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2027-01-01T14:03:36+00:00"
+  },
+  {
+   "t": "La parola del 2026 è “shinui”, cambiamento",
+   "link": "https://moked.it/2027/01/01/la-parola-del-2026-e-shinui-cambiamento/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2027-01-01T12:52:25+00:00"
+  },
+  {
+   "t": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first",
+   "link": "https://www.ynetnews.com/article/ryiezi4mqg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2027-01-01T06:47:08+00:00"
   },
   {
    "t": "Israel, US want one kind of war. Will Iran play along?",
@@ -98,13 +112,6 @@
    "data": "2026-12-31T17:35:41+00:00"
   },
   {
-   "t": "Allerta per ripresa guerra con Iran, riunito gabinetto di sicurezza",
-   "link": "https://moked.it/2026/12/31/allerta-per-ripresa-guerra-con-iran-riunito-gabinetto-di-sicurezza/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-31T12:50:14+00:00"
-  },
-  {
    "t": "Israele, per la prima volta una donna alla guida dell’artiglieria dell’IDF",
    "link": "https://www.shalom.it/israele/israele-per-la-prima-volta-una-donna-alla-guida-dellartiglieria-dellidf/",
    "fonte": "Shalom",
@@ -112,32 +119,39 @@
    "data": "2026-12-29T14:43:12+00:00"
   },
   {
-   "t": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
-   "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-29T07:45:52+00:00"
-  },
-  {
-   "t": "Five foreign ministers plan Tehran visit to revive US-Iran talks",
-   "link": "https://www.jns.org/news/world/five-foreign-ministers-plan-tehran-visit-to-revive-us-iran-talks",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2027-01-01T07:55:40+00:00"
-  },
-  {
-   "t": "Media, Israele testa con successo la versione potenziata di Iron Dome",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
+   "t": "Capodanno di sangue a Gaza, 18 uccisi dai raid israeliani",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2026-12-31T10:21:31+00:00"
+   "data": "2027-01-01T15:39:40+00:00"
   },
   {
-   "t": "IDF records 113 military deaths in 2026, suspected suicides rise despite drop in attempts",
-   "link": "https://www.jpost.com/israel-news/article-919993",
+   "t": "Term limits sought by Oded Forer may prevent Netanyahu from becoming prime minister again",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920049",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-01T04:00:29+00:00"
+   "data": "2027-01-01T14:50:48+00:00"
+  },
+  {
+   "t": "Rabbi Baruch Abuhatzeira, son of Baba Sali, dies at 85",
+   "link": "https://www.jns.org/news/israel-news/rabbi-baruch-abuhatzeira-son-of-baba-sali-dies-at-85",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2027-01-01T13:59:59+00:00"
+  },
+  {
+   "t": "Idf: nel 2026 nessun razzo lanciato da Gaza, non accadeva da 25 anni",
+   "link": "https://moked.it/2027/01/01/idf-nel-2026-nessun-razzo-lanciato-da-gaza-non-accadeva-da-25-anni/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2027-01-01T08:42:59+00:00"
+  },
+  {
+   "t": "‘Disarm Hamas first’: Gaza border residents demand government uphold ultimatum",
+   "link": "https://www.ynetnews.com/article/bjjt7bnf7e",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2027-01-01T02:02:24+00:00"
   },
   {
    "t": "The complete guide to 2027: Trump 'hits the wall,' darkness at noon, and the fate of AI",
@@ -147,13 +161,6 @@
    "data": "2026-12-31T16:15:58+00:00"
   },
   {
-   "t": "Presidente ucraino Zelensky presto in visita?",
-   "link": "https://moked.it/2026/12/30/presidente-ucraino-zelensky-potrebbe-visitare-israele-a-breve/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-30T11:30:08+00:00"
-  },
-  {
    "t": "Israele: ecco i nomi più diffusi per i bambini nel 2026",
    "link": "https://www.shalom.it/israele/israele-ecco-i-nomi-piu-diffusi-per-i-bambini-nel-2026/",
    "fonte": "Shalom",
@@ -161,25 +168,39 @@
    "data": "2026-12-29T10:20:43+00:00"
   },
   {
-   "t": "From IDF spokesman to the voice of Israel: Daniel Hagari's three biggest challenges",
-   "link": "https://www.ynetnews.com/article/b130zixg7g",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-29T05:55:59+00:00"
+   "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/procura-stato-israele-uso-granate-stordenti-in-proteste-e-una-risposta-proporzionata_808275a4-7e3a-4f6f-b4df-828b1272cb41.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2027-01-01T15:32:37+00:00"
   },
   {
-   "t": "An Iron Dome for mental health",
-   "link": "https://www.jns.org/opinion/cathy-lawi/an-iron-dome-for-mental-health",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2027-01-01T07:30:00+00:00"
-  },
-  {
-   "t": "From Oct. 7 survivors to a record number of women: Seven ways Knesset members stand out",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920027",
+   "t": "Eisenkot tells Israelis to ignore 'malicious falsehoods,' reflects on 2026 in pre-Shabbat message",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920047",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-01T03:33:52+00:00"
+   "data": "2027-01-01T13:41:02+00:00"
+  },
+  {
+   "t": "Israeli international handball referee dies in hiking accident",
+   "link": "https://www.jns.org/news/israel-news/israeli-international-handball-referee-dies-in-hiking-accident",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2027-01-01T13:48:11+00:00"
+  },
+  {
+   "t": "Allerta per ripresa guerra con Iran, riunito gabinetto di sicurezza",
+   "link": "https://moked.it/2026/12/31/allerta-per-ripresa-guerra-con-iran-riunito-gabinetto-di-sicurezza/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-31T12:50:14+00:00"
+  },
+  {
+   "t": "Pro-Israel pastor dies in South Korea church fire; community fears he was murdered",
+   "link": "https://www.ynetnews.com/article/rkzt5enmxl",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-31T21:36:08+00:00"
   },
   {
    "t": "Israel's unlikely ally in the next war with Iran",
@@ -189,13 +210,6 @@
    "data": "2026-12-31T16:10:07+00:00"
   },
   {
-   "t": "Ruth Rettig-Weiss, la prima donna comandante dell’artiglieria delle Idf",
-   "link": "https://moked.it/2026/12/29/ruth-rettig-weiss-la-prima-donna-comandante-dellartiglieria-delle-idf/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-29T14:07:04+00:00"
-  },
-  {
    "t": "Eurovision 2027: più ebraico, meno IA",
    "link": "https://www.shalom.it/israele/eurovision-2027-piu-ebraico-meno-ia/",
    "fonte": "Shalom",
@@ -203,25 +217,39 @@
    "data": "2026-12-28T11:13:12+00:00"
   },
   {
-   "t": "The IDF needs more soldiers but risks losing its most experienced ones",
-   "link": "https://www.ynetnews.com/article/syf50igfqg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-29T03:21:42+00:00"
+   "t": "Media, 7 membri di una famiglia tra le 14 vittime dei raid israeliani a Gaza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-7-membri-di-una-famiglia-tra-le-14-vittime-dei-raid-israeliani-a-gaza_4dcc3c27-3ca8-4cf7-b261-3bfb7b0a80a0.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2027-01-01T09:59:00+00:00"
   },
   {
-   "t": "Replacing Hamas with the Palestinian Authority is not reform",
-   "link": "https://www.jns.org/analysis/replacing-hamas-with-the-palestinian-authority-is-not-reform",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2027-01-01T02:00:00+00:00"
-  },
-  {
-   "t": "Police arrest Netanya resident suspected of faking son's death in Gaza to con elderly victims",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-920004",
+   "t": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
+   "link": "https://www.jpost.com/israel-news/article-920039",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-01T03:08:24+00:00"
+   "data": "2027-01-01T10:29:21+00:00"
+  },
+  {
+   "t": "Israel Defied the Odds in 2026. Now Comes the Real Test",
+   "link": "https://www.jns.org/jns-tv/israel-undiplomatic/israel-defied-the-odds-in-2026-now-comes-the-real-test",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2027-01-01T13:05:38+00:00"
+  },
+  {
+   "t": "Presidente ucraino Zelensky presto in visita?",
+   "link": "https://moked.it/2026/12/30/presidente-ucraino-zelensky-potrebbe-visitare-israele-a-breve/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2026-12-30T11:30:08+00:00"
+  },
+  {
+   "t": "Anti-government activists vow to bring all of Tel Aviv to standstill as protests escalate",
+   "link": "https://www.ynetnews.com/article/rkombeemqx",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2026-12-31T21:04:55+00:00"
   },
   {
    "t": "Israeli official warns of potential Iranian attack due to miscalculation",
@@ -231,25 +259,11 @@
    "data": "2026-12-31T15:57:18+00:00"
   },
   {
-   "t": "Parlarsi prima di giudicare",
-   "link": "https://moked.it/2026/12/29/parlarsi-prima-di-giudicare/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-29T08:57:35+00:00"
-  },
-  {
    "t": "Eisenkot nomina Daniel Hagari portavoce nazionale di Israele",
    "link": "https://www.shalom.it/israele/eisenkot-nomina-daniel-hagari-portavoce-nazionale-di-israele/",
    "fonte": "Shalom",
    "lingua": "it",
    "data": "2026-12-28T08:26:32+00:00"
-  },
-  {
-   "t": "Terrorism, settlement expansion and Jewish extremism: challenges facing IDF's new Central Command chief",
-   "link": "https://www.ynetnews.com/article/hkf9ppxfxg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-29T00:51:59+00:00"
   }
  ]
 }

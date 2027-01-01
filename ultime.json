@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T00:36:17+00:00",
+ "aggiornato": "2027-01-01T08:20:25+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -33,7 +33,7 @@
    "fonte": "ANSA",
    "ok": true,
    "feed": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
-   "n": 1
+   "n": 2
   },
   {
    "fonte": "The Times of Israel",
@@ -70,18 +70,25 @@
  ],
  "notizie": [
   {
-   "t": "Israel’s northern security after UNIFIL",
-   "link": "https://www.jns.org/analysis/israels-northern-security-after-unifil",
+   "t": "Israel’s population reaches 10.37 million as 2027 begins",
+   "link": "https://www.jns.org/news/israel-news/israels-population-reaches-10-37-million-as-2027-begins",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-31T23:08:00+00:00"
+   "data": "2027-01-01T08:00:23+00:00"
   },
   {
-   "t": "Dramatic decline in West Bank terror attacks, with 30 recorded in 2026, marking lowest in 15 years",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-920008",
+   "t": "Media: 'Almeno 10 morti in raid israeliani su Gaza dall'alba di oggi'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-10-morti-in-raid-israeliani-su-gaza-dallalba-di-oggi_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2027-01-01T07:16:08+00:00"
+  },
+  {
+   "t": "A Bishop’s New Year’s blessing for Israel",
+   "link": "https://www.jpost.com/israel-news/culture/article-919920",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-31T19:33:11+00:00"
+   "data": "2027-01-01T05:41:05+00:00"
   },
   {
    "t": "Israel, US want one kind of war. Will Iran play along?",
@@ -98,13 +105,6 @@
    "data": "2026-12-31T12:50:14+00:00"
   },
   {
-   "t": "Media, Israele testa con successo la versione potenziata di Iron Dome",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2026-12-31T10:21:31+00:00"
-  },
-  {
    "t": "Israele, per la prima volta una donna alla guida dell’artiglieria dell’IDF",
    "link": "https://www.shalom.it/israele/israele-per-la-prima-volta-una-donna-alla-guida-dellartiglieria-dellidf/",
    "fonte": "Shalom",
@@ -112,25 +112,32 @@
    "data": "2026-12-29T14:43:12+00:00"
   },
   {
-   "t": "IDF investigation links Tamir Nimrodi's death to Israeli airstrike",
-   "link": "https://www.ynetnews.com/article/hyjxqts11ml",
+   "t": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
+   "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T06:31:07+00:00"
+   "data": "2026-12-29T07:45:52+00:00"
   },
   {
-   "t": "Israel’s next big leap: Global quantum race",
-   "link": "https://www.jns.org/opinion/eliezer-avraham/israels-next-big-leap-global-quantum-race",
+   "t": "Five foreign ministers plan Tehran visit to revive US-Iran talks",
+   "link": "https://www.jns.org/news/world/five-foreign-ministers-plan-tehran-visit-to-revive-us-iran-talks",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-31T22:00:00+00:00"
+   "data": "2027-01-01T07:55:40+00:00"
   },
   {
-   "t": "‘The final war’: Israeli mystic warns Iran is waiting for US to back away from Israel",
-   "link": "https://www.jpost.com/israel-news/article-920006",
+   "t": "Media, Israele testa con successo la versione potenziata di Iron Dome",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2026-12-31T10:21:31+00:00"
+  },
+  {
+   "t": "IDF records 113 military deaths in 2026, suspected suicides rise despite drop in attempts",
+   "link": "https://www.jpost.com/israel-news/article-919993",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-31T19:09:41+00:00"
+   "data": "2027-01-01T04:00:29+00:00"
   },
   {
    "t": "The complete guide to 2027: Trump 'hits the wall,' darkness at noon, and the fate of AI",
@@ -154,25 +161,25 @@
    "data": "2026-12-29T10:20:43+00:00"
   },
   {
-   "t": "The Hamas mole who fooled Israel and is now back in Gaza",
-   "link": "https://www.ynetnews.com/article/hksyztizxg",
+   "t": "From IDF spokesman to the voice of Israel: Daniel Hagari's three biggest challenges",
+   "link": "https://www.ynetnews.com/article/b130zixg7g",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T06:09:44+00:00"
+   "data": "2026-12-29T05:55:59+00:00"
   },
   {
-   "t": "Lapid to address Manhattan synagogue",
-   "link": "https://www.jns.org/news/israel-news/lapid-to-address-manhattan-synagogue",
+   "t": "An Iron Dome for mental health",
+   "link": "https://www.jns.org/opinion/cathy-lawi/an-iron-dome-for-mental-health",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-31T21:30:42+00:00"
+   "data": "2027-01-01T07:30:00+00:00"
   },
   {
-   "t": "Haredi MK Yaakov Tessler appointed as deputy minister after entering Knesset under Norwegian Law",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920005",
+   "t": "From Oct. 7 survivors to a record number of women: Seven ways Knesset members stand out",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920027",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-31T18:57:49+00:00"
+   "data": "2027-01-01T03:33:52+00:00"
   },
   {
    "t": "Israel's unlikely ally in the next war with Iran",
@@ -196,25 +203,25 @@
    "data": "2026-12-28T11:13:12+00:00"
   },
   {
-   "t": "Beyond Trump: Eisenkot moves to rebuild Israel’s ties with Democrats",
-   "link": "https://www.ynetnews.com/article/sy0gqvizqg",
+   "t": "The IDF needs more soldiers but risks losing its most experienced ones",
+   "link": "https://www.ynetnews.com/article/syf50igfqg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T04:03:13+00:00"
+   "data": "2026-12-29T03:21:42+00:00"
   },
   {
-   "t": "Greek PM won’t let ministers, deputies testify in Israel-linked spyware trial",
-   "link": "https://www.jns.org/news/world/greek-pm-wont-let-ministers-deputies-testify-in-israel-linked-spyware-trial",
+   "t": "Replacing Hamas with the Palestinian Authority is not reform",
+   "link": "https://www.jns.org/analysis/replacing-hamas-with-the-palestinian-authority-is-not-reform",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2026-12-31T21:22:20+00:00"
+   "data": "2027-01-01T02:00:00+00:00"
   },
   {
-   "t": "Likud demands Eisenkot scrap VIP security panel it says is stacked with Netanyahu haters",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919995",
+   "t": "Police arrest Netanya resident suspected of faking son's death in Gaza to con elderly victims",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-920004",
    "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2026-12-31T18:48:33+00:00"
+   "data": "2027-01-01T03:08:24+00:00"
   },
   {
    "t": "Israeli official warns of potential Iranian attack due to miscalculation",
@@ -238,11 +245,11 @@
    "data": "2026-12-28T08:26:32+00:00"
   },
   {
-   "t": "Netanyahu versus his own signature: the Gaza deal revealed",
-   "link": "https://www.ynetnews.com/article/s1bgdhib7g",
+   "t": "Terrorism, settlement expansion and Jewish extremism: challenges facing IDF's new Central Command chief",
+   "link": "https://www.ynetnews.com/article/hkf9ppxfxg",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-25T01:38:52+00:00"
+   "data": "2026-12-29T00:51:59+00:00"
   }
  ]
 }

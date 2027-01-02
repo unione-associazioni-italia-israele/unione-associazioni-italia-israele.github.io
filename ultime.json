@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T13:51:57+00:00",
+ "aggiornato": "2027-01-02T19:28:00+00:00",
  "fonti": [
   {
    "fonte": "Pagine Ebraiche",
@@ -74,35 +74,84 @@
    "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/nuovo-attacco-usa-israele-contro-liran-tutti-i-video_7e182257-2359-467c-8434-180068b6a4f0.html",
    "fonte": "ANSA",
    "lingua": "it",
-   "data": "2027-01-02T13:22:02+00:00"
+   "data": "2027-01-02T19:24:32+00:00"
   },
   {
-   "t": "Shin Bet warns of intensified Iranian efforts to recruit Israeli spies amid renewed strikes",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-920111",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2027-01-02T13:05:12+00:00"
-  },
-  {
-   "t": "U.S., Israel launch joint offensive against Islamic Republic; Iran fires missile salvos in retaliation",
-   "link": "https://www.jns.org/u-s-israel-launch-joint-offensive-against-islamic-republic-iran-fires-missile-salvos-in-retaliation",
+   "t": "US attacked Iran's 'ability to attack back,' American military chief says",
+   "link": "https://www.jns.org/news/u-s-news/us-attacked-irans-ability-to-attack-back-american-military-chief-says",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2027-01-02T00:59:04+00:00"
+   "data": "2027-01-02T19:22:06+00:00"
   },
   {
-   "t": "Israeli-US offensive aims to significantly weaken Iranian regime",
-   "link": "https://www.israelhayom.com/2027/01/02/israeli-us-offensive-aims-to-significantly-weaken-iranian-regime/",
-   "fonte": "Israel Hayom",
+   "t": "Eisenkot: Regime change in Iran 'not the right approach,' Hezbollah will pay price if it joins war",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920131",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-02T00:55:07+00:00"
+   "data": "2027-01-02T18:55:06+00:00"
   },
   {
-   "t": "La parola del 2026 è “shinui”, cambiamento",
-   "link": "https://moked.it/2027/01/01/la-parola-del-2026-e-shinui-cambiamento/",
+   "t": "Trump: eliminato Khamenei jr, Eisenkot lavora per legittimazione internazionale dell’attacco",
+   "link": "https://moked.it/2027/01/02/trump-eliminato-khamenei-jr-eisenkot-lavora-per-legittimazione-internazionale-dellattacco/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2027-01-01T12:52:25+00:00"
+   "data": "2027-01-02T18:25:11+00:00"
+  },
+  {
+   "t": "Iran's leadership, nuclear program in the crosshairs as war begins",
+   "link": "https://www.israelhayom.com/2027/01/02/irans-leadership-nuclear-program-in-the-crosshairs-as-war-begins/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2027-01-02T17:27:53+00:00"
+  },
+  {
+   "t": "USA e Israele attaccano l’Iran: le minacce del regime di Teheran e la strategia dell’offensiva",
+   "link": "https://www.shalom.it/mondo/usa-e-israele-attaccano-liran-le-minacce-del-regime-di-teheran-e-la-strategia-delloffensiva/",
+   "fonte": "Shalom",
+   "lingua": "it",
+   "data": "2027-01-02T16:40:59+00:00"
+  },
+  {
+   "t": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first",
+   "link": "https://www.ynetnews.com/article/ryiezi4mqg",
+   "fonte": "Ynetnews",
+   "lingua": "en",
+   "data": "2027-01-01T06:47:08+00:00"
+  },
+  {
+   "t": "Iran, bilancio vittime raid Usa-Israele salito a 216",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/iran-bilancio-vittime-raid-usa-israele-salito-a-216_04e5931d-5313-4fe9-b5c1-4a6409e3a5cd.html",
+   "fonte": "ANSA",
+   "lingua": "it",
+   "data": "2027-01-02T18:25:55+00:00"
+  },
+  {
+   "t": "Israeli Health Ministry releases updated guidelines for 'Operation True Alliance'",
+   "link": "https://www.jns.org/news/israel-news/israeli-health-ministry-releases-updated-guidelines-for-operation-true-alliance",
+   "fonte": "JNS",
+   "lingua": "en",
+   "data": "2027-01-02T19:17:18+00:00"
+  },
+  {
+   "t": "Right-wing organizers cancel anti-Eisenkot rally in Tel Aviv after US, Israel strike Iran",
+   "link": "https://www.jpost.com/israel-news/article-920128",
+   "fonte": "The Jerusalem Post",
+   "lingua": "en",
+   "data": "2027-01-02T17:59:21+00:00"
+  },
+  {
+   "t": "Scuole chiuse e voli sospesi, Hagari: «Ci attendono giorni difficili»",
+   "link": "https://moked.it/2027/01/02/scuole-chiuse-e-voli-sospesi-hagari-ci-attendono-giorni-difficili/",
+   "fonte": "Pagine Ebraiche",
+   "lingua": "it",
+   "data": "2027-01-02T18:13:33+00:00"
+  },
+  {
+   "t": "IDF assesses Iran will have to rebuild Natanz nuclear facility",
+   "link": "https://www.israelhayom.com/2027/01/02/idf-assesses-iran-will-have-to-rebuild-natanz-nuclear-facility/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2027-01-02T17:06:35+00:00"
   },
   {
    "t": "Israele, per la prima volta una donna alla guida dell’artiglieria dell’IDF",
@@ -112,11 +161,11 @@
    "data": "2026-12-29T14:43:12+00:00"
   },
   {
-   "t": "Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says",
-   "link": "https://www.ynetnews.com/article/bjhrq1wgxx",
+   "t": "‘Disarm Hamas first’: Gaza border residents demand government uphold ultimatum",
+   "link": "https://www.ynetnews.com/article/bjjt7bnf7e",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T07:45:52+00:00"
+   "data": "2027-01-01T02:02:24+00:00"
   },
   {
    "t": "Idf, attacco su vasta scala contro l'impianto nucleare iraniano di Natanz",
@@ -126,32 +175,32 @@
    "data": "2027-01-02T11:18:36+00:00"
   },
   {
-   "t": "Defrin confirms strike targeting Mojtaba Khamenei, says IDF will provide update on outcome",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-920101",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2027-01-02T08:37:32+00:00"
-  },
-  {
-   "t": "Rabbi Baruch Abuhatzeira, son of Baba Sali, dies at 85",
-   "link": "https://www.jns.org/news/israel-news/rabbi-baruch-abuhatzeira-son-of-baba-sali-dies-at-85",
+   "t": "Two wounded, including 13-year-old, in fight with live ammunition between Israelis and Palestinians in Judea",
+   "link": "https://www.jns.org/news/israel-news/two-wounded-including-13-year-old-in-fight-with-live-ammunition-between-israelis-and-palestinians-in-judea",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2027-01-01T13:59:59+00:00"
+   "data": "2027-01-02T19:14:35+00:00"
   },
   {
-   "t": "Israel, US launch major new offensive against Iran",
-   "link": "https://www.israelhayom.com/2027/01/02/israel-us-launch-major-new-offensive-against-iran/",
-   "fonte": "Israel Hayom",
+   "t": "Lapid promises US Democrats a new relationship with Israel following joint military strikes on Iran",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920125",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-01T23:13:01+00:00"
+   "data": "2027-01-02T17:59:19+00:00"
   },
   {
-   "t": "Idf: nel 2026 nessun razzo lanciato da Gaza, non accadeva da 25 anni",
-   "link": "https://moked.it/2027/01/01/idf-nel-2026-nessun-razzo-lanciato-da-gaza-non-accadeva-da-25-anni/",
+   "t": "La parola del 2026 è “shinui”, cambiamento",
+   "link": "https://moked.it/2027/01/01/la-parola-del-2026-e-shinui-cambiamento/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2027-01-01T08:42:59+00:00"
+   "data": "2027-01-01T12:52:25+00:00"
+  },
+  {
+   "t": "Israel to reopen airspace, resume passenger",
+   "link": "https://www.israelhayom.com/2027/01/02/israel-to-reopen-airspace-resume-passenger/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2027-01-02T17:02:52+00:00"
   },
   {
    "t": "Israele: ecco i nomi più diffusi per i bambini nel 2026",
@@ -161,11 +210,11 @@
    "data": "2026-12-29T10:20:43+00:00"
   },
   {
-   "t": "From IDF spokesman to the voice of Israel: Daniel Hagari's three biggest challenges",
-   "link": "https://www.ynetnews.com/article/b130zixg7g",
+   "t": "Pro-Israel pastor dies in South Korea church fire; community fears he was murdered",
+   "link": "https://www.ynetnews.com/article/rkzt5enmxl",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T05:55:59+00:00"
+   "data": "2026-12-31T21:36:08+00:00"
   },
   {
    "t": "Notte di paura a Gerusalemme, ci sono gruppi di pellegrini italiani",
@@ -175,32 +224,32 @@
    "data": "2027-01-02T10:50:05+00:00"
   },
   {
-   "t": "Over 100 lightly injured as Israelis run to shelters, two wounded from missile debris, MDA says",
-   "link": "https://www.jpost.com/israel-news/article-920098",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2027-01-02T08:09:04+00:00"
-  },
-  {
-   "t": "Israeli international handball referee dies in hiking accident",
-   "link": "https://www.jns.org/news/israel-news/israeli-international-handball-referee-dies-in-hiking-accident",
+   "t": "IAF launches another wave of strikes on Iran",
+   "link": "https://www.jns.org/news/israel-news/iaf-launches-another-wave-of-strikes-on-iran",
    "fonte": "JNS",
    "lingua": "en",
-   "data": "2027-01-01T13:48:11+00:00"
+   "data": "2027-01-02T19:14:13+00:00"
   },
   {
-   "t": "Khamenei's bunker, senior officials possibly hit in decapitation move",
-   "link": "https://www.israelhayom.com/2027/01/02/khameneis-bunker-target-senior-officials-possibly-hit/",
-   "fonte": "Israel Hayom",
+   "t": "Israel to resume cargo flights Sunday, passenger flights Monday under airspace reopening plan",
+   "link": "https://www.jpost.com/israel-news/article-920124",
+   "fonte": "The Jerusalem Post",
    "lingua": "en",
-   "data": "2027-01-01T22:04:38+00:00"
+   "data": "2027-01-02T17:13:21+00:00"
   },
   {
-   "t": "Allerta per ripresa guerra con Iran, riunito gabinetto di sicurezza",
-   "link": "https://moked.it/2026/12/31/allerta-per-ripresa-guerra-con-iran-riunito-gabinetto-di-sicurezza/",
+   "t": "Idf: nel 2026 nessun razzo lanciato da Gaza, non accadeva da 25 anni",
+   "link": "https://moked.it/2027/01/01/idf-nel-2026-nessun-razzo-lanciato-da-gaza-non-accadeva-da-25-anni/",
    "fonte": "Pagine Ebraiche",
    "lingua": "it",
-   "data": "2026-12-31T12:50:14+00:00"
+   "data": "2027-01-01T08:42:59+00:00"
+  },
+  {
+   "t": "Israeli-US offensive aims to significantly weaken Iranian regime",
+   "link": "https://www.israelhayom.com/2027/01/02/israeli-us-offensive-aims-to-significantly-weaken-iranian-regime/",
+   "fonte": "Israel Hayom",
+   "lingua": "en",
+   "data": "2027-01-02T00:55:07+00:00"
   },
   {
    "t": "Eurovision 2027: più ebraico, meno IA",
@@ -210,60 +259,11 @@
    "data": "2026-12-28T11:13:12+00:00"
   },
   {
-   "t": "The IDF needs more soldiers but risks losing its most experienced ones",
-   "link": "https://www.ynetnews.com/article/syf50igfqg",
+   "t": "Anti-government activists vow to bring all of Tel Aviv to standstill as protests escalate",
+   "link": "https://www.ynetnews.com/article/rkombeemqx",
    "fonte": "Ynetnews",
    "lingua": "en",
-   "data": "2026-12-29T03:21:42+00:00"
-  },
-  {
-   "t": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html",
-   "fonte": "ANSA",
-   "lingua": "it",
-   "data": "2027-01-02T03:29:12+00:00"
-  },
-  {
-   "t": "Former US general urges lasting US air presence in Israel after Iran hits Gulf bases",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-920097",
-   "fonte": "The Jerusalem Post",
-   "lingua": "en",
-   "data": "2027-01-02T07:59:28+00:00"
-  },
-  {
-   "t": "Israel Defied the Odds in 2026. Now Comes the Real Test",
-   "link": "https://www.jns.org/jns-tv/israel-undiplomatic/israel-defied-the-odds-in-2026-now-comes-the-real-test",
-   "fonte": "JNS",
-   "lingua": "en",
-   "data": "2027-01-01T13:05:38+00:00"
-  },
-  {
-   "t": "Israel, US want one kind of war. Will Iran play along?",
-   "link": "https://www.israelhayom.com/2027/01/01/israel-and-the-us-want-one-kind-of-war-will-iran-play-along/",
-   "fonte": "Israel Hayom",
-   "lingua": "en",
-   "data": "2027-01-01T17:35:41+00:00"
-  },
-  {
-   "t": "Presidente ucraino Zelensky presto in visita?",
-   "link": "https://moked.it/2026/12/30/presidente-ucraino-zelensky-potrebbe-visitare-israele-a-breve/",
-   "fonte": "Pagine Ebraiche",
-   "lingua": "it",
-   "data": "2026-12-30T11:30:08+00:00"
-  },
-  {
-   "t": "Eisenkot nomina Daniel Hagari portavoce nazionale di Israele",
-   "link": "https://www.shalom.it/israele/eisenkot-nomina-daniel-hagari-portavoce-nazionale-di-israele/",
-   "fonte": "Shalom",
-   "lingua": "it",
-   "data": "2026-12-28T08:26:32+00:00"
-  },
-  {
-   "t": "Terrorism, settlement expansion and Jewish extremism: challenges facing IDF's new Central Command chief",
-   "link": "https://www.ynetnews.com/article/hkf9ppxfxg",
-   "fonte": "Ynetnews",
-   "lingua": "en",
-   "data": "2026-12-29T00:51:59+00:00"
+   "data": "2026-12-31T21:04:55+00:00"
   }
  ]
 }
